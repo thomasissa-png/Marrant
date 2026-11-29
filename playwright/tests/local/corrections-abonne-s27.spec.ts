@@ -83,19 +83,29 @@ test.describe("Corrections du parcours abonné @s27", () => {
       if (r.url().includes("/api/favorites") && r.status() >= 400) erreurs.push(`${r.request().method()} ${r.status()}`);
     });
     try {
+      // REGRESSION: D1 rouge en CI (run 46238005196, commit 571eddf2) — fixé le 29/11/2026. La liste du serveur (cache) est
+      // remplacée au montage par /api/jokes ; des vannes insérées entre-temps passent devant. Le test lisait la 1re carte sur
+      // le HTML du serveur et cliquait la 1re étoile après remplacement : deux cartes différentes. On attend la liste du
+      // client, puis on désigne la carte par le lien de sa fiche (/vannes/<slug>), jamais par sa position.
+      const listeClient = () => page.waitForResponse((r) => r.url().includes("/api/jokes?") && r.request().method() === "GET");
+      const liste = listeClient();
       await page.goto("/vannes");
-      const etoile = page.getByRole("button", { name: "Ajouter aux favoris" }).first();
-      const carte = etoile.locator("xpath=ancestor::*[contains(@class,'cursor-pointer')][1]");
-      const texte = ((await carte.innerText()).split("\n").find((l) => l.trim().length > 25) ?? "").trim().slice(0, 30);
-      expect(texte.length).toBeGreaterThan(10);
+      expect((await liste).ok()).toBe(true);
+      const premiere = page.locator(".cursor-pointer").filter({ has: page.getByRole("button", { name: "Ajouter aux favoris" }) }).first();
+      const fiche = await premiere.getByRole("link", { name: "Voir la fiche de cette vanne" }).getAttribute("href");
+      expect(fiche).toMatch(/^\/vannes\/.+/);
+      const memeCarte = page.locator(".cursor-pointer").filter({ has: page.locator(`a[href="${fiche}"]`) });
+      await expect(memeCarte).toHaveCount(1);
       const ajout = page.waitForResponse((r) => r.url().endsWith("/api/favorites") && r.request().method() === "POST");
-      await etoile.click();
+      await memeCarte.getByRole("button", { name: "Ajouter aux favoris" }).click();
       expect((await ajout).ok()).toBe(true);
+      await expect(memeCarte.getByRole("button", { name: "Retirer des favoris" })).toBeVisible();
 
       const lecture = page.waitForResponse((r) => r.url().endsWith("/api/favorites") && r.request().method() === "GET");
+      const relecture = listeClient();
       await page.reload();
       expect((await lecture).ok()).toBe(true);
-      const memeCarte = page.locator(".cursor-pointer", { hasText: texte }).first();
+      expect((await relecture).ok()).toBe(true);
       const pleine = memeCarte.getByRole("button", { name: "Retirer des favoris" });
       await expect(pleine).toBeVisible();
       await capture(page, "d1-vannes-favori");
