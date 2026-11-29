@@ -170,7 +170,9 @@ export default async function AujourdhuiPage({ searchParams }: { searchParams: R
       <header className="flex flex-col gap-2 md:flex-row md:items-end md:justify-between">
         <div className="min-w-0">
           <h1 className={TITRE_PAGE}>{T.titre}</h1>
-          <p className={cn("mt-2 max-e300:mt-0", META)} data-date-du-jour>
+          {/* Sous 300 px (200 % de texte), une date longue (« dimanche 29 novembre ») passait sur 2 lignes et sortait
+              « Commencer » du premier écran (N4) : la date reste lue par les lecteurs d'écran, elle n'est plus affichée. */}
+          <p className={cn("mt-2 max-e300:sr-only", META)} data-date-du-jour>
             {dateDuJour()}
           </p>
         </div>

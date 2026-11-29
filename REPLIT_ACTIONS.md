@@ -5,6 +5,7 @@
 - **Changement** : `apps/web/src/lib/delivrabilite/dns.ts`, `dmarcValide` : `rua` facultatif ; s'il est présent, il doit rester un `mailto:` valide. `p` toujours exigé (none, quarantine ou reject). Test `email-dns-s22.test.ts` mis à jour (valeur en ligne acceptée, `rua` invalide et DMARC sans `p` refusés). Aucune migration, aucune variable, aucune écriture en base.
 - **Vérifs avant commit** : Jest du fichier 17/17, `tsc` build et complet OK, ESLint OK, `npm run build` OK (variables factices de la CI).
 - **Effet attendu après mise en ligne** : contrôle du lendemain à 4h UTC en `ok`, plus d'alerte DNS dans le point du matin.
+- **Ajout du 29/11 (`/mon-espace`, CI rouge sur `5d3194df`)** : le test e2e N4 (188 x 406, 200 % de texte) échouait selon la date : « dimanche 29 novembre » passe sur 2 lignes et sort « Commencer » du premier écran (ratio 0,708, reproduit en local sur build fraîche). Correctif : sous 300 px de large seulement (`max-e300:sr-only`), la date n'est plus affichée et reste lue par les lecteurs d'écran ; au-dessus de 300 px, rien ne change. Vérifié en local : 19/19 tests de l'espace « Aujourd'hui ». La version préparée `5dd15d7d` (build de `5d3194df` seul) n'est donc plus la bonne : rebuild nécessaire.
 - **Retour arrière** : `npx wrangler rollback <version N-1>`.
 
 ## DÉPLOYÉ (s27, `a824cc3d`, 26/11) : corrections parcours abonné (go de Thomas du 26/11 « corrigeons! », mise en ligne « go mise en ligne » + « textes ok »), SITE PUBLIC
