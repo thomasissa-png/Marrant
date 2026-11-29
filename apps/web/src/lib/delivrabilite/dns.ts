@@ -2,7 +2,7 @@
  * Surveillance quotidienne SPF / DKIM / DMARC / MX du domaine d'envoi (s22).
  *
  * Interroge le DNS public par DoH (Cloudflare, format JSON) et compare à l'attendu relevé
- * le 25/10/2026. Un SPF, une clé DKIM ou un MX qui disparaît (changement chez IONOS,
+ * le 25/10/2026 (DMARC mis à jour le 26/11/2026 : sans `rua`). Un SPF, une clé DKIM ou un MX qui disparaît (changement chez IONOS,
  * domaine modifié par erreur) fait partir les e-mails en indésirable sans aucun bruit : ce
  * contrôle le rend visible.
  *
@@ -44,7 +44,11 @@ const mxContient = (...hotes: string[]) => (valeurs: string[]) => hotes.every((h
 /** Clé DKIM présente : balise `p=` non vide (directe ou après `v=DKIM1;`). */
 const cleDkim = (valeurs: string[]) => valeurs.some((v) => /(^|;\s*)p=[A-Za-z0-9+/=]{20,}/.test(v));
 
-/** DMARC : `v=DMARC1`, `rua` présent, `p` ∈ {none, quarantine, reject} (durcissement futur accepté). */
+/**
+ * DMARC : `v=DMARC1`, `p` ∈ {none, quarantine, reject} (durcissement futur accepté).
+ * `rua` facultatif depuis le 26/11/2026 (choix de Thomas : plus de rapports agrégés par e-mail) ;
+ * s'il est présent, il doit être un `mailto:` valide.
+ */
 export function dmarcValide(valeurs: string[]): boolean {
   const liste = valeurs.filter((v) => /^v=dmarc1\s*(;|$)/i.test(v));
   if (liste.length !== 1) return false;
@@ -54,7 +58,8 @@ export function dmarcValide(valeurs: string[]): boolean {
       return [k.trim().toLowerCase(), r.join("=").trim()] as const;
     }),
   );
-  return /^(none|quarantine|reject)$/i.test(balises.get("p") ?? "") && /^mailto:\S+@\S+/i.test(balises.get("rua") ?? "");
+  const rua = balises.get("rua");
+  return /^(none|quarantine|reject)$/i.test(balises.get("p") ?? "") && (rua === undefined || /^mailto:\S+@\S+/i.test(rua));
 }
 
 const DOMAINE = "deviens-marrant.fr";

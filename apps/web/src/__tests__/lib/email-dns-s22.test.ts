@@ -6,7 +6,7 @@
  *  - Relevé du 25/10 : tout `ok`, aucune alerte.
  *  - Écart 1 jour : alerte B ; 2 jours de suite : alerte A `email-dns` (point du matin).
  *  - DoH injoignable : retenté dans la fenêtre, compté au dernier essai ; retour à `ok`.
- *  - DMARC durci (quarantine, reject) accepté ; sans rua ou p inconnu refusé.
+ *  - DMARC durci (quarantine, reject) accepté ; sans rua accepté (choix du 26/11/2026) ; rua invalide ou p inconnu refusé.
  *  - `/api/health` : `email.dns` ok | degraded | unknown, sans détail.
  */
 import {
@@ -127,7 +127,7 @@ describe("contrôles DNS", () => {
     ["MX de send absent (NXDOMAIN)", "send.deviens-marrant.fr|MX", { Status: 3 }, "send-mx"],
     ["clé DKIM Resend vide", "resend._domainkey.deviens-marrant.fr|TXT", { Status: 0, Answer: [{ type: TXT, data: '"p="' }] }, "dkim-resend"],
     ["DKIM IONOS s2 supprimé", "s2-ionos._domainkey.deviens-marrant.fr|TXT", { Status: 0, Answer: [] }, "dkim-ionos-2"],
-    ["DMARC sans rua", "_dmarc.deviens-marrant.fr|TXT", { Status: 0, Answer: [{ type: TXT, data: '"v=DMARC1; p=none"' }] }, "dmarc"],
+    ["DMARC sans p", "_dmarc.deviens-marrant.fr|TXT", { Status: 0, Answer: [{ type: TXT, data: '"v=DMARC1; adkim=r; aspf=r"' }] }, "dmarc"],
   ])("%s : écart détecté", async (_nom, cle, rr, id) => {
     zone[cle] = rr as { Status: number; Answer?: Rr[] };
     const res = await lancer(J1);
@@ -141,6 +141,9 @@ describe("contrôles DNS", () => {
     expect(dmarcValide([base.replace("%", "reject")])).toBe(true);
     expect(dmarcValide([base.replace("%", "monitor")])).toBe(false);
     expect(dmarcValide(["v=spf1 ~all"])).toBe(false);
+    // Valeur en ligne depuis le 26/11/2026 (rua retiré) : acceptée ; rua présent mais invalide : refusé.
+    expect(dmarcValide(["v=DMARC1; p=none; adkim=r; aspf=r; pct=100"])).toBe(true);
+    expect(dmarcValide(["v=DMARC1; p=none; rua=alex"])).toBe(false);
   });
 });
 
