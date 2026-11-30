@@ -44,7 +44,7 @@ describe("limites gratuites : une seule constante (texte : voir free-limits-text
     for (const [route, name] of [
       ["lib/vannes-liste.ts", "FREE_JOKE_LIMIT"], // s27 : règle de /api/jokes déplacée là,
       ["app/api/tips/route.ts", "FREE_TIP_LIMIT"],
-      ["app/api/videos/route.ts", "FREE_VIDEO_LIMIT"],
+      ["lib/videos-liste.ts", "FREE_VIDEO_LIMIT"], // s27 (30/11) : règle de /api/videos déplacée là
     ]) {
       const code = read(route);
       expect(code).toContain(`import { ${name} } from "@/config/premium";`);

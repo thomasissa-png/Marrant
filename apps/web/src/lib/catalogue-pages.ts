@@ -8,6 +8,7 @@ import type { CataloguePage } from "@/lib/list-pagination";
 import { buildJokeSlug, buildTipSlug, buildVideoSlug } from "@/lib/catalogue-slug";
 import { stripEmDashes } from "@/lib/em-dash";
 import { truncateAtWord } from "@/lib/seo-meta";
+import { placerVideoDuJour, videoDuJourId } from "@/lib/videos-liste";
 
 /**
  * Pages serveur des listes catalogue (/vannes, /conseils, /videos), lot S1 s14 (P0-1).
@@ -154,6 +155,19 @@ async function loadTipsPage(page: number): Promise<CataloguePage<PublicTip>> {
   return { items, page, limit: TIPS_PAGE_SIZE, total, totalPages };
 }
 
+/** Champs publics d'une vidéo (ceux des fiches, lisibles sans compte). */
+const SELECT_VIDEO_PUBLIQUE = {
+  id: true,
+  youtubeId: true,
+  title: true,
+  channelName: true,
+  duration: true,
+  category: true,
+  difficulty: true,
+  description: true,
+  technique: true,
+} as const;
+
 async function loadVideosPage(page: number): Promise<CataloguePage<PublicVideo>> {
   // Pas de dédoublonnage côté vidéos (youtubeId unique) : même logique que /api/videos.
   const total = await withDbRetry(() => prisma.video.count({ where: { isActive: true } }), {
@@ -167,17 +181,7 @@ async function loadVideosPage(page: number): Promise<CataloguePage<PublicVideo>>
           orderBy: ORDER_BY,
           skip: (page - 1) * VIDEOS_PAGE_SIZE,
           take: VIDEOS_PAGE_SIZE,
-          select: {
-            id: true,
-            youtubeId: true,
-            title: true,
-            channelName: true,
-            duration: true,
-            category: true,
-            difficulty: true,
-            description: true,
-            technique: true,
-          },
+          select: SELECT_VIDEO_PUBLIQUE,
         })
       : [];
   const items = rows.map((v) => ({
@@ -235,6 +239,36 @@ export function getTipsPage(page: number): Promise<CataloguePage<PublicTip> | nu
 
 export function getVideosPage(page: number): Promise<CataloguePage<PublicVideo> | null> {
   return safe(cachedVideosPage, page, "videos");
+}
+
+/**
+ * Page de `/videos` avec la vidéo du jour en tête de la page 1 (s27, 30/11, recos suivies par Thomas), comme
+ * `/api/videos` : le HTML montre d'emblée l'ordre que le client affiche (avant, la vidéo du jour remontait au montage).
+ * Lue hors cache (elle change à minuit UTC ; la page en cache, elle, a 1 h de fraîcheur). Différence voulue avec
+ * l'API : une vidéo du jour absente de la page 1 s'ajoute en tête SANS retirer la 12e (13 cartes), pour qu'aucune
+ * fiche ne sorte de la pagination lue par les moteurs. Pages 2 et suivantes, total, pagination : inchangés.
+ * Vidéo du jour illisible : la page telle quelle.
+ */
+export async function getVideosPageDuJour(page: number): Promise<CataloguePage<PublicVideo> | null> {
+  const listPage = await getVideosPage(page);
+  if (!listPage || page !== 1) return listPage;
+  try {
+    const items = await placerVideoDuJour(
+      listPage.items,
+      await videoDuJourId(),
+      async (id) => {
+        const v = await prisma.video.findFirst({ where: { isActive: true, id }, select: SELECT_VIDEO_PUBLIQUE });
+        return v
+          ? { ...v, category: String(v.category), difficulty: String(v.difficulty), learnings: [], exercise: null }
+          : null;
+      },
+      false,
+    );
+    return { ...listPage, items };
+  } catch (error) {
+    console.error("[catalogue-pages] vidéo du jour indisponible", error);
+    return listPage;
+  }
 }
 
 const HOME_EXAMPLES_PER_CARD = 2;

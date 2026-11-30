@@ -1,7 +1,7 @@
 "use client";
 
 import { contenuAffiche } from "@/lib/tip-prose";
-import { useEffect, useState, useCallback } from "react";
+import { useEffect, useRef, useState, useCallback } from "react";
 import { useSearchParams } from "next/navigation";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -100,26 +100,45 @@ const CATEGORIES = [
   { value: "JEUX_DE_MOTS", label: "Jeux de mots" },
 ];
 
-interface VideosGridProps {
-  /** Page rendue par le serveur (HTML crawlable, lot S1 s14). Null : chargement client seul. */
-  initialData?: CataloguePage<Video> | null;
-  initialPage?: number;
+/** Liste « Tous / Toutes » du lecteur connecté, lue par le serveur selon sa session (même réponse que /api/videos). */
+export interface ListeLecteurVideos {
+  videos: Video[];
+  pagination: Pagination;
+  limited: boolean;
+  totalReal: number;
 }
 
-export function VideosGrid({ initialData = null, initialPage = 1 }: VideosGridProps = {}) {
+interface VideosGridProps {
+  /** Page rendue par le serveur (HTML crawlable, lot S1 s14 ; vidéo du jour en tête, s27). Null : chargement client seul. */
+  initialData?: CataloguePage<Video> | null;
+  initialPage?: number;
+  /** s27 (30/11) : lecteur connecté, sa liste déjà lue par le serveur. Null : visiteur (liste rechargée au montage). */
+  listeLecteur?: ListeLecteurVideos | null;
+}
+
+export function VideosGrid({ initialData = null, initialPage = 1, listeLecteur = null }: VideosGridProps = {}) {
   const searchParams = useSearchParams();
   const searchQuery = searchParams.get("q") ?? "";
   const { page, goToPage, resetPage, listRef, announce } = useListPage(initialPage);
-  const [videos, setVideos] = useState<Video[]>(initialData?.items ?? []);
-  const [pagination, setPagination] = useState<Pagination | null>(initialData ? toPagination(initialData) : null);
+  const [videos, setVideos] = useState<Video[]>(listeLecteur?.videos ?? initialData?.items ?? []);
+  const [pagination, setPagination] = useState<Pagination | null>(
+    listeLecteur?.pagination ?? (initialData ? toPagination(initialData) : null),
+  );
   const [difficulty, setDifficulty] = useState("");
   const [category, setCategory] = useState("");
-  const [isLoading, setIsLoading] = useState(!initialData);
+  const [isLoading, setIsLoading] = useState(!initialData && !listeLecteur);
   const [showSkeleton, setShowSkeleton] = useState(false);
   const [error, setError] = useState(false);
-  const [limited, setLimited] = useState(false);
+  const [limited, setLimited] = useState(listeLecteur?.limited ?? false);
   const [premiumOpen, setPremiumOpen] = useState(false);
-  const [totalReal, setTotalReal] = useState(0);
+  const [totalReal, setTotalReal] = useState(listeLecteur?.totalReal ?? 0);
+  /**
+   * s27 (30/11) : page déjà lue pour la session par le serveur (lecteur connecté). Tant que la page, les filtres et la
+   * recherche sont ceux du serveur, pas de rechargement : les cartes ne changent plus d'ordre après l'affichage (avant,
+   * `/api/videos` au montage remontait la vidéo du jour et remplaçait la liste). Dès qu'un de ces paramètres change,
+   * la liste se recharge comme avant, y compris si on revient ensuite à la page du serveur.
+   */
+  const pageServie = useRef<number | null>(listeLecteur ? listeLecteur.pagination.page : null);
   // Mur Premium visible (cartes verrouillées + offre) : mesuré une fois (audit s16).
   useMurVu(limited && (videos.length > 0 || page > 1), "videos");
   // T21 : « Ce que tu vas apprendre » et « Exercice pratique » repliés sur mobile, ouverts dès md.
@@ -181,8 +200,10 @@ export function VideosGrid({ initialData = null, initialPage = 1 }: VideosGridPr
   }, [difficulty, category, page, searchQuery, initialData]);
 
   useEffect(() => {
+    if (pageServie.current !== null && page === pageServie.current && !difficulty && !category && !searchQuery) return;
+    pageServie.current = null;
     fetchVideos();
-  }, [fetchVideos]);
+  }, [fetchVideos, page, difficulty, category, searchQuery]);
 
   // Pages de la pagination (aussi annoncées après changement de page, ListResults).
   const totalPages = Math.max(

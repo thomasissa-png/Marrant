@@ -1,4 +1,4 @@
-import { render, screen, waitFor } from "@testing-library/react";
+import { act, render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { VideosGrid } from "@/components/videos/videos-grid";
 import { lie, sansGluon } from "../helpers/texte-normalise";
@@ -185,5 +185,40 @@ describe("VideosGrid", () => {
     });
     await userEvent.click(screen.getByRole("tab", { name: "Répartie" }));
     expect(global.fetch).toHaveBeenCalledWith(expect.stringContaining("category=REPARTIE"));
+  });
+
+  // REGRESSION: s27 (30/11), cartes de /videos réordonnées après l'affichage (vidéo du jour remontée par /api/videos
+  // au montage). Lecteur connecté : la liste lue par le serveur pour sa session est gardée telle quelle, sans
+  // rechargement ; un filtre recharge comme avant.
+  describe("liste du lecteur connecté rendue par le serveur (s27)", () => {
+    const listeLecteur = {
+      videos: [mockVideos[1], mockVideos[0]],
+      pagination: { page: 1, limit: 12, total: 2, totalPages: 1 },
+      limited: false,
+      totalReal: 2,
+    };
+    const titres = () => screen.getAllByRole("heading", { level: 3 }).map((el) => el.textContent);
+
+    it("aucun appel à /api/videos au montage, ordre du serveur gardé", async () => {
+      render(<VideosGrid listeLecteur={listeLecteur} initialPage={1} />);
+      expect(titres()).toEqual(["Masterclass humour", expect.stringContaining("Stand")]);
+      await act(async () => {
+        await new Promise((r) => setTimeout(r, 50));
+      });
+      expect(global.fetch).not.toHaveBeenCalled();
+      expect(titres()).toEqual(["Masterclass humour", expect.stringContaining("Stand")]);
+    });
+
+    it("un filtre de niveau recharge la liste par l'API", async () => {
+      render(<VideosGrid listeLecteur={listeLecteur} initialPage={1} />);
+      await userEvent.click(screen.getByRole("tab", { name: "Expert" }));
+      await waitFor(() => expect(global.fetch).toHaveBeenCalledWith(expect.stringContaining("difficulty=EXPERT")));
+    });
+
+    it("visiteur (sans liste du lecteur) : liste gratuite chargée au montage, comme avant", async () => {
+      const initialData = { items: mockVideos, page: 1, limit: 12, total: 2, totalPages: 1 };
+      render(<VideosGrid initialData={initialData} initialPage={1} />);
+      await waitFor(() => expect(global.fetch).toHaveBeenCalledWith(expect.stringContaining("/api/videos?page=1")));
+    });
   });
 });

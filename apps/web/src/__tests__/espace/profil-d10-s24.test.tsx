@@ -314,7 +314,9 @@ const HACHAGES = {
     "lib/llms-content.ts": "87842325825ebad22546170ad053336d839587eca10f73a69897f5f7c7c1af0a",
     "app/(dashboard)/a-propos/page.tsx": "f1f0d3e995f8fa076431317ca77ab440b04c3d59b0fea9653951ceb21662c5d4",
     // Navigation v6 (s25, lot A) : fil d'Ariane visible sous l'interrupteur, aucun texte du §6 touché (fermé : même rendu).
-    "app/(dashboard)/videos/page.tsx": "ce6e78b031a751b78266911f6f227a7ce1c3480ffadd36e899bf8115be915552",
+    // s27 (30/11) : hachage mis à jour (raison : vidéo du jour en tête du HTML et liste du lecteur connecté lue par le
+    // serveur ; imports, une fonction de lecture et une prop seulement, aucun texte touché).
+    "app/(dashboard)/videos/page.tsx": "41963c0e317d8d29f7d372cbda2cb77d3c40842eb7db0b312bd8ca7e99d61f99",
     // Lot D11c : colonne de l'abonné (`ColonneParcours`, code de mise en page seulement, aucun texte touché).
     // Navigation v6 (s25, lot A) : fil d'Ariane visible sous l'interrupteur, aucun texte touché.
     // v6 tour 1, lot 2 (point 12) : grille « Explore aussi » et cartes à filet sous l'interrupteur, aucun texte touché.
