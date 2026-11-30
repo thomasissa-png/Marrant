@@ -36,6 +36,8 @@ Correction du 26/11 (question de Thomas « tu es sûr pour enlever les technique
 
 Décision de Thomas du 26/11 (après le lot S49) : la technique revient PARTOUT, en court, car « quand ça s'arrête sec on reste sur notre faim ». Instagram 19h30 = carrousel de 2 images (vanne, puis technique). Vidéos : carte de fin d'environ 2 s (technique ou réaction), total 8 à 10 s. X : une ligne « Technique : … » dans le même post. Restent interdits : « À toi » et tout renvoi au site. Voir `prompt-grok-rectificatif-s49-technique.md`.
 
+Décision de Thomas du 30/11 : au moins 1 publication par jour, tous les jours, sur chaque réseau (LinkedIn compris, 7 jours sur 7), Instagram 2 par jour. Remplace « LinkedIn 2 à 3 par semaine ». Voir `prompt-grok-rythme-quotidien-2026-11-30.md`.
+
 ## 4. Mesure
 
 Référence : médianes du bilan (Reels 123 vues la semaine du 08 au 14/11, TikTok 150 à 260 fin octobre, LinkedIn bureau environ 400 impressions, X environ 40 pour le format court). Relevé au rapport hebdomadaire de Grok, comparé chaque samedi.
