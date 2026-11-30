@@ -42,7 +42,7 @@ describe("limites gratuites : une seule constante (texte : voir free-limits-text
 
   it("les routes API appliquent la constante de config (aucune limite locale)", () => {
     for (const [route, name] of [
-      ["app/api/jokes/route.ts", "FREE_JOKE_LIMIT"],
+      ["lib/vannes-liste.ts", "FREE_JOKE_LIMIT"], // s27 : règle de /api/jokes déplacée là,
       ["app/api/tips/route.ts", "FREE_TIP_LIMIT"],
       ["app/api/videos/route.ts", "FREE_VIDEO_LIMIT"],
     ]) {

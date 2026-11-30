@@ -39,11 +39,14 @@ async function contexte(browser: Browser, etat: Etat | "PREMIUM_VIDE", largeur =
   return { c, page };
 }
 
-/** /vannes chargée et liste rechargée par l'API (même réponse que celle qui remplit la liste). */
+/**
+ * /vannes chargée, et la réponse de l'API pour la même session (celle qui remplit la liste). s27 (30/11) : un lecteur
+ * connecté reçoit sa liste dans le HTML (plus de rechargement au montage), le visiteur la reçoit toujours de l'API au
+ * montage ; dans les deux cas, la liste affichée a autant de cartes que cette réponse.
+ */
 async function ouvrirVannes(page: Page): Promise<{ jokes: { category: string }[]; limited: boolean }> {
-  const reponse = page.waitForResponse((r) => r.url().includes("/api/jokes?") && r.request().method() === "GET");
   await page.goto("/vannes");
-  const corps = await (await reponse).json();
+  const corps = await (await page.request.get("/api/jokes?page=1&limit=12")).json();
   await expect(page.locator("main [role='tabpanel'] > div")).toHaveCount(corps.jokes.length);
   return corps;
 }

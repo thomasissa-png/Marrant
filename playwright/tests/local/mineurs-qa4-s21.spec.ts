@@ -65,9 +65,13 @@ test.describe("QA v4 s21 : mineurs m-2, m-4, m-5, m-6 @s21", () => {
         const contexte = await browser.newContext({ viewport: { width: 375, height: 812 } });
         if (etat === "PREMIUM") await contexte.addCookies(cookies.PREMIUM ?? []);
         const page = await contexte.newPage();
-        const api = page.waitForResponse((r) => /\/api\/(jokes|tips|videos)\?/.test(r.url()));
+        // s27 (30/11) : abonné sur /vannes, la liste est dans le HTML (plus de relecture au montage) : réponse de l'API
+        // lue directement pour la même session.
+        const lueParLaPage = !(etat === "PREMIUM" && chemin === "/vannes");
+        const api = lueParLaPage ? page.waitForResponse((r) => /\/api\/(jokes|tips|videos)\?/.test(r.url())) : null;
         await page.goto(chemin);
-        const json = (await (await api).json()) as { limited?: boolean; pagination?: { totalPages: number } };
+        const reponse = api ? await api : await page.request.get("/api/jokes?page=1&limit=12");
+        const json = (await reponse.json()) as { limited?: boolean; pagination?: { totalPages: number } };
         const pagination = page.locator(`a[href^="${chemin}?page="]`);
         if (etat === "visiteur") {
           expect(json.limited, `${chemin} visiteur : liste limitée`).toBe(true);

@@ -236,6 +236,9 @@ describe("garde-fou de construction", () => {
     // demande, fermé : aucune lecture de session) ; question du prix de la FAQ de /parcours masquée pour l'abonné
     // (`faq-section.tsx`). Tests : `__tests__/api/decisions-14-11-s25.test.ts`, `__tests__/espace/decisions-14-11-s25.test.tsx`.
     "app/api/jokes/route.ts",
+    // s27 (30/11) : la règle de la route ci-dessus déplacée telle quelle dans `lib/vannes-liste.ts` (partagée avec la
+    // page /vannes pour le lecteur connecté, liste plus remplacée au montage).
+    "lib/vannes-liste.ts",
     "app/(dashboard)/lettre/page.tsx",
     "components/home/faq-section.tsx",
     // Navigation v6 (s25, lot A, maquette D validée le 15/11) : bande des rubriques, montée par l'en-tête unique

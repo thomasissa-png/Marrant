@@ -20,6 +20,9 @@ jest.mock("next/navigation", () => ({
     throw new Error("NEXT_NOT_FOUND");
   },
 }));
+// s27 (30/11) : la page /vannes lit la session (liste du lecteur connecté) ; ici, aucune session.
+jest.mock("next-auth", () => ({ getServerSession: async () => null }));
+jest.mock("@/lib/auth", () => ({ authOptions: {} }));
 jest.mock("next-auth/react", () => ({ useSession: () => ({ status: "unauthenticated" }) }));
 jest.mock("@/stores/favorites-store", () => ({
   useFavoritesStore: () => ({

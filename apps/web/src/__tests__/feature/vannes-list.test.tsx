@@ -409,4 +409,36 @@ describe("VannesList", () => {
       expect(screen.queryByRole("link", { name: /^Page \d+$/ })).not.toBeInTheDocument();
     });
   });
+  // REGRESSION: s27 (30/11), cartes de /vannes qui changeaient d'ordre ~100 ms après l'affichage (liste du serveur
+  // remplacée au montage par /api/jokes, `docs/qa/d1-favoris-instable-s27.md`). Lecteur connecté : la liste lue par
+  // le serveur pour sa session est gardée telle quelle, sans rechargement ; un filtre recharge comme avant.
+  describe("liste du lecteur connecté rendue par le serveur (s27)", () => {
+    const listeLecteur = {
+      jokes: [mockJokes[1], mockJokes[0]],
+      pagination: { page: 1, limit: 12, total: 2, totalPages: 1 },
+      limited: false,
+      totalReal: 2,
+    };
+
+    beforeEach(() => {
+      mockSearch = "";
+    });
+
+    it("aucun appel à /api/jokes au montage, ordre du serveur gardé", async () => {
+      render(<VannesList listeLecteur={listeLecteur} initialPage={1} />);
+      const amorces = () => screen.getAllByText(/^Setup vanne \d$/).map((el) => el.textContent);
+      expect(amorces()).toEqual(["Setup vanne 2", "Setup vanne 1"]);
+      await act(async () => {
+        await new Promise((r) => setTimeout(r, 50));
+      });
+      expect(global.fetch).not.toHaveBeenCalled();
+      expect(amorces()).toEqual(["Setup vanne 2", "Setup vanne 1"]);
+    });
+
+    it("un filtre de catégorie recharge la liste par l'API", async () => {
+      render(<VannesList listeLecteur={listeLecteur} initialPage={1} />);
+      await userEvent.click(screen.getByRole("tab", { name: "Absurde" }));
+      await waitFor(() => expect(global.fetch).toHaveBeenCalledWith(expect.stringContaining("category=ABSURDE")));
+    });
+  });
 });

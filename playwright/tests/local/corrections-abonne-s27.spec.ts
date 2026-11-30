@@ -87,10 +87,10 @@ test.describe("Corrections du parcours abonné @s27", () => {
       // remplacée au montage par /api/jokes ; des vannes insérées entre-temps passent devant. Le test lisait la 1re carte sur
       // le HTML du serveur et cliquait la 1re étoile après remplacement : deux cartes différentes. On attend la liste du
       // client, puis on désigne la carte par le lien de sa fiche (/vannes/<slug>), jamais par sa position.
-      const listeClient = () => page.waitForResponse((r) => r.url().includes("/api/jokes?") && r.request().method() === "GET");
-      const liste = listeClient();
+      // s27 (30/11) : l'abonné reçoit sa liste dans le HTML, plus de rechargement au montage (`vannes-ordre-stable-s27`) ;
+      // on attend la fin du chargement, la carte reste désignée par sa fiche.
       await page.goto("/vannes");
-      expect((await liste).ok()).toBe(true);
+      await page.waitForLoadState("networkidle");
       const premiere = page.locator(".cursor-pointer").filter({ has: page.getByRole("button", { name: "Ajouter aux favoris" }) }).first();
       const fiche = await premiere.getByRole("link", { name: "Voir la fiche de cette vanne" }).getAttribute("href");
       expect(fiche).toMatch(/^\/vannes\/.+/);
@@ -102,10 +102,8 @@ test.describe("Corrections du parcours abonné @s27", () => {
       await expect(memeCarte.getByRole("button", { name: "Retirer des favoris" })).toBeVisible();
 
       const lecture = page.waitForResponse((r) => r.url().endsWith("/api/favorites") && r.request().method() === "GET");
-      const relecture = listeClient();
       await page.reload();
       expect((await lecture).ok()).toBe(true);
-      expect((await relecture).ok()).toBe(true);
       const pleine = memeCarte.getByRole("button", { name: "Retirer des favoris" });
       await expect(pleine).toBeVisible();
       await capture(page, "d1-vannes-favori");

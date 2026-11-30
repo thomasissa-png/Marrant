@@ -3,7 +3,7 @@
 import { ESPACE_CLIENT_PUBLIE } from "@/config/espace-client";
 import { CATEGORIES_VANNES } from "@/config/vannes-categories";
 import { contenuAffiche } from "@/lib/tip-prose";
-import { useEffect, useState, useCallback } from "react";
+import { useEffect, useRef, useState, useCallback } from "react";
 import { useSearchParams } from "next/navigation";
 import { Card, CardContent, FILET_MASQUE } from "@/components/ui/card";
 import { CADRE_CARTE_NEUTRE } from "@/components/espace/carte/styles";
@@ -109,26 +109,45 @@ function derniereSeule(nombre: number, index: number): string {
   return cn(nombre % 2 === 1 && "md:max-lg:col-span-2");
 }
 
+/** Liste « Toutes » du lecteur connecté, lue par le serveur selon sa session (même réponse que /api/jokes). */
+export interface ListeLecteurVannes {
+  jokes: Joke[];
+  pagination: Pagination;
+  limited: boolean;
+  totalReal: number;
+}
+
 interface VannesListProps {
   /** Page rendue par le serveur (HTML crawlable, lot S1 s14). Null : chargement client seul. */
   initialData?: CataloguePage<Joke> | null;
   initialPage?: number;
+  /** s27 (30/11) : lecteur connecté, sa liste déjà lue par le serveur. Null : visiteur (liste rechargée au montage). */
+  listeLecteur?: ListeLecteurVannes | null;
 }
 
-export function VannesList({ initialData = null, initialPage = 1 }: VannesListProps = {}) {
+export function VannesList({ initialData = null, initialPage = 1, listeLecteur = null }: VannesListProps = {}) {
   const searchParams = useSearchParams();
   const searchQuery = searchParams.get("q") ?? "";
   const { page, goToPage, resetPage, listRef, announce } = useListPage(initialPage);
-  const [jokes, setJokes] = useState<Joke[]>(initialData?.items ?? []);
-  const [pagination, setPagination] = useState<Pagination | null>(initialData ? toPagination(initialData) : null);
+  const [jokes, setJokes] = useState<Joke[]>(listeLecteur?.jokes ?? initialData?.items ?? []);
+  const [pagination, setPagination] = useState<Pagination | null>(
+    listeLecteur?.pagination ?? (initialData ? toPagination(initialData) : null),
+  );
   const [category, setCategory] = useState("");
-  const [isLoading, setIsLoading] = useState(!initialData);
+  const [isLoading, setIsLoading] = useState(!initialData && !listeLecteur);
   const [showSkeleton, setShowSkeleton] = useState(false);
   const [error, setError] = useState(false);
   const [revealedIds, setRevealedIds] = useState<Set<string>>(new Set());
-  const [limited, setLimited] = useState(false);
+  const [limited, setLimited] = useState(listeLecteur?.limited ?? false);
   const [premiumOpen, setPremiumOpen] = useState(false);
-  const [totalReal, setTotalReal] = useState(0);
+  const [totalReal, setTotalReal] = useState(listeLecteur?.totalReal ?? 0);
+  /**
+   * s27 (30/11) : page déjà lue pour la session par le serveur. Tant que la page, la catégorie et la recherche sont
+   * celles du serveur, on ne recharge pas : les cartes affichées ne bougent plus (avant, `/api/jokes` au montage
+   * remplaçait la liste, et un toucher rapide pouvait viser une autre vanne). Dès qu'un de ces trois paramètres
+   * change, la liste se recharge comme avant, y compris si on revient ensuite à la page du serveur.
+   */
+  const pageServie = useRef<number | null>(listeLecteur ? listeLecteur.pagination.page : null);
   // Mur Premium visible (cartes verrouillées + offre) : mesuré une fois (audit s16).
   useMurVu(limited && (jokes.length > 0 || page > 1), "vannes");
 
@@ -178,8 +197,10 @@ export function VannesList({ initialData = null, initialPage = 1 }: VannesListPr
   }, [category, page, searchQuery, initialData]);
 
   useEffect(() => {
+    if (pageServie.current !== null && page === pageServie.current && !category && !searchQuery) return;
+    pageServie.current = null;
     fetchJokes();
-  }, [fetchJokes]);
+  }, [fetchJokes, page, category, searchQuery]);
 
   const handleCategoryChange = (cat: string) => {
     setCategory(cat);

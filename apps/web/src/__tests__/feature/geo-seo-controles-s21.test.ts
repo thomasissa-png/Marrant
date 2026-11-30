@@ -18,6 +18,9 @@ jest.mock("@/lib/prisma", () => ({
 jest.mock("@/lib/content-stats-server", () => ({
   getContentStatsRounded: async () => ({ jokes: 140, tips: 120, videos: 80 }),
 }));
+// s27 (30/11) : la page /vannes lit la session (liste du lecteur connecté) ; ici, aucune session.
+jest.mock("next-auth", () => ({ getServerSession: async () => null }));
+jest.mock("@/lib/auth", () => ({ authOptions: {} }));
 jest.mock("@/lib/session-plan", () => ({ readSessionPlan: jest.fn() }));
 // Jest n'embarque pas les carnets (pas de require.context) : un mois ouvert simulé.
 jest.mock("@/lib/carnet", () => ({

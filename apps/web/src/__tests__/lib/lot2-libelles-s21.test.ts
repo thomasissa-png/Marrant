@@ -95,7 +95,7 @@ describe("Libellés existants réutilisés (E2, E3) et corrections du §6.7", ()
   });
 
   it("« N … supplémentaires avec Premium », plus « avec l'abonnement »", () => {
-    for (const rel of ["app/api/jokes/route.ts", "app/api/tips/route.ts", "app/api/videos/route.ts"]) {
+    for (const rel of ["lib/vannes-liste.ts", "app/api/tips/route.ts", "app/api/videos/route.ts"]) { // s27 : règle de /api/jokes déplacée dans lib/vannes-liste.ts
       const src = lire(rel);
       expect(src).toContain("supplémentaires avec ${OFFRE_NOM}");
       expect(src).not.toContain("supplémentaires avec l'abonnement");
