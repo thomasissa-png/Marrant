@@ -138,3 +138,9 @@ Bilan : **4 validés** (5, 10, 13, et 7 sous réserve du rendu), **16 à corrige
 5. **Cartes de fin** : 8 à 10 mots au plus après le nom de la technique, dès le lot suivant.
 6. **Noms de technique** : un glossaire fixe de 10 à 12 techniques réelles, proposé par toi dans ton prochain rapport, validé par Claude, puis utilisé pour tous les posts.
 7. **Thèmes** : pas plus de 2 publications famille ou parent-enfant le même jour ; le X du 9/12 (« ma mère ») est décalé si un autre X validé est disponible.
+
+## Contrôle des 5 vidéos corrigées (06/12/2026, sur fichier)
+
+Fichiers `Social/videos/programmees-s50-v2/` (déposés par Grok le 05/12 vers 19h40) : `2026-12-06` voisin-travaux (9,47 s), `2026-12-07` cousin-mademoiselle (9,80 s), `2026-12-08` ascenseur (8,80 s), `2026-12-09` mug-papa (8,87 s), `2026-12-10` livre-cuisine (8,90 s). Contrôlés image par image toutes les 0,5 s : piste son présente partout (volume moyen -20,5 à -21,3 dB) ; 1re image = phrase d'installation entière dès 0 s ; changement de fond à la chute ; carte de fin courte (« L'ironie de situation : le silence devient le problème », « Le cadeau aux frais du destinataire : une attention bien remboursée », « Le silence gêné : ce qu'on ne dit pas fait la chute », « Le sous-entendu : le marque-page parle à sa place », « Le contournement poli : esquiver le problème avec une formule impeccable ») ; « Pour Noël » retiré du mug ; aucune mention du site ; aucun tiret à l'écran. **Verdict : les 5 vidéos sont validées (9/10 ou plus sur chaque critère).**
+
+Preuve rétroactive du constat S49 : le Reel publié le 30/11 (fauteuil-déchetterie, 7 vues) s'ouvre sur « Quelqu'un a » seul à l'écran pendant la 1re demi-seconde.
