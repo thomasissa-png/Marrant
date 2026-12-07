@@ -66,3 +66,12 @@ Gardées : L3-F n°7, L2-G n°4, L1-A n°1, L1-B n°2, L1-E n°6, L1-F n°11, L1
 
 - Retenues : 3 étalons + lot 3 : 6 (A, C, D, F, G, H) + lot 2 : 8 (A, B, D, E, F, G, H, I) + lot 1 : 9 (A, B, C, E, F, G, H, I) = 26.
 - Vague 2 en cours (4 situations : amis, soirée, boulot, sport) : il en faut 4 au niveau pour arriver à 30.
+
+## Vague 2
+
+| Situation | A | B | Décision |
+|---|---|---|---|
+| V2-A (amis, la gare) | aucune | aucune | à refaire (vague 3), autre situation entre amis |
+| V2-B (soirée, « points communs ») | n°1 | n°7 | départage |
+| V2-C (boulot, « juste pour les fautes ») | n°6 | n°7 | départage |
+| V2-D (sport, yoga) | aucune (n°7 la plus proche) | n°7 | départage (situation jugée faible par A) |
