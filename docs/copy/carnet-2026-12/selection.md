@@ -64,7 +64,7 @@ Gardées : L3-F n°7, L2-G n°4, L1-A n°1, L1-B n°2, L1-E n°6, L1-F n°11, L1
 
 ## Bilan après départage
 
-- Retenues : 3 étalons + lot 3 : 6 (A, C, D, F, G, H) + lot 2 : 8 (A, B, D, E, F, G, H, I) + lot 1 : 9 (A, B, C, E, F, G, H, I) = 26.
+- Retenues : 3 étalons + lot 3 : 6 (A, C, D, F, G, H) + lot 2 : 8 (A, B, D, E, F, G, H, I) + lot 1 : 8 (A, B, C, E, F, G, H, I) = 25. (Correction du 07/12 : ce bilan indiquait par erreur « lot 1 : 9 » et « 26 ».)
 - Vague 2 en cours (4 situations : amis, soirée, boulot, sport) : il en faut 4 au niveau pour arriver à 30.
 
 ## Vague 2
@@ -78,7 +78,7 @@ Gardées : L3-F n°7, L2-G n°4, L1-A n°1, L1-B n°2, L1-E n°6, L1-F n°11, L1
 
 Départage de la vague 2 (`departage-vague2.md`) : V2-B n°1 gardée (la situation doit dire que l'hôte avait promis une soirée « tranquille ») ; V2-C n°6 gardée ; V2-D aucune (situation peu crédible : consigne donnée à toute la salle, personne ne répond à voix haute).
 
-Bilan : 28 retenues. Il en manque 2 : la vague 3 (2 situations « amis ») peut les fournir ; le sport reste à 1 (patinoire), ce qui est acceptable (octobre n'en avait aucune).
+Bilan (corrigé) : 27 retenues. Il en manque 3 : la vague 3 (2 situations « amis ») peut les fournir ; le sport reste à 1 (patinoire), ce qui est acceptable (octobre n'en avait aucune).
 
 ## Vague 3
 
@@ -87,4 +87,17 @@ Bilan : 28 retenues. Il en manque 2 : la vague 3 (2 situations « amis ») peut 
 | V3-A (dîner des anciens, « tu n'as pas changé ») | n°4 et n°5 « = » | n°5 « = » | retenue : n°5 « Ma mère me dit la même chose. Elle, ça la fait soupirer. » (situation à retoucher : retirer « vu en juin et en décembre » et le vestibule sombre) |
 | V3-B (« ne te mets pas en frais pour moi ») | n°5 et n°6 « = » | n°2 « = » | départage n°2 contre n°6 |
 
-Bilan : 29 retenues, la 30e au départage de V3-B.
+Bilan (corrigé) : 28 retenues, plus le départage de V3-B.
+
+Départage de la vague 3 (`departage-vague3.md`) : V3-B n°2 gardée « Rassure-toi, je ne me mets pas en frais pour moi non plus. »
+
+## Liste au 07/12 : 29 répliques (il en manque 1)
+
+- Étalons (3) : amis « avant les fêtes » ; soirée du 31, bise de minuit ; bureau, message d'absence.
+- Lot 1 (8) : L1-A n°1, L1-B n°2, L1-C n°3, L1-E n°6, L1-F n°11, L1-G n°9, L1-H n°4, L1-I n°2 (patinoire).
+- Lot 2 (8) : L2-A n°7, L2-B n°11, L2-D n°4, L2-E n°8, L2-F n°7, L2-G n°4, L2-H n°10, L2-I n°2.
+- Lot 3 (6) : L3-A n°7, L3-C n°1, L3-D n°12, L3-F n°7, L3-G n°3, L3-H n°3.
+- Vague 2 (2) : V2-B n°1, V2-C n°6.
+- Vague 3 (2) : V3-A n°5, V3-B n°2.
+
+Total : 3 + 8 + 8 + 6 + 2 + 2 = 29. Vague 4 lancée (2 situations, une seule gardée).
