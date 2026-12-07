@@ -79,3 +79,12 @@ Gardées : L3-F n°7, L2-G n°4, L1-A n°1, L1-B n°2, L1-E n°6, L1-F n°11, L1
 Départage de la vague 2 (`departage-vague2.md`) : V2-B n°1 gardée (la situation doit dire que l'hôte avait promis une soirée « tranquille ») ; V2-C n°6 gardée ; V2-D aucune (situation peu crédible : consigne donnée à toute la salle, personne ne répond à voix haute).
 
 Bilan : 28 retenues. Il en manque 2 : la vague 3 (2 situations « amis ») peut les fournir ; le sport reste à 1 (patinoire), ce qui est acceptable (octobre n'en avait aucune).
+
+## Vague 3
+
+| Situation | A | B | Décision |
+|---|---|---|---|
+| V3-A (dîner des anciens, « tu n'as pas changé ») | n°4 et n°5 « = » | n°5 « = » | retenue : n°5 « Ma mère me dit la même chose. Elle, ça la fait soupirer. » (situation à retoucher : retirer « vu en juin et en décembre » et le vestibule sombre) |
+| V3-B (« ne te mets pas en frais pour moi ») | n°5 et n°6 « = » | n°2 « = » | départage n°2 contre n°6 |
+
+Bilan : 29 retenues, la 30e au départage de V3-B.
