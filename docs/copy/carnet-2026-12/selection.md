@@ -101,3 +101,9 @@ Départage de la vague 3 (`departage-vague3.md`) : V3-B n°2 gardée « Rassure-
 - Vague 3 (2) : V3-A n°5, V3-B n°2.
 
 Total : 3 + 8 + 8 + 6 + 2 + 2 = 29. Vague 4 lancée (2 situations, une seule gardée).
+
+## Vague 4 et liste complète
+
+V4-A (médecin) abandonnée (situation faible pour A et B). V4-B (fin de soirée, matelas gonflable) : A n°3, B n°1 ; départage (`departage-vague4.md`) : n°1 coupée, gardée : « Gonflable jusqu'à quelle heure ? Le dernier m'a laissé par terre. » (situation : l'hôte fait un seul geste, ranger les verres OU barrer le passage).
+
+**Total : 30 répliques** (29 de la liste du 07/12 + V4-B), id réservé : 2026-12-30.
