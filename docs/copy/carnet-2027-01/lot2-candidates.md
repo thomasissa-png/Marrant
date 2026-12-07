@@ -73,17 +73,180 @@ Situations J2-A à J2-L, 12 répliques par situation, sans note ni classement.
 **Situation** : Dimanche soir avant la reprise de l'école, ton fils de huit ans, en pyjama, ferme son livre au bout de la table et te regarde.
 **Phrase reçue** : « C'est quand, les prochaines vacances ? »
 
-1. Dans sept semaines. Je te préviens, je compte déjà.
-2. Je regarde. Tu as de la chance : mon agenda a une page de février qui est restée blanche.
-3. Les prochaines, je ne sais pas. Les miennes, elles ont fini avant les tiennes, je n'ai pas bien vu.
-4. Pas assez tôt pour toi. Pour moi, pas assez tard : j'ai déjà ma valise.
-5. Les prochaines vacances, c'est quand tu auras rendu les anciennes : j'ai trouvé trois chaussettes sous ton lit.
-6. Quand je serai à la retraite. Toi, tu seras déjà à la tienne, enfin presque.
-7. Prochaines ? Il y en a de moins en moins, l'année en a juste assez pour te donner envie d'en demander.
-8. Les « prochaines », ça veut dire que tu admets que celles-ci sont finies. Bienvenue chez les adultes.
-9. Dans sept semaines. Mais je te préviens : c'est ma réponse de tous les jours, depuis hier.
-10. Je te réponds demain, après avoir vu si tu me fais encore des yeux comme ça.
-11. Les vacances, tu en as eu. Les prochaines, ce sera quand tu me diras où tu as rangé les cadeaux de Noël.
-12. Dans sept semaines. Elles auront un nom plus joli, parce qu'on dira « congés d'hiver » et qu'on y croira.
+1. Dans quelques semaines. Je te préviens, je compte déjà.
+2. Les prochaines, je les ai déjà repérées : elles sont sur le calendrier de l'entrée, entourées deux fois.
+3. Tu dis « prochaines » : tu admets donc que celles-ci sont finies. Bienvenue chez les adultes.
+4. Les prochaines, dès que tu auras fini les dernières : ton cahier de vacances est encore à la page un.
+5. Pour toi, dans quelques semaines. Pour moi, dans l'autre vie, celle où on dort.
+6. Je les compte aussi. La différence, c'est que toi, tu n'as pas à les payer.
+7. Tu n'as pas fini celles-ci et tu veux déjà réserver les suivantes. Tu serais bien dans le tourisme.
+8. Quand tu auras fini la rentrée. Commence, on verra.
+9. Ce sera quand je serai à la retraite. Toi, tu y seras avant moi, à ce rythme de questions.
+10. Je ne sais pas. Ce que je sais, c'est que les prochaines commencent le jour où celles-ci finissent, c'est-à-dire déjà.
+11. Tu parles des tiennes ou des miennes ? Les miennes, je ne les ai pas encore prises : elles sont en retard, comme moi.
+12. Dans quelques semaines. Dis-toi que c'est un record : l'an dernier, tu as demandé le premier jour de la rentrée.
 
-<!-- FIN -->
+## J2-E : Les douze ans (famille)
+
+**Contexte** : famille
+**Situation** : Ton anniversaire tombe en janvier. À table chez tes parents, ta mère apporte le gâteau couvert de bougies et pose la main sur ton épaule avant de les faire allumer.
+**Phrase reçue** : « Dans ma tête, tu auras toujours douze ans. »
+
+1. Alors rends-moi mon argent de poche des vingt-deux dernières années.
+2. Ça explique mes cadeaux : un pull avec un renne dessus.
+3. Dans ta tête, j'ai douze ans. Dans la mienne, tu as toujours la même question : est-ce que j'ai mis un bonnet.
+4. Dans ta tête, je suis en retard pour le collège. Je file.
+5. Tu as mis plus de douze bougies. Ta tête a un problème de logistique.
+6. Alors ta tête me loge gratuitement depuis trente ans. Je ne déménage pas.
+7. Douze ans, c'est l'âge où je rangeais ma chambre. Ça fait un souvenir un peu long.
+8. « Toujours » ? Alors je ne vieillirai jamais. Je prends deux parts, c'est mon âge de croissance.
+9. C'est l'âge où j'avais le droit de te demander la dernière part sans me justifier. Je me justifie quand même : j'ai faim.
+10. Ta tête s'est arrêtée à douze ans. La mienne aussi, mais seulement devant le dessert.
+11. Douze ans, c'est l'âge où tu m'as dit « tu verras, ça passe ». J'attends toujours.
+12. Alors tu es la seule à avoir gardé mon dossier d'inscription. Les autres ont déjà jeté le leur.
+
+---
+
+## J2-F : La petite enveloppe (famille)
+
+**Contexte** : famille
+**Situation** : Un dimanche de janvier, avant que tu repartes de chez ta grand-mère, elle te glisse une enveloppe pliée dans la main et referme tes doigts dessus.
+**Phrase reçue** : « Ne dépense pas tout d'un coup, hein. »
+
+1. Promis. Je vais le dépenser petit à petit, en un après-midi.
+2. Je garde un petit quelque chose pour le 2 janvier. Après, je ne réponds de rien.
+3. Pas tout. Je commence par t'inviter à déjeuner avec ton enveloppe.
+4. Un petit quelque chose, c'est ce que je dis de mon compte en banque. On a les mêmes mots.
+5. Tout d'un coup, jamais. Je suis très organisé : trois coups.
+6. Je ne dépense pas tout. Je garde l'enveloppe, elle est jolie.
+7. D'un coup, ce serait vulgaire. Je le ferai avec distinction, en commençant par les soldes.
+8. Je ne dépense jamais tout : je garde toujours de quoi regretter.
+9. Je te promets de ne rien dépenser avant d'avoir regardé combien il y a. Ça ne change rien, mais je le promets.
+10. Je vais le dépenser avec méthode : d'abord le plaisir, ensuite le remords.
+11. Tout d'un coup, je ne sais pas faire. J'ai toujours dépensé en plusieurs fois, mais très vite.
+12. Compte sur moi : l'enveloppe ne sortira pas d'ici sans avoir fait un détour par la boulangerie.
+
+---
+
+## J2-G : Le week-end sans programme (famille)
+
+**Contexte** : famille
+**Situation** : Samedi, le premier week-end de janvier, ton oncle t'appelle depuis chez lui. On entend un match de rugby à la télévision derrière sa voix.
+**Phrase reçue** : « Passe nous voir ce week-end, personne n'a rien prévu ! »
+
+1. Personne n'a rien prévu : c'est exactement le moment où quelqu'un va prévoir pour nous.
+2. Si personne n'a rien prévu, je dois prévoir quelque chose pour vous : un empêchement.
+3. Personne n'a rien prévu, moi non plus. Ce sera le seul week-end où nous serons à égalité.
+4. Rien prévu, ça veut dire que je suis la seule chose au programme. Je prends mes précautions.
+5. Moi aussi, je n'ai rien prévu. Mais mon « rien » est plus ancien que le vôtre, il est installé.
+6. Qu'est-ce que vous ne prévoyez pas en premier ? J'ai mes préférences.
+7. Je suis flatté : je suis la solution quand il n'y a rien.
+8. Rien prévu, d'accord. Mais j'arrive avec un programme : il est long, et il y a des pauses.
+9. « Personne » ? Même pas le match ? Je viens, mais je veux la place devant.
+10. J'adore quand personne n'a rien prévu. C'est la seule fois où tout le monde est d'accord.
+11. Rien prévu : ça tombe bien, je n'ai rien à apporter. On va très bien s'entendre.
+12. Si personne n'a rien prévu, qui a décidé que je viendrais ? Il faut que je lui parle.
+
+## J2-H : La veille des soldes (couple)
+
+**Contexte** : couple
+**Situation** : Mardi soir à la table de la salle à manger, la veille du début des soldes. Ton ou ta partenaire fait défiler les boutiques en ligne sur son téléphone et lève les yeux vers toi.
+**Phrase reçue** : « Demain, soldes : on fixe un budget avant d'entrer, d'accord ? »
+
+1. Fixer un budget avant d'entrer, c'est la partie que je préfère : on se ment à voix haute.
+2. Un budget, d'accord. Mais fixe-le bas, que je puisse le dépasser avec élégance.
+3. On le fixe, et on l'oublie à la première vitrine. Je préfère gagner du temps.
+4. « Avant d'entrer » : c'est le seul moment où on est raisonnables. Profitons-en.
+5. D'accord. J'écris le budget au stylo, et ma conscience au crayon.
+6. Lequel : celui que je te dis, ou celui que je dépense ?
+7. On le fixe à l'entrée. À la sortie, on fixera le regret.
+8. Un budget ? Je lis « -50 % » comme « on te doit de l'argent ».
+9. D'accord, on le fixe, et on voit s'il tient jusqu'à la deuxième boutique.
+10. Entrer, je veux bien. Mais à 8 h du matin, ce n'est pas moi qui entre, c'est la foule qui m'emporte.
+11. Le budget, on le fixe à deux : tu proposes, moi je dépasse.
+12. Fixé, oui. Mais je te préviens : je ne t'ai jamais promis de le lire.
+
+---
+
+## J2-I : Le calendrier de l'année (couple)
+
+**Contexte** : couple
+**Situation** : Un soir de début janvier, à la table de la salle à manger, ton ou ta partenaire tourne une tablette vers toi : un calendrier de l'année entière, avec des cases de toutes les couleurs.
+**Phrase reçue** : « J'ai rempli le calendrier partagé de l'année, regarde. »
+
+1. Partagé, c'est vite dit : la moitié des cases sont à toi, l'autre moitié sont des « à voir ».
+2. Partagé, ça veut dire que j'ai le droit de supprimer ? Je supprime février.
+3. Je ne peux pas tout regarder d'un coup, j'ai l'impression d'avoir déjà vécu l'année.
+4. Tu as noté « week-end tranquille » en octobre ? Tu es optimiste, ou tu ne connais pas ma famille.
+5. Rempli ? Je vois surtout des « à confirmer ». C'est mon mot préféré.
+6. Je regarde. Il y a une couleur pour mes vacances : tu as le choix entre « bientôt » et « on verra ».
+7. Partagé, d'accord. Mais je veux un code couleur pour « ce que je ne ferai pas », j'ai de quoi remplir l'année.
+8. L'année est déjà remplie ? Alors il ne reste que moi à placer, entre deux cases.
+9. Tu as mis les anniversaires de ma famille ? Alors il est vraiment partagé : ils savent tous où je serai.
+10. Je regarde, mais je ne touche à rien. Sur ce calendrier, tout ce qui bouge nous coûte une dispute.
+11. Je cherche le jour où il ne se passe rien. C'est le seul qui m'intéresse.
+12. Regarde, tu dis. Je regarde : c'est la première fois que je vois la fin de l'année avant le début.
+
+---
+
+## J2-J : Le premier week-end (couple)
+
+**Contexte** : couple
+**Situation** : Samedi matin, le premier week-end de janvier, vers dix heures. Tu es sous la couette, volets fermés, et ton ou ta partenaire, déjà habillé, ouvre la porte de la chambre.
+**Phrase reçue** : « Tu comptes te lever aujourd'hui ? »
+
+1. Je ne m'engage pas : le premier week-end de janvier, on est tous en période d'essai.
+2. Aujourd'hui ? Je ne me suis pas encore décidé pour l'année, laisse-moi décider du jour.
+3. Je compte, justement : si je me lève maintenant, il me reste vingt-neuf jours de janvier à tenir debout. Il faut s'économiser.
+4. Je me lèverai quand l'idée sera plus proche de moi que la couette.
+5. Je compte surtout sur toi pour me dire qu'on n'est pas obligé.
+6. Je me lève dès que ma volonté a fini de charger.
+7. Je compte me lever, oui. Dès que quelqu'un m'apporte la preuve que dehors, c'est mieux qu'ici.
+8. Aujourd'hui, c'est le premier week-end de l'année : tout le monde dort encore en secret.
+9. « Compter », c'est un grand mot. Je dirais plutôt que j'espère, sans m'engager.
+10. Aujourd'hui, je ne compte pas. Je me repose de tout ce que j'ai compté en décembre.
+11. Me lever, oui. Mais pas aujourd'hui : on m'a dit que l'année avait besoin de temps pour démarrer.
+12. Je me lève dès que tu m'expliques pourquoi tu es déjà habillé.
+
+---
+
+## J2-K : L'anniversaire surprise (couple)
+
+**Contexte** : couple
+**Situation** : Un matin de janvier, au petit déjeuner, ton ou ta partenaire pose sa tasse. Son anniversaire est dans quelques jours et il ou elle te regarde par-dessus.
+**Phrase reçue** : « Pour mon anniversaire, surprends-moi, mais pas n'importe comment. »
+
+1. Tu me demandes de te surprendre ? Dis-moi d'abord ce qui te surprendrait, que je vérifie que ce n'est pas déjà fait.
+2. Pas n'importe comment : alors comment ? Donne-moi au moins la liste de ce qui me ferait passer pour quelqu'un d'attentionné.
+3. « Surprends-moi » : c'est la phrase qui me demande de deviner. Je te surprendrai en ne devinant pas.
+4. Je préfère le « n'importe comment », c'est celui où j'ai de vraies chances de réussir.
+5. Je te surprendrai. Tu seras surpris de voir à quel point tu ne l'auras pas vu venir. Moi non plus.
+6. Pas n'importe comment, d'accord. Je commence par le bon jour : c'est bien le 9 ?
+7. Une surprise qui ne soit pas n'importe quoi, ça me laisse un petit couloir. J'y marche sur la pointe des pieds.
+8. Surprends-moi, dis-tu. Je commence par ne pas te demander ce que tu veux.
+9. Pour te surprendre, il faut que tu me dises ce que tu veux sans le dire. Je m'y mets.
+10. Si tu veux être surpris, il va falloir arrêter de regarder ce que je cache derrière le dos.
+11. « Pas n'importe comment » : ça m'élimine déjà quatre idées, dont les deux meilleures.
+12. Je te surprendrai avec ce que tu as déjà demandé. Ça marche mieux avec ta mémoire qu'avec la mienne.
+
+---
+
+## J2-L : Le compte des fêtes (couple)
+
+**Contexte** : couple
+**Situation** : Un soir de début janvier, à la table de la salle à manger, ton ou ta partenaire ouvre le relevé de la banque sur l'ordinateur, le doigt déjà au-dessus de la souris.
+**Phrase reçue** : « Donne-moi un chiffre : on a dépensé combien pour les fêtes, d'après toi ? »
+
+1. Je te donne un chiffre que tu peux supporter. Toi, tu regardes celui qui est vrai.
+2. Un chiffre honnête, ou un chiffre qu'on pourra encore aimer demain ?
+3. Je dis zéro. Le reste, ce sont des cadeaux, ça ne se compte pas.
+4. Je dirais trois chiffres. Je n'ai pas dit lesquels.
+5. Je t'en donne deux : celui d'avant que tu regardes, et celui d'après. Ce sont rarement les mêmes.
+6. J'ai arrêté de compter en décembre : quand on aime, on ne compte pas. Je te laisse compter.
+7. Moins que l'an dernier. Je le dis toujours, et l'an dernier, je l'ai dit aussi.
+8. Regarde d'abord, je te dirai ensuite si je suis surpris. Je suis un très bon acteur.
+9. D'après moi ? C'est ce que tu fais, demander mon avis sur ce que tu as sous les yeux. Je te donne le chiffre, toi tu vérifies mon talent.
+10. Un chiffre, je n'en ai pas. J'ai une ambiance.
+11. Je te donne le chiffre, et tu me donnes le droit de ne pas m'en souvenir.
+12. D'après moi, exactement ce qu'il fallait. Je te conseille de ne pas me croire avant d'avoir regardé.
+
