@@ -37,3 +37,23 @@ Règle : une réplique est retenue quand les deux critiques à l'aveugle (A et B
 | L2-G | G9 | G4 | départage (3e lecteur) |
 | L2-H | H10 | H10 | retenue : H10 « Moi, je fais du bruit toute l'année sans prévenir. Vous êtes plus organisé. » |
 | L2-I | I2 | I2 | retenue : I2 « Je pars dès que je retrouve ma voiture. Suivez-moi, on cherchera à deux. » (situation à retoucher : tu ne marches pas « vers ta voiture ») |
+
+## Lot 1 (famille, couple, sport)
+
+| Situation | A | B | Décision |
+|---|---|---|---|
+| L1-A | n°1 | n°2 | départage |
+| L1-B | n°1 | n°2 | départage |
+| L1-C | n°3 | n°3 | retenue : « Un 26 décembre qui commence à 14 h. » (question pensée pour un enfant : situation à reformuler pour un adulte) |
+| L1-D | aucune | n°9 | départage (sinon à refaire) |
+| L1-E | n°5 | n°6 | départage |
+| L1-F | n°11 | aucune | départage (sinon à refaire à partir de « n'importe laquelle ») |
+| L1-G | n°5 | n°9 | départage |
+| L1-H | n°2 | n°6 | départage (thème saturé selon A) |
+| L1-I (patinoire) | n°2 | n°2 | retenue en concurrence avec L3-I (deux patinoires) : le départage garde une seule des deux, l'autre sport est refait |
+
+## Bilan au 07/12
+
+- Retenues : 3 étalons + lot 3 : 6 (A, C, D, G, H, I) + lot 2 : 7 (A, B, D, E, F, H, I) + lot 1 : 2 (C, I) = 18, dont deux patinoires (une seule gardée) : 17.
+- Départage (3e lecteur à l'aveugle) : L3-F, L2-G, L1-A, L1-B, L1-D, L1-E, L1-F, L1-G, L1-H, et le choix entre L1-I et L3-I.
+- Vague 2 (situations refaites) : L3-B (amis), L3-E (soirée), L2-C (boulot), un sport autre que patinoire et ski ; plus L1-D et L1-F si le départage ne trouve rien.
