@@ -182,3 +182,11 @@ Total ferme : 28 sur 30. Départage 4 : V4-D, et arbitrage des réserves de V4-A
 Ces deux fiches changent de phrase reçue ou de cadre : elles repassent à l'aveugle dans le contrôle des 30 (règle d'or s18).
 
 **30 fiches** : les 25 de `fiches-v3.json` + V3-B 9, V3-F 8, V4-E 5, V4-D 3, V4-B 9.
+
+## Contrôles v4 et vague 5
+
+Contrôle v4 justesse : les répliques des neveux (V3-B 9) et des places d'humoriste (V4-D 3) tombent (chute qui décrit la scène ; chute qui est une réserve, idée déjà entendue). Retirées en v5 (28 fiches corrigées, tics ramenés au niveau de décembre). Retouche de la session : « deuxième souffle » → « second souffle » (expression consacrée, proposée par la justesse), à revérifier au contrôle.
+
+Vague 5, critiques A et B concordantes : **V5-D 2** (« Si on le jette, je n'aurai plus rien à ne pas mettre. ») et **V5-C 2** (« Du coin, oui. Je ne connais que les adresses qui ont fermé. »). V5-A et V5-B écartées (thèmes-mèmes, décors déjà pris).
+
+**30 fiches** : les 28 de `fiches-v5.json` + V5-D 2 + V5-C 2.
