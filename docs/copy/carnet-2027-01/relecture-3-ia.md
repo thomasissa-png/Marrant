@@ -139,3 +139,62 @@ Je n'ai pas compté comme défaut deux choses, parce que décembre fait la même
 - `exercice` : « Dis « J'ai compté » avec le sérieux d'un huissier, » → « Dis « J'ai compté » en levant les yeux de l'écran, »
 
 **16 (10)** : rien à corriger.
+
+**17 (7)**
+- `pourquoi` : « « Reine » désigne d'ordinaire une personne, et tu y mets une part de galette : la deuxième, évidemment, la seule qui te reste fidèle. Le règne commence par une régularisation de ton assiette. » → « On te demande de choisir une personne, et tu choisis la part suivante : à peine roi, tu fais passer la galette avant la cour. »
+- `siTendu` : « Merci ! Je laisse la couronne à qui la veut, je suis surtout content de la galette. » → « Je choisis la personne qui a fait la galette, c'est la moindre des choses. »
+- `exercice` : « puis baisse la voix pour « la deuxième part », comme une confidence de cour. » → « puis baisse la voix pour « la deuxième part », les yeux sur le plat. »
+
+**18 (8)**
+- `pourquoi` : « Ta grand-mère a demandé d'étaler, et tu étales, en effet : sur quelques heures, avec une jolie régularité. « Petit à petit » garde son sens, c'est l'échelle de temps qui change. » → « Tu promets exactement ce qu'elle demande, petit à petit, et tu changes seulement la durée : son enveloppe devait tenir jusqu'à l'été, elle tiendra jusqu'au goûter. »
+
+**19 (8)**
+- `accroche` : « Un soir, ton ou ta partenaire, sous un plaid sur le canapé, renifle en te regardant d'un air de martyr » → « Un soir, ton ou ta partenaire renifle sous un plaid sur le canapé et te regarde longuement »
+- `pourquoi` : « Tu couvais déjà le même, et tu as laissé passer l'autre en premier, comme à la boulangerie. La file d'attente existe aussi pour les virus, et tu respectes l'ordre d'arrivée. » → « Tu couvais le même depuis jeudi, et tu as eu la politesse de laisser passer l'autre, comme à la boulangerie. Maintenant que c'est ton tour, il va falloir partager le plaid. »
+
+**20 (8)**
+- `pourquoi` : « Tu rends la taille saisonnière : elle varie comme les prix, et tu laisses entendre que tu changes de mois en même temps qu'elle. « Février » fait de ce pull trop petit un rendez-vous plutôt qu'un échec. » → « Pendant les soldes, les prix baissent de semaine en semaine, et tu comptes sur ta taille pour faire pareil. En février, les fêtes seront loin, et le pull t'ira peut-être. »
+
+**21 (8)**
+- `pourquoi` : « Ton silence passe pour une politesse : un vœu mérite une réponse en face, donc il attend un rendez-vous. Avec « mars », le retard a même une date, comme une promesse en bonne et due forme. » → « Tu fais passer ton silence pour de la délicatesse : un vœu, ça se rend en face. Vous voilà en face, au marché, et tu proposes quand même mars. »
+- `exercice` : « puis dis la réplique face à un ami en ton de rendez-vous pris. Laisse un temps avant « mars ». » → « puis dis la réplique comme quelqu'un qui consulte son agenda, en ralentissant sur « mars ». »
+
+**22 (10)** : rien à corriger. L'image du tableau dans le `pourquoi` et le « guide de musée » de l'exercice vont ensemble, donc je garde le « ton de métier » ici.
+
+**23 (8)**
+- `pourquoi` : « Ton ami n'a pas eu besoin de vérifier la carte : il lui suffisait de l'affirmer. Tu constates que sa phrase a déplacé la route, et que le détour s'efface dès qu'on le décrète. » → « Ton ami n'a pas regardé la carte, il a annoncé l'itinéraire, et tu fais comme si sa phrase avait déplacé la route. Le détour est toujours là, mais c'est toi qui le fais. »
+- `exercice` : « Dis « Ça n'était pas sur ma route » comme un constat, » → « Dis « Ça n'était pas sur ma route » d'un ton las, »
+
+**24 (7)**
+- `titre` : « Le silence de l'assiette » → « La fourchette reposée » (« Le silence de… » reprend « Le silence du premier verre », 2026-11-30)
+- `pourquoi` : « Ton père a un avis sur la méthode, et tu lui proposes de faire la démonstration : un avis ne coûte rien, des cartons coûtent un samedi. Il a désormais le choix entre se taire et soulever. » → « Ton père a un avis sur la méthode, et tu le prends au mot : samedi, il pourra la montrer, un carton dans chaque main. »
+- `exercice` : « Marque un petit temps, puis lâche « Tu feras les cartons autrement » en tendant la main devant toi, paume vers le haut, à hauteur de poitrine. » → « Marque un petit temps, puis dis « Tu feras les cartons autrement » en tendant la main devant toi, paume vers le haut. »
+
+**25 (8)**
+- `pourquoi` : « Tu tiens ta promesse de brièveté en deux phrases : le remerciement, puis l'urgence. Le feu sur la table passe devant toute éloquence, et le gâteau offre la meilleure raison de couper court. » → « Tu promets d'être bref et tu tiens parole : un merci, puis l'alerte, donnée comme une simple information pendant que les bougies coulent sur le glaçage. »
+- `exercice` : « puis baisse les yeux vers le gâteau et lâche « Il y a un gâteau en feu » » → « puis baisse les yeux vers le gâteau et dis « Il y a un gâteau en feu » »
+
+**26 (8)**
+- `pourquoi` : « La consigne a rayé quatre idées de ta liste, et ce sont les deux meilleures qui partent avec. Ta liste était donc courte, et ses plus beaux numéros étaient justement ceux qu'on ne peut pas offrir. » → « « Pas n'importe comment » a rayé quatre idées, dont tes deux préférées, et on devine sans peine à quoi elles ressemblaient. »
+- `exercice` : « avec la moue d'un chef de projet. » → « avec une moue de regret. »
+
+**27 (7)**
+- `pourquoi` : « « D'un coup » avait un sens plus ancien, et tu le lui rends : un choc. Le carrelage est le premier à répondre quand on entre sans précaution, et il frappe plus fort que l'eau n'accueille. » → « Ton ami dit « d'un coup » pour « sans réfléchir », et toi, tu l'entends au sens de la bosse : la dernière fois, avant l'eau, il y a eu le carrelage. » (« un sens plus ancien » est faux : rien n'en atteste.)
+- `exercice` : « Dis « D'un coup » en ancien combattant, tape deux fois du plat de la main sur le sol, puis lâche « Le coup venait du carrelage ». » → « Dis « Je suis entré d'un coup une fois » en te frottant le coude, tape deux fois du plat de la main sur le sol, puis dis « Le coup venait du carrelage ». » (la réplique ne commence pas par « D'un coup »)
+
+**28 (8)**
+- `pourquoi` : « Sa phrase prétend rassurer, mais elle fait le contraire : on ne dit « personne ne regarde » qu'à voix haute, devant des gens qui, après ça, se mettent à regarder. La consigne annule son propre effet. » → « Pour couvrir la musique, il a crié « personne ne regarde », et c'est cette phrase qui a fait tourner les têtes vers vous. »
+- `exercice` : « puis lâche « Ils regardent » en désignant » → « puis dis « Ils regardent » en désignant »
+
+**29 (8)**
+- `pourquoi` : « Tu rabaisses la dette d'un étage : de resto à sandwich, la facture a maigri sans que personne ait signé. Ta mémoire fait pour toi le travail d'une renégociation, en ta faveur. » → « De resto à sandwich, la dette a fondu sans que personne ait rien signé : c'est ta mémoire qui a mené la négociation. Ton ami, lui, a la date dans son téléphone. »
+
+**30 (7)**
+- `pourquoi` : « Tu coupes le geste en deux étapes, comme une mission : le départ, que tu assures, et l'arrivée, que tu confies à quelqu'un d'autre, avec le vocabulaire de l'organisation. Le mot « atterrir » donne des ailes à la crêpe, et le sol pour destinataire. » → « Tu gardes la partie facile du geste et tu délègues l'autre, comme au bureau, à la personne la plus proche : celle qui attend son assiette à côté de la poêle. »
+- `exercice` : « Tiens une poêle ou une casserole et fais un petit mouvement de poignet en disant « Sauter, oui ». Suis une trajectoire du regard vers le plafond, puis dis « Atterrir, je délègue » en désignant quelqu'un d'un geste de chef. » → « Tiens une poêle par le manche et fais un petit mouvement de poignet en disant « Sauter, oui ». Suis une trajectoire du regard vers le plafond, puis dis « Atterrir, je délègue » en tendant la poêle à quelqu'un d'imaginaire. »
+
+## Hors périmètre (à arbitrer, rien n'a été modifié)
+
+1. **Deux `onTeDit` réclament un « petit discours »** : fiche 13 (« un roi, ça fait un petit discours ! ») et fiche 25 (« un petit discours avant de souffler ! »). Les répliques dépendent de cette demande, donc je n'y touche pas. Le lecteur qui lit le carnet en entier verra la répétition.
+2. **Trois fiches sur la galette** (11, 13, 17) avec fève, couronne et roi, dont deux un dimanche. C'est cohérent avec le mois. Je le signale seulement pour l'équilibre du carnet.
+3. **Les corrections de cette relecture n'ont pas été relues à l'aveugle.** Comme le veut la règle d'or (P0 s18), il faut les faire relire avant toute mise en ligne.
