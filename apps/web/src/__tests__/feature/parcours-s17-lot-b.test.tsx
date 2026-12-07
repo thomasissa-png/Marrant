@@ -9,6 +9,7 @@ import { FIN_ETAPE_1 } from "@/config/textes/cta-pages";
 import userEvent from "@testing-library/user-event";
 import { ParcoursDetail, type PathData } from "@/components/parcours/parcours-detail";
 import { avecOuSansGluon, courbe, lie } from "../helpers/texte-normalise";
+import { installerFauxObservateur, retirerFauxObservateur, voirTout } from "../helpers/faux-observateur";
 
 jest.mock("@/components/ui/progress-bar", () => ({
   ProgressBar: (props: Record<string, unknown>) => (
@@ -79,6 +80,7 @@ beforeEach(() => {
   sessionStorage.clear();
   window.history.replaceState(null, "", "/parcours/confiance");
 });
+afterEach(() => retirerFauxObservateur());
 
 describe("A2 : « Parcours terminé ! » et carte de fin pilotés par le serveur", () => {
   it("étape à 100 XP au milieu d'un parcours de 4 : jamais « Parcours terminé ! »", async () => {
@@ -281,11 +283,16 @@ describe("Visiteur (D1), quiz accessible (F17), retour d'exercice, événements"
 
   it("événements : parcours-ouvert (src lu dans l'URL), etape-ouverte auto puis manuel, mur de validation", async () => {
     window.history.replaceState(null, "", "/parcours/confiance?src=blog");
+    installerFauxObservateur();
     render(<ParcoursDetail slug="confiance" initialPath={buildPath([50, 75])} />);
     await waitFor(() =>
       expect(mockTrack).toHaveBeenCalledWith("parcours-ouvert", { parcours: "confiance", statut: "visiteur", src: "blog" }),
     );
     expect(mockTrack).toHaveBeenCalledWith("etape-ouverte", { parcours: "confiance", etape: 1, statut: "visiteur", declencheur: "auto" });
+    // s27 (chantier 0) : `mur-vu` quand le mur est à l'écran, plus au montage.
+    expect(mockTrack).not.toHaveBeenCalledWith("mur-vu", expect.anything());
+    voirTout();
+    retirerFauxObservateur();
     expect(mockTrack).toHaveBeenCalledWith("mur-vu", { type: "parcours-validation", src: "confiance", etape: 1 });
     // Finition du tour 3 (T3) : tant que la carte de fin d'étape 1 est affichée, l'étape 2 n'est pas
     // répétée dans la liste ; on referme l'étape 1, l'étape 2 revient.

@@ -84,6 +84,21 @@ export function useLettreVu(ref: RefObject<HTMLElement>, actif: boolean, mesure:
 }
 
 /**
+ * s27 (plan conversion, chantier 0) : `lettre-focus` au premier focus du champ e-mail, une seule fois par bloc
+ * et par vue de page (le bloc reste monté entre formulaire, envoi et succès). Sépare « jamais commencé » de
+ * « commencé puis abandonné » entre `lettre-vu` et `lettre-envoi`. Propriétés : `emplacement`, et `slug` /
+ * `position` quand le bloc les a (mêmes valeurs que `lettre-vu`). Jamais l'adresse ni le contenu du champ.
+ */
+export function useLettreFocus(emplacement: LettreEmplacement, slug?: string, position?: string): () => void {
+  const envoye = useRef(false);
+  return useCallback(() => {
+    if (envoye.current) return;
+    envoye.current = true;
+    trackUmami("lettre-focus", { emplacement, ...(slug ? { slug } : {}), ...(position ? { position } : {}) });
+  }, [emplacement, slug, position]);
+}
+
+/**
  * `ignorerDrapeau` : `/lettre?statut=invalide|erreur` (QA s21 m1). Le bandeau
  * renvoie vers « le formulaire de cette page » : il doit être là, même si une
  * inscription en attente est mémorisée dans ce navigateur.

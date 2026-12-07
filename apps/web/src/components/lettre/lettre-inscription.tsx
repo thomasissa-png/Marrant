@@ -11,7 +11,7 @@ import {
   type LettreEmplacement,
 } from "@/config/lettre";
 import { TEXTES_LETTRE } from "@/config/textes/lettre-s21";
-import { useLettreInscription, useLettreVu } from "@/hooks/use-lettre-inscription";
+import { useLettreFocus, useLettreInscription, useLettreVu } from "@/hooks/use-lettre-inscription";
 import { isPremiumPlan } from "@/lib/parcours-access";
 import { cn } from "@/lib/utils";
 import { NBSP, frPonctuation, lierComposes } from "@/lib/fr-typo";
@@ -133,6 +133,8 @@ export function LettreInscription({
   const echelleEspace = ESPACE_CLIENT_PUBLIE && plein;
 
   useLettreVu(sectionRef, LETTRE_INSCRIPTIONS_OUVERTES && !isPremium && !sansMesureVu, mesure, mesureBlog);
+  // s27 (chantier 0) : `lettre-focus`, une fois par bloc, au premier focus du champ e-mail (aucune donnée personnelle).
+  const signalerFocus = useLettreFocus(emplacement, slug, positionBlog);
 
   // E-mail du compte pré-rempli (modifiable) tant que la personne n'a rien tapé.
   useEffect(() => {
@@ -265,6 +267,7 @@ export function LettreInscription({
                 readOnly={occupe}
                 placeholder={T.placeholder}
                 value={email}
+                onFocus={signalerFocus}
                 onChange={(e) => {
                   setModifie(true);
                   setEmail(e.target.value);

@@ -1,11 +1,12 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useRef, useState } from "react";
 import Link from "next/link";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { YouTubePlayer } from "@/components/ui/youtube-player";
 import { trackUmami } from "@/lib/umami";
+import { useMurVuRef } from "@/components/premium/use-mur-vu";
 import { stripEmDashes } from "@/lib/em-dash";
 import { frTypo, frTypoParcours } from "@/lib/fr-typo";
 import { frenchQuizQuotes } from "@/lib/parcours-labels";
@@ -37,12 +38,11 @@ const CONTOUR_NEUTRE = "border border-border-input bg-transparent text-text-prim
  * Aucun contenu payant reçu.
  */
 export function LockedStepPreview({ step, slug }: { step: Step; slug: string }) {
-  // Mur vu (audit s16 reco 17) : une fois par aperçu ouvert.
-  useEffect(() => {
-    trackUmami("mur-vu", { type: "parcours-etape", src: slug, etape: step.order });
-  }, [slug, step.order]);
+  // Mur vu (audit s16 reco 17) : une fois par aperçu ouvert. s27 (chantier 0) : quand l'aperçu est à l'écran.
+  const murRef = useRef<HTMLDivElement>(null);
+  useMurVuRef(murRef, true, { type: "parcours-etape", src: slug, etape: step.order });
   return (
-    <div className="space-y-3 rounded-lg bg-background-elevated p-4">
+    <div ref={murRef} className="space-y-3 rounded-lg bg-background-elevated p-4">
       {(step.moduleDetail || step.why) && (
         <div>
           {/* s17 tour 2 (DES-2-06) : label comme dans l'étape ouverte, corps limité à ≈ 70 caractères par ligne. */}
@@ -90,9 +90,11 @@ export function ValidationWall({
   /** Étape 2 (aperçu public) pour la carte `CarteEtapeSuivante`. */
   etapeSuivante?: Step | null;
 }) {
-  useEffect(() => {
-    trackUmami("mur-vu", { type: "parcours-validation", src: slug, etape: 1 });
-  }, [slug]);
+  // s27 (chantier 0) : `mur-vu` quand le mur de fin d'étape 1 est à l'écran (il est sous toute l'étape 1), plus au montage.
+  // Clé : la variante courte (quiz en cours) cède la place au mur complet sans démontage, on observe alors le nouveau bloc.
+  const murRef = useRef<HTMLDivElement>(null);
+  const murCourt = quizPending || !isParcoursSlug(slug);
+  useMurVuRef(murRef, true, { type: "parcours-validation", src: slug, etape: 1 }, murCourt ? "court" : "complet");
   // s26, espace ouvert seulement (règle de Thomas : un seul aplat violet par écran ; l'en-tête collant porte le plein
   // d'offre) : « Passer à l'étape 2 » en contour, même libellé, même lien, même gabarit. Fermé : plein. s26 tour 2 (P3) :
   // contour NEUTRE (ce bouton n'est pas l'objet Premium : plus de bord violet dans le corps des étapes).
@@ -104,9 +106,9 @@ export function ValidationWall({
     // sous 400 px, la marge interne du fermé (`CORPS_APPEL_MOBILE`, 6 px) ; libellé centré, 34 px de jeu.
     ESPACE_CLIENT_PUBLIE ? cn(CONTOUR_NEUTRE, "max-[399px]:px-1.5") : CORPS_APPEL_MOBILE,
   );
-  if (quizPending || !isParcoursSlug(slug)) {
+  if (murCourt) {
     return (
-      <div className="mt-2 border-t border-border pt-4 text-center">
+      <div ref={murRef} className="mt-2 border-t border-border pt-4 text-center">
         <p className="text-sm text-text-secondary">{frTypo(VALIDATION_ETAPE.texte)}</p>
         {/* Revue v3 m6 : même destination que le plein principal (visiteur : /register, src=parcours-etape). */}
         <Link href={finEtape1Href ?? href} className={plein}>
@@ -118,7 +120,7 @@ export function ValidationWall({
     );
   }
   return (
-    <div className="mt-2 space-y-4 border-t border-border pt-4" data-fin-etape-1>
+    <div ref={murRef} className="mt-2 space-y-4 border-t border-border pt-4" data-fin-etape-1>
       <p className="text-center font-display text-xl font-bold text-text-primary">{frTypo(FIN_ETAPE_1.titre)}</p>
       {etapeSuivante && (
         <CarteEtapeSuivante

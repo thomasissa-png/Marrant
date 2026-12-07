@@ -22,6 +22,7 @@ import {
 } from "@/config/textes/offre";
 import { CARTE_PREMIUM } from "@/config/textes/cta-articles-accueil";
 import { normalise } from "../helpers/texte-normalise";
+import { installerFauxObservateur, retirerFauxObservateur, voir } from "../helpers/faux-observateur";
 import { MESURE_USAGE_DATE_TEXTES } from "@/config/mesure-usage";
 import { RESILIATION_DATE_TEXTES, RESILIATION_PAGE_OUVERTE } from "@/config/resiliation";
 
@@ -170,13 +171,25 @@ describe("accueil : bloc Premium", () => {
 });
 
 describe("mesure et accessibilité", () => {
-  it("useMurVu : un seul mur-vu par montage, seulement une fois visible", () => {
-    const { rerender } = renderHook(({ visible }) => useMurVu(visible, "conseils"), { initialProps: { visible: false } });
-    expect(mockTrack).not.toHaveBeenCalled();
-    rerender({ visible: true });
-    rerender({ visible: true });
-    expect(mockTrack).toHaveBeenCalledTimes(1);
-    expect(mockTrack).toHaveBeenCalledWith("mur-vu", { type: "conseils", src: "conseils" });
+  it("useMurVu : un seul mur-vu par montage, seulement une fois le mur à l'écran (s27 chantier 0)", () => {
+    installerFauxObservateur();
+    try {
+      const mur = document.createElement("section");
+      mur.setAttribute("data-mur-liste", "conseils");
+      document.body.appendChild(mur);
+      const { rerender } = renderHook(({ visible }) => useMurVu(visible, "conseils"), { initialProps: { visible: false } });
+      expect(mockTrack).not.toHaveBeenCalled();
+      rerender({ visible: true });
+      expect(mockTrack).not.toHaveBeenCalled();
+      voir(mur, 1);
+      rerender({ visible: true });
+      voir(mur, 1);
+      expect(mockTrack).toHaveBeenCalledTimes(1);
+      expect(mockTrack).toHaveBeenCalledWith("mur-vu", { type: "conseils", src: "conseils" });
+      mur.remove();
+    } finally {
+      retirerFauxObservateur();
+    }
   });
 
   it("barre de progression nommée par son libellé (axe aria-progressbar-name)", () => {

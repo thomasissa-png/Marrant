@@ -4,6 +4,7 @@ import userEvent from "@testing-library/user-event";
 import { ParcoursDetail } from "@/components/parcours/parcours-detail";
 import { useUserStore } from "@/stores/user-store";
 import { avecOuSansGluon, courbe, lie } from "../helpers/texte-normalise";
+import { installerFauxObservateur, retirerFauxObservateur, voirTout } from "../helpers/faux-observateur";
 
 // Mock progress bar
 jest.mock("@/components/ui/progress-bar", () => ({
@@ -123,6 +124,7 @@ beforeEach(() => {
 afterEach(() => {
   jest.restoreAllMocks();
   (global.fetch as jest.Mock).mockRestore?.();
+  retirerFauxObservateur();
 });
 
 describe("ParcoursDetail — enriched content", () => {
@@ -249,6 +251,7 @@ describe("ParcoursDetail — enriched content", () => {
   });
 
   it("D1 s17 : visiteur, l'étape 2 est marquée « Fait partie de Premium » et s'ouvre sur l'aperçu", async () => {
+    installerFauxObservateur();
     render(<ParcoursDetail slug="machine-a-cafe" />);
     await waitFor(() => {
       expect(screen.getByText("L’art du timing social")).toBeInTheDocument();
@@ -258,6 +261,10 @@ describe("ParcoursDetail — enriched content", () => {
     const header = screen.getByRole("button", { name: /Étape 2 : L’art du timing social/ });
     await userEvent.click(header);
     expect(screen.getByText(/^Tout ouvrir\s·/)).toBeInTheDocument();
+    // s27 (chantier 0) : `mur-vu` quand l'aperçu est à l'écran, plus au montage.
+    expect(mockTrack).not.toHaveBeenCalledWith("mur-vu", expect.anything());
+    voirTout();
+    retirerFauxObservateur();
     expect(mockTrack).toHaveBeenCalledWith("mur-vu", { type: "parcours-etape", src: "machine-a-cafe", etape: 2 });
   });
 
@@ -518,12 +525,17 @@ describe("ParcoursDetail — étapes 2+ réservées aux abonnés Premium (lot M2
     });
     (global.fetch as jest.Mock).mockResolvedValue({ ok: true, json: async () => progressAfterStep1 });
 
+    installerFauxObservateur();
     render(<ParcoursDetail slug="machine-a-cafe" />);
 
     await waitFor(() => {
       expect(screen.getByText(/^Tout ouvrir\s·/)).toBeInTheDocument();
     });
     // Audit s16 (reco 17) : le mur de l'étape 2 est mesuré.
+    // s27 (chantier 0) : `mur-vu` quand l'aperçu est à l'écran, plus au montage.
+    expect(mockTrack).not.toHaveBeenCalledWith("mur-vu", expect.anything());
+    voirTout();
+    retirerFauxObservateur();
     expect(mockTrack).toHaveBeenCalledWith("mur-vu", { type: "parcours-etape", src: "machine-a-cafe", etape: 2 });
     // s17 QA-13 : pas de barre immobile pour un non-abonné.
     expect(screen.queryByTestId("progress-bar")).not.toBeInTheDocument();

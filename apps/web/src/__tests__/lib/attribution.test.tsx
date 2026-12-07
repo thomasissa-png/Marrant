@@ -133,6 +133,8 @@ describe("trackUmami : origine et contenu sur les événements du tunnel", () =>
         "lettre-envoi",
         "lettre-echec",
         "lettre-confirmee",
+        // s27 (plan conversion, chantier 0) : premier focus du champ e-mail.
+        "lettre-focus",
         // s21 (blocs d'appel A) : ouverture et échec de Stripe Checkout.
         "checkout-ouvert",
         "checkout-echec",
