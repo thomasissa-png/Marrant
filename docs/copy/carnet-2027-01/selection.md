@@ -86,3 +86,5 @@ Gardées : J1-G 11, J1-H 11, J2-A 7 (distinct du 10-07), J2-K 11 (distinct du 12
 | À repasser à l'aveugle | 3 (J1-A 5, J3-J 1, J2-I 3) |
 | Vague 1 en cours | 8 situations |
 | Vague 2 | 6 situations (remplacent J1-C, J1-K, J2-E, J2-G, J3-K, plus une de marge) |
+
+Note vague 1 : V1-A reprend la phrase reçue de J1-A (« déconnecté »), dont la réplique n°5 est reprise dans un nouveau cadre en R-1 (vague 2). Une seule des deux entrera au carnet.
