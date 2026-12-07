@@ -75,3 +75,7 @@ Gardées : L3-F n°7, L2-G n°4, L1-A n°1, L1-B n°2, L1-E n°6, L1-F n°11, L1
 | V2-B (soirée, « points communs ») | n°1 | n°7 | départage |
 | V2-C (boulot, « juste pour les fautes ») | n°6 | n°7 | départage |
 | V2-D (sport, yoga) | aucune (n°7 la plus proche) | n°7 | départage (situation jugée faible par A) |
+
+Départage de la vague 2 (`departage-vague2.md`) : V2-B n°1 gardée (la situation doit dire que l'hôte avait promis une soirée « tranquille ») ; V2-C n°6 gardée ; V2-D aucune (situation peu crédible : consigne donnée à toute la salle, personne ne répond à voix haute).
+
+Bilan : 28 retenues. Il en manque 2 : la vague 3 (2 situations « amis ») peut les fournir ; le sport reste à 1 (patinoire), ce qui est acceptable (octobre n'en avait aucune).
