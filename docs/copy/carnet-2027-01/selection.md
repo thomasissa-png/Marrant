@@ -103,3 +103,19 @@ Note vague 1 : V1-A reprend la phrase reçue de J1-A (« déconnecté »), dont 
 | V1-H danser | 2, 11 | 2, 6, 11 | **Retenue : 2** (proche du karaoké d'octobre : à espacer dans le carnet) |
 
 Total ferme après vague 1 : **25 sur 30**. En attente : V1-A ou R-1, V1-E, R-2, R-3 et les 6 situations de la vague 2.
+
+## Vague 2 : croisement des critiques A et B
+
+| Situation | A « = » | B « = » | Décision |
+|---|---|---|---|
+| V2-A recul (entretien annuel) | 2 | 2 | **Retenue : 2** |
+| V2-B salle d'attente | aucune | 11 | Écartée : situation faible pour A et B (« patienter / patient » trop évident) |
+| V2-C mère en voiture | 5 | 5, 7 | Écartée : A et B, scène doublon du 12-25 |
+| V2-D déménagement annoncé | 1 | 1 | **Retenue : 1** |
+| V2-E dette du resto | 7 | 7 | **Retenue : 7** (A : préciser ce que l'ami vérifie sur son téléphone) |
+| V2-F « presque rien à faire » | 1 | aucune | Écartée : A et B, même ressort que le 12-05 |
+| R-1 modem, appel de la sœur | < | = | Départage contre V1-A 4 (même phrase reçue) |
+| R-2 comptoir de bar | = | = | **Retenue** (J3-J 1 dans son nouveau décor) |
+| R-3 calendrier de l'année | < | < | Écartée |
+
+Total ferme après vague 2 : **29 sur 30**. Départage 2 en cours : V1-A 4 contre R-1 (une seule place), V1-E 1 contre 8.
