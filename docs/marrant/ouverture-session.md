@@ -15,9 +15,14 @@ Les tâches programmées (outils `list_triggers`, `create_trigger`, `delete_trig
    - « Marrant J+14 : SEO lot 1 et lettre blog » : une fois, le 09/12/2026 09h10 Paris (relevés décrits dans `docs/seo/plan-pages-qui-vendent-s27.md` §4, bilan dans `docs/marrant/bilan-j14-s27.md`).
    - « Marrant J+28 : bilan SEO et lettre » : une fois, le 23/12/2026 09h10 Paris (bilan dans `docs/marrant/bilan-j28-s27.md`).
    - « Marrant : validation du lot S51 (jeudi) » : une fois, le 10/12/2026 09h20 Paris (méthode v2, étape 5).
-   - « Marrant : production des carnets de décembre et janvier » : une fois, le 13/12/2026 10h00 Paris (demande de Thomas du 07/12).
+   - « Marrant : carnet du mois suivant (le 15) » : `CRON_TZ=Europe/Paris 43 9 15 * *` (garde-fou demandé par Thomas le 07/12 : carnet du mois suivant validé et en ligne avant le 25).
    Si une tâche attendue manque et que sa date n'est pas passée : la recréer. Si sa date est passée sans que son bilan existe dans le dépôt : faire le travail maintenant.
 4. Pourquoi rattachée à une session et pas « nouvelle session à chaque fois » : l'organisation ne permet pas de donner le connecteur Google Drive à une tâche qui crée sa propre session ; or la revue lit et écrit dans le vault.
+
+## 1 bis. Contrôles systématiques (exigence de Thomas du 07/12/2026 : « que ça n'arrive plus jamais »)
+
+1. **CI GitHub du dernier commit de la branche de travail** : vérifier son état à l'ouverture de session (`gh run list -R thomasissa-png/Marrant -b <branche> -L 3`), après CHAQUE push (code ou docs), et à chaque revue du samedi. Rouge = s'arrêter, trouver la cause, le dire à Thomas le jour même. Le 07/12, la CI était rouge depuis le 05/12 sans que la session le voie.
+2. **Contenus datés du site** : le carnet du mois en cours et, après le 20, celui du mois suivant doivent exister (`apps/web/src/data/carnet/AAAA-MM.json`) ; idem pour tout autre contenu à date (lettres, lettre hebdo, missions) listé dans `REPLIT_ACTIONS.md`. Le carnet de décembre 2026 a manqué du 01/12 au 07/12 : offre incomplète sur /abonnement.
 
 ## 2. Rattraper une revue manquée
 
@@ -32,6 +37,7 @@ Chaque revue (programmée ou rattrapée) se termine par un commit de `docs/socia
 ## 4. Prompt de la revue hebdomadaire (référence, à garder identique dans la tâche programmée ; méthode v2 depuis le 05/12/2026)
 
 > C'est samedi 15h05 : lance la revue hebdomadaire de Deviens Marrant (demande de Thomas du 26/11/2026), selon la méthode Claude × Grok v2 adoptée le 05/12/2026 : docs/social/methode-revue-hebdo-claude-grok-v2.md, avec les 5 ajustements de docs/founder-preferences.md (ligne du 05/12). Applique CLAUDE.md (Brief compris + Plan, délégation à @seo @geo @social @data-analyst, anti-timeout). git pull de la branche de travail ; relis le mémo de project-context.md, docs/marrant/ouverture-session.md, docs/social/referentiel-exigences-v*.md et docs/social/playbook-v*.md (versions les plus récentes), la dernière revue de docs/social/revues/ et le dernier prompt Grok de docs/social/.
+> 0. Contrôles systématiques (§1 bis) : CI GitHub du dernier commit de la branche verte (sinon cause trouvée et dite à Thomas) ; carnet du mois en cours présent, et celui du mois suivant après le 20.
 > 1. Santé du blog (pages et articles en 200, publications de la semaine, sitemap, /api/health).
 > 2. SEO : Search Console (compte de service du vault, téléchargé dans le scratchpad, jamais affiché ni commité), Bing Webmaster (BING_WEBMASTER_API_KEY), visibilité IA (10 questions fixes) ; comparaison à durée égale avec la semaine précédente et aux références de docs/seo/plan-pages-qui-vendent-s27.md ; recommandations seulement si pas ok.
 > 2 bis. Umami (UMAMI_API_KEY, NEXT_PUBLIC_UMAMI_WEBSITE_ID) : visiteurs et pages vues contre les 4 semaines précédentes ; sources ; pages d'entrée ; tunnel abonnement ; lettre ; espace abonné ; tendance 4 semaines.
