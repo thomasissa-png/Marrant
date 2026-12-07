@@ -143,3 +143,18 @@ Retouches de situation à appliquer en fiche (jamais la réplique) :
 - V2-E : dire clairement ce que l'ami vérifie sur son téléphone.
 - J2-B : rendre crédible le discours demandé au roi de la galette.
 - J2-A et R-1 sont deux appels en famille : espacer dans le mois, et si possible placer R-1 en face à face (la sœur au dîner du dimanche) sans toucher à la réplique.
+
+## Contrôle v2 et vague 3 (07/12)
+
+Contrôle v2 à l'aveugle : 18 fiches sur 26 à 10, corrections appliquées en v3. Arbitrage de la session : fiche des vœux (« J'avais pensé à mars ») retirée, report daté de trop avec la couette (« au printemps ») et le 12-28 (« en février »). Reste 25 fiches (`fiches-v3.json`).
+
+| Situation | A « = » | B « = » | Décision |
+|---|---|---|---|
+| V3-A plat unique au resto | 3 | 4 | Départage 3, 4 (B : 3e cadre amis + restaurant du mois) |
+| V3-B garder les neveux | 9 | 9 | **Retenue : 9** (décor à changer en fiche : pas le dimanche chez la sœur, déjà en 2027-01-02) |
+| V3-C colis | aucune | aucune | Écartée (la phrase reçue contient la chute) |
+| V3-D vélo prêté | 4 | 4 | Écartée : A et B, doublon du 12-09 et de la selle (2027-01-06) |
+| V3-E cagnotte | 2 | aucune | Écartée : A et B, doublon du 12-06 et du 11-21 |
+| V3-F coucher tôt | 8 | 8 | **Retenue : 8** (décor couple déjà chargé : scène hors du lit en fiche) |
+
+Total ferme : 27 sur 30. Vague 4 (5 situations, 3 à trouver) et départage V3-A en cours.
