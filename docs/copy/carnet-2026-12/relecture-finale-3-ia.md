@@ -84,7 +84,7 @@ Abstractions relevées dans les `pourquoi` : « tri affectif » (04), « protoco
   Pourquoi : R2, R4, geste de remplissage (le stylo).
 
 ### 06 Quinze euros maximum : 7/10
-- `pourquoi` : « Elle rappelle un plafond, tu le reçois comme un conseil dont tu avais besoin avant de t'engager trop haut. Le « merci » te fait passer pour quelqu'un de reconnaissant qu'on le cadre, et ton budget réel prend la parole. » → « Elle rappelle le plafond pour freiner les folies, et tu la remercies comme si elle venait de te sauver. Puis tu donnes ton chiffre : huit euros, à peine plus de la moitié du plafond qu'elle surveille. »
+- `pourquoi` : « Elle rappelle un plafond, tu le reçois comme un conseil dont tu avais besoin avant de t'engager trop haut. Le « merci » te fait passer pour quelqu'un de reconnaissant qu'on le cadre, et ton budget réel prend la parole. » → « Le plafond est là pour freiner les folies, et tu remercies ta collègue comme si elle venait de te sauver. Puis tu donnes ton chiffre : huit euros, à peine plus de la moitié du plafond qu'elle surveille. »
   Pourquoi : R5, R9, R11, « ton budget réel prend la parole » est une abstraction.
 
 ### 07 Le groupe a décidé : 8/10
@@ -111,4 +111,128 @@ Abstractions relevées dans les `pourquoi` : « tri affectif » (04), « protoco
 - `exercice` : « Tiens des clés imaginaires d'une main, désigne la chaise en face de toi de l'autre comme un maître d'hôtel, et dis la réplique sans sourire. » → « Désigne la chaise en face de toi d'un geste large de maître d'hôtel, et dis la réplique sans sourire, en baissant la voix sur « malheureusement ». »
   Pourquoi : les clés sont celles de l'ami, pas les tiennes (rôle inversé) ; R2, R4.
 
-<!-- FICHES -->
+### 11 Le clignotant qui attend : 7/10
+- `pourquoi` : « Tu avoues ton propre retard, et l'urgence change de camp : lui attend une place, toi tu cherches la tienne. Le « on » de la fin le recrute comme coéquipier, alors qu'il n'était venu que pour guetter. » → « Tu ne sais plus où est ta voiture, et c'est justement sa place qu'il attend. Le « on » de la fin le fait passer de guetteur à renfort : le voilà qui roule au pas derrière toi pour t'aider à trouver ce qu'il voulait te prendre. »
+  Pourquoi : « retard » est faux (tu as perdu ta voiture) ; R8, symétrie « lui… toi », R20 (« coéquipier » de novembre).
+- `exercice` : « Marche lentement dans ton couloir, les bras chargés de sacs imaginaires, en balayant le regard à droite et à gauche, puis dis la réplique avec un sourire d'équipier. » → « Marche lentement dans ton couloir en regardant à droite et à gauche, puis dis la réplique par-dessus ton épaule, en faisant signe de suivre sur « à deux ». »
+  Pourquoi : R2, R17 (déjà deux fois dans la fiche), « équipier » répète le `pourquoi`.
+
+### 12 Il ne fallait vraiment pas : 9/10
+- `exercice` : « comme pour y retrouver un ticket imaginaire. » → « comme pour y retrouver le ticket. »
+  Pourquoi : R2.
+
+### 13 N'importe quelle idée : 7/10
+- `pourquoi` : « Tu réponds vraiment à la demande, mais par une visite guidée : le panier devient un appartement où des objets séjournent depuis la rentrée. Tu avoues ton indécision tout en fournissant la liste. » → « Des idées, tu en as plusieurs : elles attendent dans ton panier depuis septembre, sans que tu te décides à payer. Ton ou ta partenaire n'a plus qu'à cliquer, ce que tu n'as pas osé faire en trois mois. »
+  Pourquoi : même métaphore du logement que la 02 (R3d), R6, R10, dernière phrase qui explique.
+- `exercice` : « Fais défiler un écran invisible sur ta paume, tourne-le vers quelqu'un, puis dis la réplique avec le calme d'un propriétaire qui ouvre sa porte. » → « Fais défiler ton téléphone, tourne l'écran vers quelqu'un, puis dis la réplique en appuyant sur « septembre ». »
+  Pourquoi : R2, R3a, R3d, R4.
+
+### 14 Le planning des chambres : 9/10
+- `pourquoi` : « Un seul détail sonore suffit, et ta mère le reconnaît avant la fin de ta phrase. » → « Ta mère reconnaît le « j'arrive » avant la fin de ta phrase. »
+  Pourquoi : « Un seul détail sonore suffit » commente au lieu de montrer.
+
+### 15 La dinde pour combien : 8/10
+- `pourquoi` : « Tu donnes le vrai chiffre, puis le chiffre officiel, deux versions de la liste d'invités énoncées devant la file. L'aveu glouton passe d'autant mieux que tu prends la peine de prévenir de ce que tu vas dire. » → « Tu avoues au boucher que la dinde est pour toi seul, puis tu lui confies le chiffre que tu donneras aux autres. Le mensonge est annoncé avant d'être servi, devant une file qui n'en perd pas un mot. »
+  Pourquoi : R14 (même ouverture que la 14), R9, la deuxième phrase explique pourquoi c'est drôle.
+
+### 16 Le bruit de samedi : 8/10
+- `pourquoi` : « Il présente ses excuses, tu les retournes en compliment : lui respecte le protocole, toi tu fais du bruit sans calendrier. Il craignait un reproche, il repart avec une médaille de civisme. » → « Un seul samedi de bruit, et il s'excuse une semaine à l'avance, quand toi, tu fais du bruit toute l'année sans prévenir personne. Il était venu demander pardon, il remonte l'escalier avec ses sacs et une médaille de civisme. »
+  Pourquoi : R5, R15, double symétrie « lui… toi », « protocole » abstrait.
+- `exercice` : « Les bras chargés de sacs imaginaires, dis la première phrase » → « Un sac de courses dans chaque main, dis la première phrase »
+  Pourquoi : R2, R17.
+
+### 17 Tu n'as pas changé : 7/10
+- `situation` : « un samedi de décembre » → « un samedi soir »
+  Pourquoi : R16.
+- `pourquoi` : « Le même compliment ne sonne pas pareil selon la bouche : ton ami y voit de la fidélité, ta mère y lit une promesse qui n'avance pas. En citant un deuxième avis, tu repousses le premier sans le contredire. » → « Dans la bouche d'un ami, « tu n'as pas changé » est un compliment. Ta mère dit la même phrase en pensant à ta situation, et tu ramènes son soupir jusqu'au dîner des anciens. »
+  Pourquoi : « une promesse qui n'avance pas » ne se comprend pas, symétrie « ton ami… ta mère », R7.
+
+### 18 Sans te mettre en frais : 7/10
+- `situation` : « Vendredi soir de décembre, 19 h 30. » → « Vendredi soir, 19 h 30. »
+  Pourquoi : R16.
+- `pourquoi` : « Il baisse la barre pour te rassurer, tu la poses au sol de ton côté aussi. Ta cuisine ordinaire n'a rien d'exceptionnel, et l'invité se sent à l'aise parce que personne ne joue la grande table. » → « La barre qu'il baisse pour te mettre à l'aise était déjà par terre chez toi : il mangera ce que tu aurais mangé seul, et il le sait avant d'enlever son manteau. »
+  Pourquoi : tautologie (« ordinaire n'a rien d'exceptionnel »), R5, R7, la fin explique.
+- `exercice` : « Retire une écharpe, ouvre un placard imaginaire en regardant dedans, puis dis la réplique avec le calme de quelqu'un qui n'a prévu aucune casserole. » → « Ouvre un placard, regarde dedans, referme-le, puis dis la réplique sans te retourner, en appuyant sur « non plus ». »
+  Pourquoi : c'est l'ami qui retire son écharpe, pas toi (rôle inversé) ; R2, R3a, R4.
+
+### 19 Tu fais quoi pour les fêtes : 7/10
+- `accroche` : « Pot de fin d'année dans la salle de pause. Verre en main, une collègue d'un autre service approche » → « Pot de fin d'année. Une collègue d'un autre service vient trinquer avec toi »
+  Pourquoi : R21, R18 (« Verre en main » trois fois dans la fiche).
+- `pourquoi` : « Tu as des projets, mais tu les mesures à leur durée, comme une épreuve d'endurance dont on choisit la distance minimale. Ta collègue reçoit l'aveu de quelqu'un de très demandé et de très pressé d'en finir. » → « Trois invitations font de toi quelqu'un d'entouré, et tu as pris celle qui finit le plus tôt, comme on s'inscrit au petit parcours d'une course. Ta collègue ne sait plus si elle doit t'envier ou te plaindre. »
+  Pourquoi : symétrie « de très X et de très Y », R10, R11.
+- `exercice` : « Verre en main, compte trois invitations » → « Compte trois invitations »
+  Pourquoi : R18.
+
+### 20 Le message d'absence : 8/10
+- `pourquoi` : « Il demande si tu es là, tu réponds par ton message automatique, déjà envoyé à tout le monde. Tu te mets au service de ce texte comme un employé zélé, et l'effort d'être absent devient ton dernier dossier de l'année. » → « Ton message automatique annonce déjà à tout le monde que tu es parti. Tu passes ta dernière journée à lui donner raison, avec le zèle d'un employé modèle : être absent, c'est ton dernier dossier de l'année. »
+  Pourquoi : R5, R6.
+- `exercice` : « Fixe un écran éteint » → « Fixe un écran allumé sans rien toucher »
+  Pourquoi : la situation dit « écran allumé » (contradiction).
+
+### 21 Le milieu de la dinde : 8/10
+- `pourquoi` : « Le four porte la faute, ton père garde son toast, et la dinde est traitée en invitée oubliée. » → « Ton père garde son toast, et toute la table regarde le plat comme la chaise vide d'un cousin en retard. »
+  Pourquoi : R12, et « invitée oubliée » répète « il manque un convive ».
+- `exercice` : « Lève un verre imaginaire » → « Lève ton verre »
+  Pourquoi : R2.
+
+### 22 La lettre au Père Noël : 8/10
+- `pourquoi` : « Le souhait est modeste, précis, et tout le monde à table le reconnaît : à ton âge, on rêve d'un matin sans programme plutôt que d'un paquet. » → « Ton oncle attendait une blague sur les jouets, il obtient un vœu d'adulte réglé à l'heure près, et la moitié de la table signerait la même lettre. »
+  Pourquoi : la phrase explique la blague ; antithèse « plutôt que ».
+
+### 23 Le vin chaud de l'hôte : 8/10
+- `pourquoi` : « L'hôte voit son travail validé sans attendre, et tu t'épargnes l'effort de chercher tes mots. » → « L'hôte a son compliment tout de suite, et toi, tu n'auras pas à mentir après la première gorgée. »
+  Pourquoi : « travail validé » est du vocabulaire de bureau ; la nouvelle fin laisse deviner que le vin n'est pas bon sans le dire.
+
+### 24 Une petite part : 8/10
+- `pourquoi` : « Tu reprends sa règle de politesse et tu l'étends à tout ce qu'elle laissait de côté. La règle est appliquée sans exception, et ta gourmandise passe pour de la rigueur. » → « Sa règle de politesse ne parle que des petites parts : tu la prends au pied de la lettre et tu l'étends aux grandes, preuves à l'appui. Tu tends ton assiette au nom du savoir-vivre. »
+  Pourquoi : « règle » deux fois, R9.
+
+### 25 Appelle-moi en arrivant : 8/10
+- `pourquoi` : « Tu comptes les phrases rituelles d'une mère comme les actes d'une pièce : il en reste deux, tu les connais, tu laisses la place. Ta mère se reconnaît, et le départ gagne une minute de tendresse. » → « Une mère a ses phrases de départ, toujours dans le même ordre, et tu sais exactement où la tienne en est. En lui laissant les deux dernières, tu la taquines et tu restes une minute de plus sur le pas de la porte. »
+  Pourquoi : R12, « minute de tendresse » est décoratif, « actes d'une pièce » est faux (ce sont des répliques, pas des actes).
+- `exercice` : « marque un temps comme pour laisser la parole à quelqu'un, puis dis ta réplique. » → « marque un temps comme pour laisser la parole à quelqu'un, puis dis la réplique en levant deux doigts sur « deux ». »
+  Pourquoi : R4.
+
+### 26 Je vous ai déjà vu : 8/10
+- `pourquoi` : « Tu confirmes sa phrase au sens le plus large : « quelque part » est un lieu, tu y vas souvent, et il ne peut rien objecter. Sa phrase d'approche, partie pour une découverte, retombe sur une politesse bien fermée. » → « Tu dis oui, et tu prends « quelque part » pour une vraie adresse, un endroit où tu as tes habitudes. Il voulait savoir d'où il te connaît, et il n'a plus aucune question à poser. »
+  Pourquoi : R12, « politesse bien fermée » est abstrait.
+
+### 27 Plein de points communs : 7/10
+- `situation` : « Soirée de décembre chez des amis, salon plein. » → « Soirée chez des amis, salon plein. » ; `accroche` : « Salon plein, soirée de décembre. » → « Salon plein chez des amis. »
+  Pourquoi : R16 (deux fois dans la fiche).
+- `pourquoi` : « Tu trouves le premier point commun sur-le-champ, dans la scène même : la même invitation, la même promesse, le même salon plein. Le piège de l'hôte te sert de pont vers un inconnu, et tu en fais un complice avant les présentations. » → « Tu trouves le premier point commun sur-le-champ, et c'est l'hôte qui vous l'a fourni : il vous a promis à tous les deux une soirée tranquille, dans ce salon où on ne peut plus bouger. Avant même de vous serrer la main, Karim et toi avez un reproche à partager. »
+  Pourquoi : R12 (« la même » trois fois), R20 (« complice » de novembre), « te sert de pont » est décoratif.
+- `siTendu` : « Enchanté, Karim. Tu connais l'hôte d'où ? » → « Enchanté, Karim. Alors, ces points communs, on commence par lequel ? »
+  Pourquoi : R19, même question que la 26 juste avant.
+- `exercice` : « Serre une main imaginaire en gardant l'autre sur un verre, puis dis la réplique en regardant Karim, comme on partage un secret. » → « Tends la main comme pour serrer celle de Karim, puis dis la réplique en jetant un coup d'œil vers l'hôte sur « tranquille ». »
+  Pourquoi : R2, R3c, R4.
+
+### 28 Les résolutions en février : 8/10
+- `pourquoi` : « Tu traites les résolutions comme une salle de sport en janvier : bondée, avec une file à l'entrée, donc on s'inscrit plus tard. Le calendrier remplace le courage, et on ne te reproche plus que d'avoir mal réservé. » → « Pour toi, les résolutions, c'est la salle de sport en janvier : bondée, avec la queue à l'entrée. Tu attends février comme on attend les heures creuses, et tu n'as toujours pris aucun engagement. »
+  Pourquoi : R13 (même ouverture que la 29), R9, aphorisme « Le calendrier remplace le courage ».
+- `exercice` : « Consulte un agenda imaginaire en tournant les pages jusqu'à février, puis dis la réplique avec la mine de quelqu'un qui prend rendez-vous chez un médecin très demandé. » → « Tourne les pages d'un agenda jusqu'à février, pose le doigt sur une date, puis dis la réplique en appuyant sur « complet ». »
+  Pourquoi : R2, R3 ; le médecin mélange deux images (le `pourquoi` parle de salle de sport).
+
+### 29 La première bise : 8/10
+- `pourquoi` : « Tu traites la bise de minuit comme un parcours à optimiser : le premier visage se choisit sur un critère de logistique, et le geste de l'année devient une façon de préparer ta sortie. Le manteau, sur la patère, a tout compris. » → « La première bise de l'année, celle qu'on choisit avec soin, tu la donnes à la personne la mieux placée pour ta sortie. Tu es encore dans la soirée, mais déjà à moitié dans ton manteau. »
+  Pourquoi : R6, R13, « critère de logistique » abstrait.
+- `exercice` : « Dessine une porte imaginaire à ta droite, tourne la tête vers elle, puis dis la réplique comme on annonce un plan de bataille. » → « Repère la porte la plus proche, tourne la tête vers elle, puis dis la réplique en remontant le col d'un manteau. »
+  Pourquoi : R2, R3b (même fin que la 14).
+
+## Après corrections
+
+- « imaginaire » passe de 13 à 1 (03, « ordinateur imaginaire », acceptable seul).
+- Exercices qui visent un mot ou un temps : de 7 à 17.
+- Ouvertures « Il X, tu Y » dans le `pourquoi` : de 9 à 4 (09, 22, 23, 24), ce qui reste dans la moyenne de novembre.
+- Clausules « personne n'est blessé », « change de camp », « Tu traites », « Tu donnes, puis » : à zéro.
+- Aucune réplique modifiée. Aucun tiret cadratin dans les textes proposés.
+
+Points non corrigés, signalés pour arbitrage : 13 titres sur 29 recopient la phrase qu'on te dit (« Juste les fautes », « Quinze euros maximum », « Tu n'as pas changé »…), là où novembre nommait un objet ou un détail (« Le poêlon sous surveillance »). Ce n'est pas un tic d'IA au sens strict, mais la série paraît moins travaillée. Les `siTendu` des 19, 22 et 28 se terminent tous par « Et toi, … ? » : acceptable, novembre et octobre font pareil.
+
+---
+**Handoff → @orchestrator**
+- Fichier produit : `/home/user/Marrant/docs/copy/carnet-2026-12/relecture-finale-3-ia.md`
+- Décision : NO-GO en l'état, GO dès que les corrections listées sont appliquées (aucune ne touche `reponse`). Moyenne 7,8/10.
+- Points d'attention : 4 erreurs internes (04, 02, 20, 11) et 2 rôles inversés (10, 18) à corriger avant tout le reste. Agent à relancer : @copywriter pour appliquer les corrections, puis une relecture à l'aveugle de contrôle (règle d'or s18).
+---
+
