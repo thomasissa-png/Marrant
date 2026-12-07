@@ -135,3 +135,145 @@ Bonne situation (la flèche qui monte est une image claire).
 | 12 | = | Elle détourne « viser » en tir, et le raté qui « tombe sur un autre service » est une chute vraie et méchante juste ce qu'il faut. On ne l'a jamais entendue. |
 
 **Meilleure : 12.**
+
+## J1-G : les congés posés
+
+Situation correcte. En revanche, 8 répliques sur 12 jouent sur le double sens de « poser » : jeux de mots en série.
+
+| # | Verdict | Raison |
+|---|---|---|
+| 1 | < | « Posés » et « atterrir », c'est le même sens, donc pas de décalage. |
+| 2 | < | Image forcée (« ne tiennent pas debout »). |
+| 3 | < | La comparaison « comme on pose ses clés » est sympa, mais la correspondance avec les congés ne tient pas. |
+| 4 | < | Plate. |
+| 5 | < | Confuse (« regretter les mois d'août »). |
+| 6 | < | Trop longue. |
+| 7 | < | Le « je ne dis rien » est juste, mais l'ensemble est lourd. |
+| 8 | < | Métaphore des ponts filée jusqu'à l'abstrait. |
+| 9 | < | Jeu de mots posés / déposés forcé. |
+| 10 | < | Pas de chute. |
+| 11 | < | L'idée est absurde et amusante (poser ses congés sur des jours fériés), mais elle tombe à plat. |
+| 12 | < | Confuse. |
+
+**Meilleure : aucune au niveau.**
+
+## J1-H : la cabine d'essayage
+
+Bonne situation, de saison (soldes, et après les fêtes). Trois quasi-doublons sur « c'est moi qui ne rentre pas » (2, 4, 9).
+
+| # | Verdict | Raison |
+|---|---|---|
+| 1 | < | Lourde. |
+| 2 | < | Autodérision déjà entendue, doublon de la 4 et de la 9. |
+| 3 | < | Amusante mais vague. |
+| 4 | < | Chiasme (« elle me va, je ne lui vais pas ») : tic IA. |
+| 5 | < | Correcte, sans plus. |
+| 6 | < | Le comique physique est dilué par « puis la manche ». |
+| 7 | < | Plate. |
+| 8 | < | Logique confuse. |
+| 9 | < | Doublon de la 2, et « le moi qui est dedans » est rédigé. |
+| 10 | < | Symétrie trouver la taille / trouver le prix, et plate. |
+| 11 | = | Elle détourne « la taille » en taille qui change d'un mois à l'autre. Pas besoin d'expliquer qu'on sort des fêtes : on comprend tout de suite, on sourit, on l'ose à travers le rideau. |
+| 12 | < | Syntaxe confuse. |
+
+**Meilleure : 11.**
+
+## J1-I : l'écran du quai
+
+Bonne situation (froid, abri bondé). **Le titre « quai » ne colle pas** avec un arrêt de bus : à corriger.
+
+| # | Verdict | Raison |
+|---|---|---|
+| 1 | < | Le principe des « années de chien » est connu, et le concept des minutes de transport est déjà entendu. |
+| 2 | < | Plate. |
+| 3 | < | Le « depuis que je suis là » est déjà entendu, et la seconde phrase est obscure. |
+| 4 | < | Jeu sur « au chaud » forcé, et la dépense ne veut rien dire. |
+| 5 | < | Confuse. |
+| 6 | < | Longue, comparaison « comme on... » écrite. |
+| 7 | = | Elle détourne le « d'après l'écran » du voisin : d'après l'expérience, puis d'après les orteils, comme une température ressentie. La symétrie EST la blague, l'escalade va de 5 à 20 et elle se termine sur du concret. Inoffensive face à un inconnu. |
+| 8 | < | Obscure (« je les ai rangés »). |
+| 9 | < | Triste et confuse. |
+| 10 | < | Doublon de la 3. |
+| 11 | < | Plate. |
+| 12 | < | Comparaison longue, chute floue. |
+
+**Meilleure : 7.**
+
+## J1-J : le hall d'immeuble
+
+**Situation faible** : « Vous n'avez pas froid, vous ? » est une phrase banale, sans mot précis à détourner, et rien dans la scène n'explique pourquoi on ne devrait pas avoir froid. Le thème du chauffage a déjà servi deux fois en novembre.
+
+| # | Verdict | Raison |
+|---|---|---|
+| 1 | < | Structure « en deux endroits : X, et Y » rédigée. La facture de chauffage est déjà entendue. |
+| 2 | < | Obscure. |
+| 3 | < | Corps personnifié. |
+| 4 | < | Jeu sur « froid » (caractère) forcé. |
+| 5 | < | « Ça chauffe, un secret » : formule écrite. |
+| 6 | < | Correcte, sans plus. |
+| 7 | < | Pique sur le bruit du voisin : on ne l'oserait pas. |
+| 8 | < | Obscure. |
+| 9 | < | Longue, personnification, triple proposition. |
+| 10 | < | Confuse. |
+| 11 | < | « La fierté isole » : jolie formule, mais aphoristique et rédigée. |
+| 12 | < | Intéressante, mais on ne comprend pas en une lecture (qui sort ?). |
+
+**Meilleure : aucune au niveau.**
+
+## J1-K : le calendrier du facteur
+
+**Situation faible** : sur le palier, le non-dit, c'est l'argent des étrennes. La plupart des répliques passent à côté ou deviennent gênantes face au facteur.
+
+| # | Verdict | Raison |
+|---|---|---|
+| 1 | < | « Arrêté en mars » est vrai et drôle, mais « il a eu un moment difficile » le personnifie. |
+| 2 | < | Jargon d'entreprise (« pas de visibilité »). |
+| 3 | < | Confuse. |
+| 4 | < | Personnification (le vieux calendrier « content »). |
+| 5 | < | Voit l'argent juste (« sans me demander de l'argent »), mais longue, et « document » est rédigé. Gênante face au facteur. |
+| 6 | < | Non-sens. |
+| 7 | < | Plate. |
+| 8 | < | Comparaison galette forcée. |
+| 9 | < | Formule symétrique (« ma parole / un billet »). |
+| 10 | < | Plate. |
+| 11 | < | Condescendante envers le facteur. |
+| 12 | < | Confuse. |
+
+**Meilleure : aucune au niveau.**
+
+## J1-L : le couloir de nage
+
+La situation tient, mais les répliques tirent vers les résolutions (4, 5), déjà exploitées dans le carnet de décembre.
+
+| # | Verdict | Raison |
+|---|---|---|
+| 1 | < | Confuse. |
+| 2 | < | Forcée. |
+| 3 | < | Plate. |
+| 4 | < | Confuse. |
+| 5 | < | Résolutions : quasi-doublon de décembre. |
+| 6 | < | « Le reste est une rumeur » : formule littéraire, rédigée. |
+| 7 | < | Abstraite. |
+| 8 | < | Contradiction logique qu'on ne lit pas comme une blague. |
+| 9 | < | Aphorisme. |
+| 10 | < | Symétrie rimée pauses / excuses : signature IA. |
+| 11 | < | Détourne « moyen » en indécis, c'est l'idée la plus proche, mais la chute est molle. |
+| 12 | < | Longue, chute floue. |
+
+**Meilleure : aucune au niveau.**
+
+---
+
+## Synthèse
+
+**Les 5 au niveau** : J1-B 3, J1-D 2, J1-F 12, J1-H 11, J1-I 7.
+
+**LA meilleure du lot : J1-I 7**, « Dans deux minutes, ça fait cinq, d'après mon expérience. Ça fait vingt, d'après mes orteils. » Elle détourne le mot précis de la phrase reçue (« d'après »), comme les étalons. On la comprend dès la première lecture dans le métro et on peut la dire à un inconnu sans risque. Dauphine : J1-F 12.
+
+**Situations faibles** : J1-E (incohérences de chiffres et de titre, rien à détourner), J1-J (phrase banale, chauffage déjà vu en novembre), J1-K (gêne des étrennes), J1-C (on n'ose pas la dire en entretien annuel). À surveiller : J1-A (métaphore unique sur 12 répliques).
+
+**Tics IA les plus fréquents dans le lot** : une deuxième phrase qui explique la chute ; des objets personnifiés (mot de passe, messages, calendrier, corps) ; des chiasmes (J1-D 6, J1-H 4) ; des symétries (J1-C 9, J1-C 10, J1-L 10) ; des chiffres plaqués (J1-A 4, J1-A 11, J1-E 1).
+
+**Quasi-doublons avec les carnets publiés** : batterie en % (J1-A 9 et novembre), résolutions (J1-D 8, J1-F 6, J1-L 5 et décembre), chauffage (J1-J et novembre), ascenseur (J1-E 2, J1-F 11 et octobre).
+
+**Erreurs de forme** : J1-F 7 est agrammaticale ; J1-F 8 manque une virgule ; le titre de J1-I (« quai ») et le titre et le chiffre de J1-E (« machine », 7 contre 11) ne collent pas avec la situation.
