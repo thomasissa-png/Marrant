@@ -88,3 +88,18 @@ Gardées : J1-G 11, J1-H 11, J2-A 7 (distinct du 10-07), J2-K 11 (distinct du 12
 | Vague 2 | 6 situations (remplacent J1-C, J1-K, J2-E, J2-G, J3-K, plus une de marge) |
 
 Note vague 1 : V1-A reprend la phrase reçue de J1-A (« déconnecté »), dont la réplique n°5 est reprise dans un nouveau cadre en R-1 (vague 2). Une seule des deux entrera au carnet.
+
+## Vague 1 : croisement des critiques A et B
+
+| Situation | A « = » | B « = » | Décision |
+|---|---|---|---|
+| V1-A déconnecté | 4 | aucune | Départage 4, à comparer avec R-1 (même phrase reçue) : une seule entre |
+| V1-B billet à la boulangerie | 3 | 3 | **Retenue : 3** |
+| V1-C badminton | 2, 4 | 4, 11 | **Retenue : 4** (préciser « une collègue » en fiche) |
+| V1-D père en visio | 3 (si situation corrigée) | aucune | Écartée : situation faible pour A et B, proche du 10-06 |
+| V1-E couette | 8 | 1 | Départage 1, 8 |
+| V1-F « je couve » | 8 | 8 | **Retenue : 8** (A et B : la phrase reçue tire vers « éclore », la n°8 l'évite) |
+| V1-G « sur ta route » | 1 | 1, 6 | **Retenue : 1** |
+| V1-H danser | 2, 11 | 2, 6, 11 | **Retenue : 2** (proche du karaoké d'octobre : à espacer dans le carnet) |
+
+Total ferme après vague 1 : **25 sur 30**. En attente : V1-A ou R-1, V1-E, R-2, R-3 et les 6 situations de la vague 2.
