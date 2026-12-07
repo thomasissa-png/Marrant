@@ -27,4 +27,21 @@ Critiques A et B en cours.
 
 ## Lot 3 (amis, soirée, sport)
 
-Critiques A et B en cours.
+| Situation | Critique A « = » | Critique B « = » | Décision |
+|---|---|---|---|
+| J3-A | aucune | aucune (A6 la plus proche) | Vague (sujet trop attendu pour B) |
+| J3-B | 2 | 2 | **Retenue : 2** (B : phrase reçue genrée, à neutraliser en fiche) |
+| J3-C | 3 | 10 | Départage 3, 10 |
+| J3-D | aucune | 5 | Départage 5 (A et B : la phrase reçue fait la moitié de la chute) |
+| J3-E | 5 | 5 | **Retenue : 5** |
+| J3-F | 3 | aucune | Départage 3, et question : la situation est-elle claire (B la juge confuse) ? |
+| J3-G | aucune | 2 | Départage 2, et question : soirée crêpes en janvier alors que la Chandeleur est le 2 février |
+| J3-H | aucune | aucune (H1 la plus proche) | Vague (A : la phrase reçue contient la chute, scène proche du 10-04) |
+| J3-I | 1 | aucune (I1 sans sa dernière phrase) | Départage 1, entière et coupée |
+| J3-J | 1 | 1 | Accord, mais A signale une scène proche du 12-29 et du 12-30 : le départage tranche le doublon |
+| J3-K | 11 | 11 | Accord, mais A signale une scène proche du 10-09 : le départage tranche le doublon |
+| J3-L piscine | 6 | aucune (L5 la plus proche) | Départage 6, 5. Seule situation piscine du carnet. |
+
+Bilan lot 3 : 2 retenues d'office, 2 accords sous réserve de doublon, 6 au départage, 2 en vague.
+
+Tics relevés par les deux critiques, à surveiller en fiche et en vague : la clôture « C'est un X » qui explique la blague, « Je préviens », un même ressort décliné dans une situation.
