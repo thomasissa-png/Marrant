@@ -1,4 +1,7 @@
+import { readFileSync } from "node:fs";
+import path from "node:path";
 import type { Page } from "@playwright/test";
+import { ficheOfferte, formatCarnetMonth, parseCarnets } from "@/lib/carnet";
 import { test, expect, localSeulement, creerCompte, connecter, ESPACE_OUVERT } from "../support/base-locale";
 
 /**
@@ -11,8 +14,20 @@ import { test, expect, localSeulement, creerCompte, connecter, ESPACE_OUVERT } f
  *   « Situation suivante » dans le filtre, focus au titre de la fiche ;
  * - abonné à 375 : page liste OU fiche plein écran, « Retour » (historique) et retour du navigateur, position à 8 px ;
  * - visiteur : fiche offerte « sur 30 », titres fermés, offre (un seul bouton plein), 307 d'une adresse de fiche.
+ * s27 (07/12) : le mois n'est plus écrit en dur (novembre) ; il vient de la page (`time[dateTime]`), jamais de
+ * l'horloge du test, et titre, libellé et fiche offerte viennent du même JSON que le site (`src/data/carnet`).
  */
 const MOT_DE_PASSE = "E2e-carnet-liste-detail-s26";
+
+/** Carnet courant montré par la page : mois lu sur `time[dateTime]`, contenu lu dans `src/data/carnet/AAAA-MM.json`. */
+async function carnetDeLaPage(page: Page) {
+  const mois = await page.locator("time[data-carnet-mois-annee]").getAttribute("datetime");
+  expect(mois, "mois du carnet dans l'en-tête").toMatch(/^\d{4}-\d{2}$/);
+  const fichier = path.join(__dirname, "..", "..", "..", "apps", "web", "src", "data", "carnet", `${mois}.json`);
+  const [carnet] = parseCarnets([JSON.parse(readFileSync(fichier, "utf8"))]);
+  const offerte = carnet.fiches.indexOf(ficheOfferte(carnet)) + 1;
+  return { mois: mois!, titre: carnet.titre, libelle: formatCarnetMonth(mois!), offerte };
+}
 
 async function abonne(page: Page) {
   const email = `e2e-carnet-s26-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}@example.com`;
@@ -43,8 +58,9 @@ test.describe("Carnet, liste et détail (s26)", () => {
     await abonne(page);
     await page.setViewportSize({ width: 1280, height: 900 });
     await page.goto("/carnet");
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Carnet de novembre");
-    await expect(page.locator("time[data-carnet-mois-annee]")).toHaveText("novembre 2026");
+    const c = await carnetDeLaPage(page);
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText(c.titre);
+    await expect(page.locator("time[data-carnet-mois-annee]")).toHaveText(c.libelle);
     await expect(page.locator("[data-carnet-usage]")).toBeVisible();
     // Liste à gauche, fiche n° 1 à droite, côte à côte.
     const [bl, bp] = [await liste(page).boundingBox(), await page.locator("[data-carnet-panneau]").boundingBox()];
@@ -69,7 +85,7 @@ test.describe("Carnet, liste et détail (s26)", () => {
     const ligne = liste(page).locator("a[data-ligne]").nth(1);
     const n = await ligne.getAttribute("data-ligne");
     await ligne.click();
-    await expect(page).toHaveURL(new RegExp(`/carnet/2026-11/${n}\\?contexte=boulot$`));
+    await expect(page).toHaveURL(new RegExp(`/carnet/${c.mois}/${n}\\?contexte=boulot$`));
     await expect(page.locator("[data-carnet-panneau]")).toHaveAttribute("data-carnet-panneau", n!);
     await expect(page.locator("[data-carnet-numero]")).toHaveText(`Situation ${n} sur 30`);
     expect(await marque(page), "même nœud de liste").toBe(26);
@@ -91,7 +107,8 @@ test.describe("Carnet, liste et détail (s26)", () => {
     await abonne(page);
     await page.setViewportSize({ width: 375, height: 812 });
     await page.goto("/carnet");
-    await expect(page.locator("time[data-carnet-mois-annee]")).toHaveText("novembre 2026");
+    const c = await carnetDeLaPage(page);
+    await expect(page.locator("time[data-carnet-mois-annee]")).toHaveText(c.libelle);
     await expect(page.locator("[data-carnet-panneau]")).toBeHidden();
     const ligne = liste(page).locator("a[data-ligne='20']");
     await ligne.scrollIntoViewIfNeeded();
@@ -100,7 +117,7 @@ test.describe("Carnet, liste et détail (s26)", () => {
     await page.evaluate(() => window.scrollBy({ top: 60, behavior: "instant" }));
     const y = await page.evaluate(() => window.scrollY);
     await ligne.click();
-    await expect(page).toHaveURL(/\/carnet\/2026-11\/20$/);
+    await expect(page).toHaveURL(new RegExp(`/carnet/${c.mois}/20$`));
     await expect(page.locator("[data-carnet-panneau]")).toBeVisible();
     await expect(liste(page)).toBeHidden();
     await expect(page.locator("[data-carnet-numero]")).toHaveText("Situation 20 sur 30");
@@ -112,28 +129,31 @@ test.describe("Carnet, liste et détail (s26)", () => {
     expect(Math.abs((await page.evaluate(() => window.scrollY)) - y), "position rendue à 8 px").toBeLessThanOrEqual(8);
     // Retour du navigateur : même position.
     await liste(page).locator("a[data-ligne='20']").click();
-    await expect(page).toHaveURL(/\/carnet\/2026-11\/20$/);
+    await expect(page).toHaveURL(new RegExp(`/carnet/${c.mois}/20$`));
     await page.goBack();
     await expect(page).toHaveURL(/\/carnet$/);
     await expect.poll(async () => Math.abs((await page.evaluate(() => window.scrollY)) - y)).toBeLessThanOrEqual(8);
   });
 
   test("visiteur : en-tête daté, fiche offerte « sur 30 », titres fermés, offre ; adresse de fiche en 307", async ({ page }) => {
+    await page.goto("/carnet");
+    const c = await carnetDeLaPage(page);
     for (const [l, h] of [[1280, 900], [375, 812]] as const) {
       await page.setViewportSize({ width: l, height: h });
       await page.goto("/carnet");
-      await expect(page.locator("time[data-carnet-mois-annee]")).toHaveText("novembre 2026");
+      await expect(page.locator("time[data-carnet-mois-annee]")).toHaveText(c.libelle);
       await expect(page.locator("[data-carnet-fiche]")).toHaveCount(1);
-      await expect(page.locator("[data-carnet-numero]")).toHaveText("Situation 10 sur 30, offerte");
+      await expect(page.locator("[data-carnet-numero]")).toHaveText(`Situation ${c.offerte} sur 30, offerte`);
       await expect(page.locator("[data-carnet-programme] li")).toHaveCount(3);
       await expect(page.getByTestId("carnet-paywall-bouton")).toHaveAttribute("href", "/abonnement?returnTo=%2Fcarnet&src=carnet");
       await expect(page.locator("[data-carnet-liste]")).toHaveCount(0);
       await page.evaluate(() => window.scrollTo(0, 0));
       expect(await pleinsVisibles(page), `un seul bouton plein dans le premier écran (${l})`).toBeLessThanOrEqual(1);
     }
-    const reponse = await page.request.get("/carnet/2026-11/7", { maxRedirects: 0 });
+    // Une fiche réservée (pas l'offerte) : 307 vers /carnet.
+    const reponse = await page.request.get(`/carnet/${c.mois}/${c.offerte === 7 ? 8 : 7}`, { maxRedirects: 0 });
     expect(reponse.status()).toBe(307);
     expect(reponse.headers()["location"]).toMatch(/\/carnet$/);
-    expect((await page.request.get("/carnet/2026-11/31", { maxRedirects: 0 })).status()).toBe(404);
+    expect((await page.request.get(`/carnet/${c.mois}/31`, { maxRedirects: 0 })).status()).toBe(404);
   });
 });
