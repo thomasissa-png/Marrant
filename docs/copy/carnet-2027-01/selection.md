@@ -64,3 +64,25 @@ Remplacent J1-E, J1-J, J1-L, J2-D, J2-H, J2-J, J3-A, J3-H. Thèmes à éviter : 
 Bilan lot 3 : 2 retenues d'office, 2 accords sous réserve de doublon, 6 au départage, 2 en vague.
 
 Tics relevés par les deux critiques, à surveiller en fiche et en vague : la clôture « C'est un X » qui explique la blague, « Je préviens », un même ressort décliné dans une situation.
+
+## Départage (3e lecteur à l'aveugle, `departage.md`)
+
+Gardées : J1-G 11, J1-H 11, J2-A 7 (distinct du 10-07), J2-K 11 (distinct du 12-13), J3-C 10, J3-D 5, J3-F 3 (décor à clarifier en fiche : ami, pas collègue), J3-G 2 (soirée crêpes à placer fin janvier, la Chandeleur 2027 tombe le mardi 2 février), J3-I 1 sans sa dernière phrase, J3-L 6.
+
+À repasser à l'aveugle avant de compter (règle d'or s18) :
+- J1-A 5 : réplique au niveau mais cadre doublon du 10-03 ; nouveau cadre à écrire.
+- J3-J 1 : réplique au niveau mais scène doublon du 12-30 ; nouveau lieu (par exemple un comptoir de bar).
+- J2-I 3 resserrée en « Je regarde… Voilà, l'année est passée. » : version écrite par le départageur, donc non relue.
+
+Écartées : J1-C, J1-K, J2-E, J2-G, J3-K (aucune au niveau), d'où la vague 2.
+
+## Décompte au 07/12
+
+| | Nombre |
+|---|---|
+| Retenues d'office (A et B « = ») | 10 : J1-B 3, J1-D 2, J1-F 12, J1-I 7, J2-B 5, J2-C 4, J2-F 1, J2-L 10, J3-B 2, J3-E 5 |
+| Gardées au départage | 10 |
+| **Total ferme** | **20 sur 30** |
+| À repasser à l'aveugle | 3 (J1-A 5, J3-J 1, J2-I 3) |
+| Vague 1 en cours | 8 situations |
+| Vague 2 | 6 situations (remplacent J1-C, J1-K, J2-E, J2-G, J3-K, plus une de marge) |
