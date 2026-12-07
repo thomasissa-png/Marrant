@@ -16,6 +16,8 @@
  *     jour, le stock jamais servi (≥ 14 j) et le dernier article ; fraîcheurs
  *     joke/tip/video/llmSuccess informatives. Les tests historiques tournent
  *     génération ACTIVÉE (comportement inchangé).
+ *   - s27 : `checks.content.carnet` (carnet du mois en cours, et du suivant à partir du 20).
+ *     Par défaut, les carnets du mois en cours et du suivant sont « déposés » (mock).
  */
 
 // ─── Mocks ───────────────────────────────────────────────────────────
@@ -55,7 +57,13 @@ jest.mock("@/lib/prisma", () => ({
   },
 }));
 
+// s27 : sous Jest, `require.context` n'existe pas (aucun carnet embarqué) ; chaque test
+// choisit les mois déposés. Seul `mois` compte pour le contrôle.
+jest.mock("@/lib/carnet", () => ({ ...jest.requireActual("@/lib/carnet"), getAllCarnets: jest.fn() }));
+
 import { prisma } from "@/lib/prisma";
+import { currentParisMonth, getAllCarnets } from "@/lib/carnet";
+import { moisSuivant } from "@/lib/contenu-mensuel";
 import { NEVER_USED_ACTIVE_WHERE, NEVER_USED_JOKE_WHERE } from "@/lib/scheduler/prepared-content";
 const p = prisma as unknown as {
   $queryRaw: jest.Mock;
@@ -76,8 +84,18 @@ afterAll(() => {
   console.warn = originalWarn;
 });
 
+/** Carnets déposés pour ces mois (objets réduits au champ lu par le contrôle). */
+function carnetsDeposes(...mois: string[]): void {
+  (getAllCarnets as jest.Mock).mockReturnValue(mois.map((m) => ({ mois: m })));
+}
+
 beforeEach(() => {
   const now = new Date();
+  // Calculé à l'appel : suit les horloges figées des tests (mois en cours et suivant déposés).
+  (getAllCarnets as jest.Mock).mockReset().mockImplementation(() => {
+    const mois = currentParisMonth(new Date());
+    return [{ mois }, { mois: moisSuivant(mois) }];
+  });
   p.$queryRaw.mockReset().mockResolvedValue([{ "?column?": 1 }]);
   p.joke.findFirst.mockReset().mockResolvedValue({ createdAt: now });
   p.tip.findFirst.mockReset().mockResolvedValue({ createdAt: now });
@@ -291,7 +309,7 @@ describe("GET /api/health", () => {
       expect(body.status).toBe("ok");
       expect(body.contentStatus).toBe("ok");
       expect(body.checks.content?.mode).toBe("stock");
-      expect(body.checks.content?.countedInStatus).toEqual(["dailyToday", "stock", "blogArticle"]);
+      expect(body.checks.content?.countedInStatus).toEqual(["dailyToday", "stock", "blogArticle", "carnet"]);
       expect(body.checks.content?.dailyToday).toEqual({ date: "2026-10-18", foundDate: "2026-10-18", status: "ok" });
       expect(body.checks.content?.stock?.status).toBe("ok");
       // Toujours affichés, toujours « stale », mais ne comptent plus.
@@ -406,5 +424,50 @@ describe("GET /api/health — bloc email (s22)", () => {
     mem.ceoMemory = { findUnique: jest.fn().mockRejectedValue(new Error("base")) };
     ({ body } = await callHealth());
     expect((body as unknown as { email: { dns: string } }).email.dns).toBe("unknown");
+  });
+});
+
+// ─── s27 : carnet mensuel (garde-fou du contenu mensuel) ─────────────────────
+describe("GET /api/health — carnet mensuel (s27)", () => {
+  // Seule l'horloge `Date` est figée : les minuteries restent réelles (timeout de la base).
+  const figer = (iso: string) => {
+    jest.useFakeTimers({ now: new Date(iso), doNotFake: ["setTimeout", "clearTimeout", "setInterval", "clearInterval", "setImmediate", "nextTick", "queueMicrotask"] });
+    // Contenus frais à la date figée : seul le carnet fait varier le statut.
+    for (const m of [p.joke, p.tip, p.video, p.llmUsageLog]) m.findFirst.mockResolvedValue({ createdAt: new Date(iso) });
+    p.blogArticle.findFirst.mockResolvedValue({ publishedAt: new Date(iso) });
+  };
+  afterEach(() => jest.useRealTimers());
+  const carnet = (body: unknown) => (body as { checks: { content: { carnet: string } } }).checks.content.carnet;
+
+  // REGRESSION: carnet de décembre manquant le 01/12/2026 non détecté (6 jours d'offre incomplète).
+  it("01/12/2026, carnet de décembre absent : 'manquant', contenu 'degraded', jamais 'down' (200)", async () => {
+    figer("2026-12-01T06:00:00Z");
+    carnetsDeposes("2026-10", "2026-11");
+    const { status, body } = await callHealth();
+    expect(carnet(body)).toBe("manquant");
+    expect(body.contentStatus).toBe("degraded");
+    expect(body.status).toBe("degraded");
+    expect(body.critical.status).toBe("ok");
+    expect(status).toBe(200);
+  });
+
+  it("minuit à Paris compte : 30/11 23 h 30 UTC = 1er décembre à Paris", async () => {
+    figer("2026-11-30T23:30:00Z");
+    carnetsDeposes("2026-11");
+    expect(carnet((await callHealth()).body)).toBe("manquant");
+  });
+
+  it("carnet du mois présent, suivant absent avant le 20 : 'ok' ; à partir du 20 : 'prochain-manquant', statut inchangé", async () => {
+    carnetsDeposes("2026-12");
+    figer("2026-12-19T12:00:00Z");
+    let { body } = await callHealth();
+    expect(carnet(body)).toBe("ok");
+    expect(body.status).toBe("ok");
+    jest.useRealTimers();
+    figer("2026-12-20T12:00:00Z");
+    ({ body } = await callHealth());
+    expect(carnet(body)).toBe("prochain-manquant");
+    expect(body.contentStatus).toBe("ok");
+    expect(body.status).toBe("ok");
   });
 });

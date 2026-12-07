@@ -88,6 +88,18 @@ export function jourParis(d: Date): string {
 }
 
 /**
+ * Mois couverts par un numéro VALIDE et conforme au schéma (garde-fou du contenu mensuel, s27,
+ * `lib/contenu-mensuel.ts`). Un numéro refusé par le schéma compte comme absent.
+ */
+export function periodesLettreValides(source: unknown = numerosJson): string[] {
+  if (!Array.isArray(source)) return [];
+  return source.flatMap((item) => {
+    const n = numeroSchema.safeParse(item);
+    return n.success && n.data.statut === "VALIDE" ? [n.data.periode] : [];
+  });
+}
+
+/**
  * Un numéro préparé peut-il partir à `now` ? Toutes les conditions, sans base :
  * statut VALIDE, jour d'envoi fixé et atteint, date plancher atteinte, et aucun
  * marqueur `[À COMPLÉTER` dans l'e-mail tel qu'il partirait (objet, corps, pied).

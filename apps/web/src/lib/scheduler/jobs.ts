@@ -994,6 +994,38 @@ export function createSchedulerJobs(callCronRoute: CronRouteCaller) {
   };
 
   /**
+   * Job : Garde-fou du contenu mensuel (s27, carnet de décembre 2026 jamais déposé, vu 6 jours
+   * après). Premier tick de chaque jour de Paris : mois en cours absent = alerte A, mois suivant
+   * absent à partir du 20 = alerte B (le 20 et le 21) puis A (`lib/contenu-mensuel.ts`).
+   * Verrou daté du jour de Paris CONSERVÉ ; alerte non enregistrée (base illisible) : relâché,
+   * nouvel essai au tick suivant. Aucun LLM, aucune requête hors base.
+   */
+  const runContenuMensuelJob = async (now: Date = new Date()) => {
+    try {
+      const { jourParisDe, recordAdminAlert } = await import("@/lib/admin-alerts");
+      const { tryAcquireLock, releaseLock } = await import("@/lib/job-lock");
+      const lockKey = `contenu-mensuel-${jourParisDe(now)}`;
+      if (!(await tryAcquireLock(lockKey, 25 * 60 * 60 * 1000))) return;
+      try {
+        const { getAllCarnets } = await import("@/lib/carnet");
+        const { LETTRE_ENVOIS_OUVERTS } = await import("@/config/lettre");
+        const { periodesLettreValides } = await import("@/lib/lettre/numeros");
+        const { controlerContenusMensuels, CONTENU_CARNET, CONTENU_LETTRE_MENSUELLE } = await import("@/lib/contenu-mensuel");
+        const sources = [{ contenu: CONTENU_CARNET, moisPresents: getAllCarnets().map((c) => c.mois) }];
+        if (LETTRE_ENVOIS_OUVERTS) sources.push({ contenu: CONTENU_LETTRE_MENSUELLE, moisPresents: periodesLettreValides() });
+        const res = await controlerContenusMensuels(now, sources, recordAdminAlert);
+        if (res.some((r) => !r.enregistre)) await releaseLock(lockKey);
+        console.log(`[scheduler:contenu-mensuel] ${res.map((r) => `${r.id} ${r.diagnostic.etat}`).join(", ")}.`);
+      } catch (err) {
+        await releaseLock(lockKey);
+        throw err;
+      }
+    } catch (err) {
+      console.error("[scheduler:contenu-mensuel] Échec :", err);
+    }
+  };
+
+  /**
    * Job : Rapport hebdomadaire des visites (Umami + conversions en base).
    * Lundi 7h-8h heure de Paris (heure d'été gérée), verrou hebdomadaire
    * conservé après envoi (1 email par semaine), relâché en cas d'échec pour
@@ -1080,6 +1112,7 @@ export function createSchedulerJobs(callCronRoute: CronRouteCaller) {
     await runLettreHebdoEntretienJob();
     await runUsageEventsPurgeJob();
     await runEmailDnsJob();
+    await runContenuMensuelJob();
     await runWeeklyVisitsReportJob();
     await runAdminDigestJob();
   };
@@ -1103,5 +1136,6 @@ export function createSchedulerJobs(callCronRoute: CronRouteCaller) {
     runCouvertureSocialeJob,
     runAdminDigestJob,
     runEmailDnsJob,
+    runContenuMensuelJob,
   };
 }

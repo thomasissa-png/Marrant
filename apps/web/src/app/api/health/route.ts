@@ -34,6 +34,12 @@
  * présent (format `whsec_`, jamais la valeur). Informatif : ne change ni `status` ni le
  * code HTTP (l'alerte A `email-dns` prévient Thomas après 2 jours).
  *
+ * s27 (07/12/2026) : `checks.content.carnet` = `ok` | `manquant` (carnet du mois en cours
+ * absent ou refusé par le schéma) | `prochain-manquant` (à partir du 20, carnet du mois
+ * suivant pas encore déposé). Recalculé à chaque appel depuis le build (`lib/contenu-mensuel.ts`).
+ * Seul `manquant` compte dans `contentStatus` (dégradé, jamais `down`) : /abonnement et les
+ * articles montrent alors une offre incomplète. `prochain-manquant` est informatif.
+ *
  * Réponse volontairement JSON stable pour un monitoring externe
  * (UptimeRobot, BetterStack) — champ `status` = "ok" | "degraded" | "down".
  * Codes HTTP : 200 (ok/degraded) — 503 (down). Un monitoring peut se caler
@@ -54,6 +60,8 @@ import {
 } from "@/lib/scheduler/prepared-content";
 import { etatDnsPourSante, lireEtatDns, type DnsDb } from "@/lib/delivrabilite/dns";
 import { secretSvixValide } from "@/lib/delivrabilite/svix";
+import { getAllCarnets } from "@/lib/carnet";
+import { diagnostiquer, type EtatContenuMensuel } from "@/lib/contenu-mensuel";
 
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
@@ -115,6 +123,8 @@ interface ContentChecks {
   llmSuccess: FreshnessCheck;
   dailyToday?: DailyTodayCheck;
   stock?: StockCheck;
+  /** Carnet mensuel (s27) : compte dans le statut seulement s'il manque pour le mois en cours. */
+  carnet: EtatContenuMensuel;
 }
 
 interface CriticalChecks {
@@ -341,8 +351,8 @@ export async function GET() {
   const content: ContentChecks = {
     mode: generationEnabled ? "generation" : "stock",
     countedInStatus: generationEnabled
-      ? ["joke", "tip", "video", "blogArticle", "llmSuccess"]
-      : ["dailyToday", "stock", "blogArticle"],
+      ? ["joke", "tip", "video", "blogArticle", "llmSuccess", "carnet"]
+      : ["dailyToday", "stock", "blogArticle", "carnet"],
     joke: buildFreshness(lastJoke?.createdAt, CONTENT_FRESHNESS_THRESHOLD_MS, now),
     tip: buildFreshness(lastTip?.createdAt, CONTENT_FRESHNESS_THRESHOLD_MS, now),
     video: buildFreshness(lastVideo?.createdAt, VIDEO_FRESHNESS_THRESHOLD_MS, now),
@@ -357,6 +367,7 @@ export async function GET() {
       LLM_FRESHNESS_THRESHOLD_MS,
       now,
     ),
+    carnet: diagnostiquer(getAllCarnets().map((c) => c.mois), new Date(now)).etat,
   };
   const stockChecks = generationEnabled
     ? null
@@ -367,7 +378,8 @@ export async function GET() {
   const countedChecks: { status: string }[] = stockChecks
     ? [...stockChecks, content.blogArticle]
     : [content.joke, content.tip, content.video, content.blogArticle, content.llmSuccess];
-  const anyStale = countedChecks.some((c) => c.status === "stale" || c.status === "empty");
+  const anyStale =
+    countedChecks.some((c) => c.status === "stale" || c.status === "empty") || content.carnet === "manquant";
   const contentStatus: HealthPayload["contentStatus"] = anyStale ? "degraded" : "ok";
   const critical = criticalChecks("up");
   const globalStatus: HealthPayload["status"] =

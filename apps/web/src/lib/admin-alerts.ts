@@ -81,6 +81,9 @@ export const CLES_ACTION_THOMAS: readonly string[] = [
   // elle rien ne part. Classe A pour qu'il le voie dans le point du matin.
   "lettre-mensuelle-non-approuve",
   "lettre-hebdo-non-approuve",
+  // s27 (07/12/2026) : contenu du mois absent (carnet de décembre jamais déposé, 6 jours sans
+  // bruit). `contenu-mensuel-a-preparer-*` (le 20 et le 21) reste en classe B.
+  "contenu-mensuel-manquant",
 ];
 
 /**
