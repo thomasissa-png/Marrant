@@ -57,3 +57,12 @@ Règle : une réplique est retenue quand les deux critiques à l'aveugle (A et B
 - Retenues : 3 étalons + lot 3 : 6 (A, C, D, G, H, I) + lot 2 : 7 (A, B, D, E, F, H, I) + lot 1 : 2 (C, I) = 18, dont deux patinoires (une seule gardée) : 17.
 - Départage (3e lecteur à l'aveugle) : L3-F, L2-G, L1-A, L1-B, L1-D, L1-E, L1-F, L1-G, L1-H, et le choix entre L1-I et L3-I.
 - Vague 2 (situations refaites) : L3-B (amis), L3-E (soirée), L2-C (boulot), un sport autre que patinoire et ski ; plus L1-D et L1-F si le départage ne trouve rien.
+
+## Départage (3e lecteur à l'aveugle, `departage.md`)
+
+Gardées : L3-F n°7, L2-G n°4, L1-A n°1, L1-B n°2, L1-E n°6, L1-F n°11, L1-G n°9, L1-H n°4 ; patinoire : L1-I n°2 gardée, L3-I abandonnée. L1-D : aucune, abandonnée.
+
+## Bilan après départage
+
+- Retenues : 3 étalons + lot 3 : 6 (A, C, D, F, G, H) + lot 2 : 8 (A, B, D, E, F, G, H, I) + lot 1 : 9 (A, B, C, E, F, G, H, I) = 26.
+- Vague 2 en cours (4 situations : amis, soirée, boulot, sport) : il en faut 4 au niveau pour arriver à 30.
