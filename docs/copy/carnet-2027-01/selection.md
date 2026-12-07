@@ -157,4 +157,6 @@ Contrôle v2 à l'aveugle : 18 fiches sur 26 à 10, corrections appliquées en v
 | V3-E cagnotte | 2 | aucune | Écartée : A et B, doublon du 12-06 et du 11-21 |
 | V3-F coucher tôt | 8 | 8 | **Retenue : 8** (décor couple déjà chargé : scène hors du lit en fiche) |
 
-Total ferme : 27 sur 30. Vague 4 (5 situations, 3 à trouver) et départage V3-A en cours.
+Départage V3-A (`departage-3.md`) : aucune (n°3 gag connu, n°4 sans bascule ; cadre amis + restaurant déjà pris deux fois en janvier).
+
+Total ferme : 27 sur 30. Vague 4 en cours (5 situations, 3 à trouver).
