@@ -6,12 +6,12 @@
     {
       "id": "2027-01-01",
       "titre": "Les vœux au réveil",
-      "accroche": "Le 1er janvier, en fin de matinée, ta tante t'appelle pour les vœux et tu décroches encore allongé",
+      "accroche": "Le 1er janvier, en fin de matinée, ta tante t'appelle pour les vœux et tu décroches encore au lit",
       "contexte": "famille",
-      "situation": "Le 1er janvier, en fin de matinée, ta tante t'appelle pour les vœux. Tu décroches encore allongé, la voix pâteuse.",
+      "situation": "Le 1er janvier, en fin de matinée, ta tante t'appelle pour les vœux. Tu décroches encore au lit, la voix pâteuse.",
       "onTeDit": "Je ne te réveille pas ?",
       "reponse": "Tu me réveilles à moitié. L'autre moitié te rappellera dans l'après-midi.",
-      "pourquoi": "Tu es à moitié réveillé, et tu le dis tel quel, en deux morceaux : une moitié décroche, l'autre prend rendez-vous pour l'après-midi. Ta tante a eu la moins bonne.",
+      "pourquoi": "Tu ne dors plus qu'à moitié, et tu le dis tel quel, en deux morceaux : une moitié décroche, l'autre prend rendez-vous pour l'après-midi. Ta tante a eu la moins bonne.",
       "siTendu": "Un peu, mais c'est un joli réveil. Bonne année, et merci d'avoir appelé en premier.",
       "exercice": "Dis « Tu me réveilles à moitié » d'une voix pâteuse qui finit en soufflant. Fais ensuite un vrai blanc avant « l'autre moitié », comme si elle dormait encore."
     },
@@ -71,7 +71,7 @@
       "situation": "Dans le salon, ton père monte sur un escabeau de trois marches pour décrocher l'étoile du sapin, et tu te tiens juste à côté.",
       "onTeDit": "Tu me tiens l'escabeau, hein ? Je te fais confiance.",
       "reponse": "Je te le tiens comme tu me tenais la selle : en lâchant juste avant que ça compte.",
-      "pourquoi": "Petit, c'est toi qui demandais « tu me tiens, hein ? » sur ton vélo, et ton père lâchait la selle juste avant que ça compte. Aujourd'hui, il est sur l'escabeau, et tu connais la méthode.",
+      "pourquoi": "Enfant, c'est toi qui demandais « tu me tiens, hein ? » sur ton vélo, et ton père lâchait la selle juste avant que ça compte. Aujourd'hui, il est sur l'escabeau, et tu connais la méthode.",
       "siTendu": "Bien sûr, je suis là. Prends ton temps, je tiens bon.",
       "exercice": "Lève les yeux vers le haut d'une bibliothèque, une main à plat sur l'étagère du bas, comme sur le montant d'un escabeau. Dis « Je te le tiens » d'une voix rassurante, puis décolle doucement la paume sur « en lâchant ».",
       "offerte": true
@@ -84,7 +84,7 @@
       "situation": "Réunion d'équipe de rentrée. Le manager, debout devant un écran qui affiche une flèche en hausse, s'adresse à toute la salle.",
       "onTeDit": "On va viser plus haut cette année.",
       "reponse": "Il vaut mieux viser plus haut. Comme ça, quand on rate, ça tombe sur un autre service.",
-      "pourquoi": "Le manager parle d'objectifs, tu penses au tir à l'arc : une flèche lancée vers le haut finit par retomber, et si elle monte assez haut, elle passe par-dessus ton bureau et tombe chez la compta.",
+      "pourquoi": "Sur l'écran, la flèche monte, et toi, tu penses déjà à l'endroit où elle va retomber : visée plus haut, elle passe au-dessus de la cible et finit sa course dans un autre service, qui reçoit l'échec à ta place.",
       "siTendu": "D'accord, on peut viser plus haut. Il nous faudra les moyens d'y arriver, on en parle ?",
       "exercice": "Trace une flèche vers le haut avec l'index et dis la première phrase avec conviction. Redescends la main en diagonale pour la seconde, sans te presser."
     },
@@ -121,7 +121,7 @@
       "onTeDit": "Vous n'auriez pas plus petit ?",
       "reponse": "J'en avais un plus petit. Il n'a pas passé Noël.",
       "pourquoi": "Ton dernier petit billet a droit au ton qu'on réserve à un proche disparu pendant les fêtes. Tu n'en dis pas plus, et la vendeuse n'ose pas insister.",
-      "siTendu": "Désolé, je n'ai que ça. Je prends une viennoiserie en plus, si ça vous arrange ?",
+      "siTendu": "Pardon, je n'ai que ça. Je prends une viennoiserie en plus, si ça vous arrange ?",
       "exercice": "Tends un billet (ou une feuille pliée en deux), reprends-le doucement, et dis « J'en avais un plus petit » d'un ton neutre. Attends une seconde, puis ajoute « Il n'a pas passé Noël » à voix basse, comme une nouvelle de famille."
     },
     {
@@ -130,7 +130,7 @@
       "accroche": "En salle de pause, une collègue trouve la fève dans sa part et te tend la couronne en carton",
       "contexte": "boulot",
       "situation": "Dans la salle de pause, une collègue vient de trouver la fève dans sa part de galette, et elle te tend la couronne en carton.",
-      "onTeDit": "J'ai eu la fève, et je te choisis : c'est toi le roi !",
+      "onTeDit": "J'ai eu la fève, et je te choisis : la couronne est pour toi !",
       "reponse": "Premier poste que j'obtiens sans entretien. Je m'en méfie.",
       "pourquoi": "Tu prends la couronne pour une promotion, et c'est l'absence d'entretien qui t'inquiète : un poste qu'on te confie sans même te recevoir, c'est souvent un poste dont personne ne voulait.",
       "siTendu": "Merci ! Je garde la couronne jusqu'à la fin de la journée.",
@@ -158,7 +158,7 @@
       "reponse": "Je les ai posés sur les jours fériés. C'est plus sûr : eux, on ne me les refuse pas.",
       "pourquoi": "Un congé posé sur un jour férié ne peut pas être refusé, puisque ce jour-là le bureau est fermé. Tu viens d'obtenir, sans aucun risque, des vacances que tu avais déjà.",
       "siTendu": "Pas encore, je regarde le planning de l'équipe pour ne pas tomber en même temps que les autres.",
-      "exercice": "Pose le doigt sur le 1er mai d'un calendrier et dis « Je les ai posés sur les jours fériés » d'un ton satisfait. Reprends « C'est plus sûr » en tapotant plus fort la même case."
+      "exercice": "Pose le doigt sur le 14 juillet d'un calendrier et dis « Je les ai posés sur les jours fériés » d'un ton satisfait. Reprends « C'est plus sûr » en tapotant plus fort la même case."
     },
     {
       "id": "2027-01-14",
@@ -206,7 +206,7 @@
       "reponse": "Couchons-nous vite, avant que mon second souffle arrive.",
       "pourquoi": "Pour toi, le coucher tôt est un sprint : il faut être au lit avant que ton second souffle te rattrape, lui qui arrive toujours à l'heure de dormir.",
       "siTendu": "Oui, couchons-nous tôt. Je range la cuisine et je te rejoins dans cinq minutes.",
-      "exercice": "Recule ta chaise d'un coup, prêt à partir, et dis « Couchons-nous vite ». Sur « mon second souffle », jette un regard derrière toi, comme s'il te suivait dans le couloir."
+      "exercice": "Recule ta chaise d'un coup, comme pour partir, et dis « Couchons-nous vite ». Sur « mon second souffle », jette un regard derrière toi, comme s'il te suivait dans le couloir."
     },
     {
       "id": "2027-01-18",
@@ -214,9 +214,9 @@
       "accroche": "Chez un ami, la galette est découpée, et tu viens de croquer sur quelque chose de dur",
       "contexte": "amis",
       "situation": "Chez un ami, la galette est découpée, et tu viens de croquer dans ta part sur quelque chose de dur.",
-      "onTeDit": "La fève est dans ta part, sire ! Choisis ta reine.",
+      "onTeDit": "La fève est dans ta part ! Allez, choisis ta reine.",
       "reponse": "Je choisis ma reine : la deuxième part.",
-      "pourquoi": "La tradition veut que tu désignes quelqu'un. À peine couronné, tu désignes la part suivante : la galette passe avant la cour.",
+      "pourquoi": "La tradition veut que tu choisisses quelqu'un autour de la table. Couronne à peine posée, tu désignes la part suivante : la galette passe avant la cour.",
       "siTendu": "Je choisis la personne qui a fait la galette, c'est la moindre des choses.",
       "exercice": "Dis « Je choisis ma reine » en désignant une assiette d'un geste solennel, puis baisse la voix pour « la deuxième part », les yeux sur le plat."
     },
@@ -265,7 +265,7 @@
       "onTeDit": "Avec le recul, qu'est-ce que tu changerais sur l'année passée ?",
       "reponse": "Avec le recul, mon année est très bien. Il suffit de ne pas s'approcher.",
       "pourquoi": "Le recul est ta distance préférée : de loin, une année semble lisse, comme un tableau dont on ne voit pas les coups de pinceau. Tu invites ta manager à rester où elle est, de l'autre côté du bureau.",
-      "siTendu": "Je ferais plus de points d'étape avec toi. Je pense que ça m'aurait aidé à avancer.",
+      "siTendu": "Je ferais plus de points d'étape avec toi. Je pense que ça m'aurait permis d'avancer plus vite.",
       "exercice": "Recule d'un pas devant une affiche, un sourire de guide de musée aux lèvres, et dis « Avec le recul, mon année est très bien ». Penche-toi ensuite vers l'affiche pour la seconde phrase, comme vers un défaut."
     },
     {
@@ -312,7 +312,7 @@
       "situation": "Pour ton anniversaire, un samedi, tes amis sont regroupés dans ton salon autour d'un gâteau dont toutes les bougies sont allumées.",
       "onTeDit": "Allez, un petit discours avant de souffler !",
       "reponse": "Je serai bref : merci d'être venus. Il y a un gâteau en feu.",
-      "pourquoi": "Tu promets d'être bref et tu tiens parole : un merci, puis l'alerte, donnée comme une simple information pendant que les bougies coulent sur le glaçage.",
+      "pourquoi": "Tu promets de faire court et tu tiens parole : un merci, puis l'alerte, donnée comme une simple information pendant que les bougies coulent sur le glaçage.",
       "siTendu": "Merci à tous d'être là, ça me touche. Maintenant, on souffle ?",
       "exercice": "Lève une cuillère comme pour un toast et dis « Je serai bref » d'un ton posé. Baisse ensuite les yeux vers la table et annonce « Il y a un gâteau en feu » sur le même ton, sans accélérer."
     },
@@ -326,7 +326,7 @@
       "reponse": "Je couvais le même depuis jeudi. Je n'ai pas voulu passer avant toi.",
       "pourquoi": "Il n'y a qu'un malade par canapé, et tu fais valoir ton ancienneté : depuis jeudi, tu lui laissais la priorité.",
       "siTendu": "Repose-toi, je te prépare un thé. Tu veux que j'appelle le médecin ?",
-      "exercice": "Dis « Je couvais le même depuis jeudi » d'une voix d'enrhumé résigné, en te frottant le nez. Redresse-toi pour « passer avant toi », avec une politesse parfaite."
+      "exercice": "Dis « Je couvais le même depuis jeudi » d'une voix enrhumée et résignée, en te frottant le nez. Redresse-toi pour « passer avant toi », avec une politesse parfaite."
     },
     {
       "id": "2027-01-28",
