@@ -38,7 +38,7 @@ Bilan lot 1 : 4 retenues, 5 au départage, 3 en vague.
 | J2-K anniversaire surprise | 4, 11 | 4, 11 | Accord sur 11, mais B signale la scène inverse du 12-13 : le départage tranche le doublon |
 | J2-L compte des fêtes | 10 | 10 | **Retenue : 10** |
 
-Bilan lot 2 : 5 retenues d'office, 2 accords sous réserve de doublon, 3 au départage, 3 en vague.
+Bilan lot 2 : 4 retenues d'office, 2 accords sous réserve de doublon, 3 au départage, 3 en vague.
 
 ## Vague 1 (8 situations neuves)
 
