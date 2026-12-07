@@ -26,9 +26,14 @@ Un seul changement par page et par fenêtre de 4 semaines. Pas d'A/B test (volum
 6. CI verte, go explicite de Thomas, mise en ligne par @infrastructure (contrôles, tail 10 min, retour arrière prêt).
 7. Mesure à 2 et 4 semaines dans la revue du samedi ; retour arrière si l'indicateur baisse.
 
+## Ruptures de série à signaler dans les revues
+
+- `mur-vu` : à partir de la mise en ligne du chantier 0, compté à la visibilité réelle du mur (avant : au montage de la liste, y compris murs jamais vus, et envois perdus si Umami n'était pas encore chargé). Les chiffres d'avant et d'après ne se comparent pas ; nouvelle référence = 4 semaines après la mise en ligne. Les rapports hebdomadaires automatiques (`weekly-funnel.ts`, `weekly-parcours.ts`) ne le signalent pas : la revue du samedi le rappelle.
+- `lettre-focus` : nouvel événement, pas d'historique.
+
 ## Suivi
 
 | Date | Étape | Statut |
 |---|---|---|
-| 07/12 | Plan adopté ; captures de l'existant (@qa) et chantier 0 (@fullstack) lancés | en cours |
+| 07/12 | Plan adopté ; captures de l'existant faites (`docs/captures/conversion-existant-2026-12-07/`) ; chantier 0 commité `fc25b2bf`, relu à l'aveugle (GO avec réserves, 8/10, `docs/reviews/chantier0-mesures-review-2026-12-07.md`), diff mesuré : seules lignes de balisage = 3 `ref` et 1 `onFocus`, classes identiques | en attente du go de Thomas |
 | 09/12 | Relevé SEO J+14 (tâche programmée) : feu vert ou non pour toucher l'article « blagues » | à faire |

@@ -158,6 +158,7 @@ Convention existante : nom en minuscules avec tirets, objet puis état (`blog-ct
 | Événement | Quand | Propriétés | Équivalent existant |
 |---|---|---|---|
 | `lettre-vu` | Le composant est visible à 50 % ou plus, **une fois par emplacement et par vue de page** (IntersectionObserver propre au composant, seuil 0,5 comme `CTA_VU_RATIO`) | `emplacement` (`article` / `quiz` / `page`), `slug` (article) ou `profil` (quiz) | `blog-cta-vu` |
+| `lettre-focus` (ajouté le 07/12/2026, chantier 0 du plan conversion) | Premier focus du champ e-mail, **une fois par bloc et par vue de page** ; part aussi sur un focus automatique (dépliage de la ligne du parcours, erreur e-mail) | `emplacement`, `slug` et `position` quand le bloc les a ; jamais l'adresse | `lettre-vu` |
 | `lettre-envoi` (= « soumis ») | Clic validé : e-mail valide ET case cochée, avant la réponse serveur | `emplacement`, `slug` ou `profil` | `inscription-envoi` |
 | `lettre-echec` | Réponse en erreur ou erreur de saisie bloquante | `emplacement`, `raison` (`email` / `case` / `reseau` / `limite` / `ferme`) | `inscription-echec` |
 | `lettre-confirmee` (= « confirmé ») | Arrivée sur `/lettre?statut=confirmee&mesure=1` (voir ci-dessous) | `emplacement` (relu de `source` en base, jamais de l'e-mail) | `inscription-reussie` |
