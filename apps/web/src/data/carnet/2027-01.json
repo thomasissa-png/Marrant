@@ -214,9 +214,9 @@
       "accroche": "Chez un ami, la galette est découpée, et tu viens de croquer sur quelque chose de dur",
       "contexte": "amis",
       "situation": "Chez un ami, la galette est découpée, et tu viens de croquer dans ta part sur quelque chose de dur.",
-      "onTeDit": "La fève est dans ta part ! Allez, choisis ta reine.",
+      "onTeDit": "La fève est dans ta part ! Allez, choisis ton roi ou ta reine.",
       "reponse": "Je choisis ma reine : la deuxième part.",
-      "pourquoi": "La tradition veut que tu choisisses quelqu'un autour de la table. Couronne à peine posée, tu désignes la part suivante : la galette passe avant la cour.",
+      "pourquoi": "La tradition veut que tu choisisses quelqu'un autour de la table. À peine la fève trouvée, tu désignes la part suivante : la galette passe avant la cour.",
       "siTendu": "Je choisis la personne qui a fait la galette, c'est la moindre des choses.",
       "exercice": "Dis « Je choisis ma reine » en désignant une assiette d'un geste solennel, puis baisse la voix pour « la deuxième part », les yeux sur le plat."
     },
