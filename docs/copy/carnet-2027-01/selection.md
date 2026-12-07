@@ -119,3 +119,27 @@ Total ferme après vague 1 : **25 sur 30**. En attente : V1-A ou R-1, V1-E, R-2,
 | R-3 calendrier de l'année | < | < | Écartée |
 
 Total ferme après vague 2 : **29 sur 30**. Départage 2 en cours : V1-A 4 contre R-1 (une seule place), V1-E 1 contre 8.
+
+## Départage 2 (`departage-2.md`)
+
+R-1 gardée (« Je me reconnecte par étapes, comme un vieux modem. Là, j'en suis au sifflement. »), V1-A 4 écartée. V1-E 1 gardée (« Pas pris : emprunté. Je comptais te la rendre au printemps. »), V1-E 8 écartée.
+
+## Liste finale au 07/12 : 30 répliques
+
+- Lot 1 (6) : J1-B 3, J1-D 2, J1-F 12, J1-G 11, J1-H 11, J1-I 7
+- Lot 2 (6) : J2-A 7, J2-B 5, J2-C 4, J2-F 1, J2-K 11, J2-L 10
+- Lot 3 (8) : J3-B 2, J3-C 10, J3-D 5, J3-E 5, J3-F 3, J3-G 2, J3-I 1 (sans sa dernière phrase), J3-L 6
+- Vague 1 (6) : V1-B 3, V1-C 4, V1-E 1, V1-F 8, V1-G 1, V1-H 2
+- Vague 2 (4) : V2-A 2, V2-D 1, V2-E 7, R-1
+
+Arbitrage de la session : R-2 (J3-J 1 au comptoir, « ma route ») est mise en réserve, car V1-G 1 détourne déjà « sur ta route » ; deux fiches sur le mot « route » dans le même mois, c'est une de trop. V1-H 2 prend la place (le karaoké est en octobre, pas en janvier).
+
+Retouches de situation à appliquer en fiche (jamais la réplique) :
+- J1-I : le titre ne dit pas « quai », la scène est à un arrêt de bus.
+- J3-B : phrase reçue neutre en genre.
+- J3-F : l'interlocuteur est un ami, pas un collègue ; scène sans jour de semaine qui gêne.
+- J3-G : soirée crêpes placée en toute fin de mois, quelques jours avant la Chandeleur.
+- V1-C : lever l'ambiguïté de « une collègue ».
+- V2-E : dire clairement ce que l'ami vérifie sur son téléphone.
+- J2-B : rendre crédible le discours demandé au roi de la galette.
+- J2-A et R-1 sont deux appels en famille : espacer dans le mois, et si possible placer R-1 en face à face (la sœur au dîner du dimanche) sans toucher à la réplique.
