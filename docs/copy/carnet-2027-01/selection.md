@@ -160,3 +160,15 @@ Contrôle v2 à l'aveugle : 18 fiches sur 26 à 10, corrections appliquées en v
 Départage V3-A (`departage-3.md`) : aucune (n°3 gag connu, n°4 sans bascule ; cadre amis + restaurant déjà pris deux fois en janvier).
 
 Total ferme : 27 sur 30. Vague 4 en cours (5 situations, 3 à trouver).
+
+## Vague 4 : croisement des critiques A et B
+
+| Situation | A « = » | B « = » | Décision |
+|---|---|---|---|
+| V4-A démarchage téléphonique | 12 | 12 | Accord, sous réserve : thème-mème, et démarchage sans consentement interdit depuis le 11/08/2026 (A et B l'ont vérifié) |
+| V4-B tour de table de rentrée | 9 | 5, 9 | Accord sur 9, sous réserve : thème proche de 2027-01-18 (« Avec le recul ») |
+| V4-C padel | aucune | aucune | Écartée (débutant au sport saturé, proche du badminton) |
+| V4-D places d'humoriste | 8 | 3 | Départage 3, 8 (B : la phrase reçue « je te le garantis » est à reformuler) |
+| V4-E blind test | 5 | 5, 7, 12 | **Retenue : 5** |
+
+Total ferme : 28 sur 30. Départage 4 : V4-D, et arbitrage des réserves de V4-A et V4-B, pour les 2 dernières places.
