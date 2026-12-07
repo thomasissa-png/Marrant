@@ -179,10 +179,10 @@
       "contexte": "couple",
       "situation": "En fin de dîner, un mardi, ton ou ta partenaire repousse son assiette de dessert à peine entamée et bâille sans se cacher.",
       "onTeDit": "Ce soir, on se couche tôt, hein ? Je n'en peux plus.",
-      "reponse": "Couchons-nous vite, avant que mon deuxième souffle arrive.",
-      "pourquoi": "Le coucher tôt devient un sprint : il faut être au lit avant que ton deuxième souffle te rattrape, lui qui arrive toujours à l'heure de dormir.",
+      "reponse": "Couchons-nous vite, avant que mon second souffle arrive.",
+      "pourquoi": "Le coucher tôt devient un sprint : il faut être au lit avant que ton second souffle te rattrape, lui qui arrive toujours à l'heure de dormir.",
       "siTendu": "Oui, couchons-nous tôt. Je range la cuisine et je te rejoins dans cinq minutes.",
-      "exercice": "Recule ta chaise d'un coup, prêt à partir, et dis « Couchons-nous vite ». Sur « mon deuxième souffle », jette un regard derrière toi, comme s'il te suivait dans le couloir."
+      "exercice": "Recule ta chaise d'un coup, prêt à partir, et dis « Couchons-nous vite ». Sur « mon second souffle », jette un regard derrière toi, comme s'il te suivait dans le couloir."
     },
     {
       "id": "2027-01-16",
@@ -268,6 +268,77 @@
       "siTendu": "Elle me dit quelque chose, mais le titre ne vient pas. Tu peux la repasser ?",
       "exercice": "Dis « Elle est sur le bout de ma langue » la langue à moitié sortie, en claquant des doigts pour faire venir le titre. Passe à un ton sec, sans sourire, pour « depuis l'été », comme on donne la date d'arrivée d'un locataire."
     },
-@@SUITE@@
+    {
+      "id": "2027-01-23",
+      "titre": "La fourchette reposée",
+      "accroche": "Déjeuner de famille au restaurant : tu viens d'annoncer ton déménagement, et ton père repose sa fourchette",
+      "contexte": "famille",
+      "situation": "Déjeuner de famille au restaurant, un dimanche. Tu viens d'annoncer que tu déménages le mois prochain, et ton père repose sa fourchette en regardant son assiette.",
+      "onTeDit": "Je ne dis pas que tu as tort. Je dis que moi, j'aurais fait autrement.",
+      "reponse": "Alors viens samedi. Tu feras les cartons autrement.",
+      "pourquoi": "Ton père parle de ta décision, et tu ramènes son « autrement » à ce qu'on peut encore faire autrement : les cartons. Samedi, il pourra montrer sa méthode, un carton dans chaque main.",
+      "siTendu": "Je comprends que tu aurais fait autrement. Dis-moi ce qui t'inquiète, je t'écoute.",
+      "exercice": "Dis « Alors viens samedi » avec un sourire d'invitation à déjeuner. Marque un petit temps, puis dis « Tu feras les cartons autrement » en tendant la main devant toi, paume vers le haut."
+    },
+    {
+      "id": "2027-01-24",
+      "titre": "Avant de souffler",
+      "accroche": "Pour ton anniversaire, tes amis entourent un gâteau dont toutes les bougies sont allumées",
+      "contexte": "amis",
+      "situation": "Pour ton anniversaire, un samedi, tes amis sont regroupés dans ton salon autour d'un gâteau dont toutes les bougies sont allumées.",
+      "onTeDit": "Allez, un petit discours avant de souffler !",
+      "reponse": "Je serai bref : merci d'être venus. Il y a un gâteau en feu.",
+      "pourquoi": "Tu promets d'être bref et tu tiens parole : un merci, puis l'alerte, donnée comme une simple information pendant que les bougies coulent sur le glaçage.",
+      "siTendu": "Merci à tous d'être là, ça me touche. Maintenant, on souffle ?",
+      "exercice": "Lève une cuillère comme pour un toast et dis « Je serai bref » d'un ton posé. Baisse ensuite les yeux vers la table et annonce « Il y a un gâteau en feu » sur le même ton, sans accélérer."
+    },
+    {
+      "id": "2027-01-25",
+      "titre": "La surprise sur commande",
+      "accroche": "En pleine vaisselle, à quelques jours de son anniversaire, ton ou ta partenaire pose son torchon",
+      "contexte": "couple",
+      "situation": "Pendant la vaisselle, ton ou ta partenaire pose son torchon et te regarde. Son anniversaire est dans quelques jours.",
+      "onTeDit": "Pour mon anniversaire, surprends-moi, mais pas n'importe comment.",
+      "reponse": "« Pas n'importe comment » : ça m'élimine déjà quatre idées, dont les deux meilleures.",
+      "pourquoi": "Sa consigne devient un filtre, et tu annonces le résultat du tri. Si ces trois mots ont suffi à écarter tes deux meilleures idées, c'est qu'elles étaient, toutes les deux, n'importe comment.",
+      "siTendu": "D'accord, je cherche quelque chose de réfléchi. Tu préfères du calme ou du mouvement ?",
+      "exercice": "Compte quatre idées sur tes doigts pendant le début de la réplique, puis lève deux doigts sur « dont les deux meilleures », avec une moue de regret."
+    },
+    {
+      "id": "2027-01-26",
+      "titre": "Le milieu de la piste",
+      "accroche": "Repas dansant à la salle des fêtes, vers minuit, quelqu'un te tire par la manche vers la piste",
+      "contexte": "soirée",
+      "situation": "Repas dansant à la salle des fêtes, vers minuit. La musique monte, et un adhérent de ton club te tire par la manche vers la piste.",
+      "onTeDit": "Allez, viens danser, personne ne regarde !",
+      "reponse": "Tu viens de le dire devant tout le monde. Ils regardent.",
+      "pourquoi": "Pour couvrir la musique, il a crié « personne ne regarde », et c'est cette phrase qui a fait tourner les têtes vers vous.",
+      "siTendu": "Je vais prendre l'air un moment, je vous rejoins tout à l'heure.",
+      "exercice": "Balaie la salle des yeux et dis à mi-voix « Tu viens de le dire devant tout le monde ». Désigne ensuite du menton un point devant toi : « Ils regardent »."
+    },
+    {
+      "id": "2027-01-27",
+      "titre": "La dette de l'été",
+      "accroche": "Au bord du canal, ton ami s'arrête devant une péniche-restaurant et sort son téléphone pour vérifier",
+      "contexte": "amis",
+      "situation": "Au bord du canal, ton ami s'arrête devant la péniche-restaurant où vous avez dîné l'été dernier et cherche la date dans vos messages.",
+      "onTeDit": "Au fait, tu me dois toujours un resto. C'était ici, en juillet.",
+      "reponse": "Un resto ? Dans ma tête, c'était un sandwich.",
+      "pourquoi": "Tu admets la dette et tu discutes le menu. Depuis juillet, elle a perdu un repas entier sans que tu rembourses un centime, et tu le soutiens devant la péniche où vous avez dîné.",
+      "siTendu": "C'est vrai, je te le dois. On choisit une date ce week-end ?",
+      "exercice": "Dis « Un resto ? » avec sincérité, les yeux plissés comme si tu fouillais ta mémoire. Enchaîne « Dans ma tête, c'était un sandwich » en tapotant ton front."
+    },
+    {
+      "id": "2027-01-28",
+      "titre": "La poêle de la bénévole",
+      "accroche": "Soirée crêpes au foyer du quartier : la bénévole te tend la poêle bien chaude, tout le monde attend",
+      "contexte": "soirée",
+      "situation": "Soirée crêpes au foyer du quartier, quelques jours avant la Chandeleur. La bénévole te tend la poêle chaude, et tout le monde attend, assiette en main.",
+      "onTeDit": "Tu sais la faire sauter, la crêpe ?",
+      "reponse": "Sauter, oui. Atterrir, je délègue.",
+      "pourquoi": "Faire sauter une crêpe tient en un seul geste, que tu coupes en deux : le décollage pour toi, l'atterrissage pour celui qui attend, assiette en main.",
+      "siTendu": "Pas très bien, mais j'essaie volontiers. Tu me montres le geste d'abord ?",
+      "exercice": "Tiens une poêle par le manche et fais un petit mouvement de poignet en disant « Sauter, oui ». Suis du regard une crêpe qui monte, puis dis « Atterrir, je délègue » en tendant la poêle à bout de bras, manche en avant."
+    }
   ]
 }
