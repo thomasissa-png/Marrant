@@ -88,3 +88,98 @@ Barre appliquée : niveau des 3 étalons (« notre quatrième "avant les fêtes"
 - Situation incohérente telle qu'écrite : « tu ne vois que son plafond » puis « il fronce les sourcils », que tu ne peux pas voir. À préciser (le plafond et le haut du front, par exemple).
 - Problème de fond : il dit ne pas t'entendre, donc toute réplique tombe dans le vide. Seules les répliques qui jouent là-dessus tiennent (3, 6).
 - Quasi-doublon d'octobre 06 (le père et le téléphone) et proche de novembre 20 (visio). Situation la plus faible de la vague après V1-F.
+
+## V1-E : « Tu m'as encore pris la couette cette nuit. » (couple)
+
+| # | Verdict | Raison |
+|---|---|---|
+| 1 | < | « Pas pris : emprunté » : formule très entendue ; « au printemps » sauve à moitié |
+| 2 | < | Bonne logique (« cette nuit, tu l'as senti »), sans image ; deuxième choix |
+| 3 | < | Égoïste sans retournement, un peu sec |
+| 4 | < | Variante alambiquée de la 1 |
+| 5 | < | Faible |
+| 6 | < | « Au moins, je suis régulier » : attendue |
+| 7 | < | « On ne juge pas ce qu'on fait en dormant » : déjà entendue |
+| 8 | = | Image neuve : deux voleurs de couette qui se croisent en pleine nuit. Retourne l'accusation avec tendresse, sans méchanceté |
+| 9 | < | Jeu sur « moitié » : forcé, un peu bizarre |
+| 10 | < | Autodérision connue |
+| 11 | < | Tours de garde : plat |
+| 12 | < | Variante de la 1 (« prêt permanent »), plus lourde |
+
+**Meilleure : 8.**
+**Signaux** : sujet très rebattu (la couette volée est un classique en ligne), d'où le risque de « déjà entendu » sur presque tout. Quasi-doublons : 1, 4 et 12 (prêt/emprunt).
+
+## V1-F : « Je crois que je couve quelque chose. » (couple)
+
+| # | Verdict | Raison |
+|---|---|---|
+| 1 | < | Couver/éclore : jeu de mots attendu ; « prendre mes distances » sec |
+| 2 | < | Même jeu couver/éclore |
+| 3 | < | Pas de créneau avant mars : égoïste, chute moyenne |
+| 4 | < | La poule et le guet : forcé |
+| 5 | < | Rejet du malade, sans retournement |
+| 6 | < | Couvaison : jeu de mots, et rejet |
+| 7 | < | « Pestiféré » : méchant et déjà vu |
+| 8 | = | Retourne les yeux de martyr : tu couvais le même depuis jeudi et tu as eu la politesse de ne pas passer avant. Autodérision, tendre, sans jeu de mots |
+| 9 | < | Encore éclore |
+| 10 | < | Peur de la contagion : image vue |
+| 11 | < | Encore éclore, et égoïste |
+| 12 | < | Incompréhensible (« ce que j'ai commandé ») |
+
+**Meilleure : 8.**
+**Signaux** : la phrase reçue contient sa propre chute (« couver » appelle « éclore »), d'où 5 répliques sur le même jeu de mots. Quasi-doublons : 1, 2, 6, 9, 11 (éclore) ; 5, 7, 10 (distance de contagion). Situation à garder seulement avec la 8, qui ne touche pas au jeu de mots.
+
+## V1-G : « Tu me déposes ? C'est sur ta route. » (amis)
+
+| # | Verdict | Raison |
+|---|---|---|
+| 1 | = | Détourne « sur ta route » : la route existe depuis qu'il l'a dit. Accepte avec élégance, pointe le culot sans méchanceté, se dit à voix haute en cherchant ses clés |
+| 2 | < | Le demi-tour : attendu |
+| 3 | < | Bonne idée (« où elle passe, ma route ? ») mais moins nette que la 1 |
+| 4 | < | La ville d'à côté : déjà entendue |
+| 5 | < | La dette au prochain déménagement : rappelle novembre 09 (le canapé à monter) |
+| 6 | < | « Sur ma route, il y a mon lit » : jolie, mais sonne comme un refus ; deuxième choix |
+| 7 | < | Les panneaux : faible |
+| 8 | < | Variante de 2 et 4 |
+| 9 | < | Le vélo contredit les clés de voiture |
+| 10 | < | Bonne logique (il ne connaît pas l'adresse) mais doublon de 3 |
+| 11 | < | Devant/derrière : mécanique |
+| 12 | < | Trop long |
+
+**Meilleure : 1.**
+**Signaux** : situation crédible et neuve. Quasi-doublons : 2, 4 et 8 (le détour) ; 3 et 10 (ne pas connaître la route ou l'adresse).
+
+## V1-H : « Allez, viens danser, personne ne regarde ! » (soirée)
+
+| # | Verdict | Raison |
+|---|---|---|
+| 1 | < | « Sauf moi, je ne pardonne rien » : idée connue du juge intérieur |
+| 2 | = | Détourne « personne ne regarde » par le fait : il vient de le crier, donc tout le monde regarde. Observation exacte, courte, vise la situation et pas l'invité |
+| 3 | < | Plat |
+| 4 | < | Le pas de base : déjà entendue |
+| 5 | < | Échauffement : faible |
+| 6 | < | Prendre au mot et filer danser dans le couloir : bonne image, deuxième choix |
+| 7 | < | « Mais tout le monde filme » : très entendue |
+| 8 | < | Danser sur la chanson d'avant : jolie autodérision, juste en dessous |
+| 9 | < | Moyenne |
+| 10 | < | Longue, chute devinée |
+| 11 | = | « J'attends une chanson pire que moi » : courte, neuve, autodérision nette. Ne détourne pas la phrase mais tient seule |
+| 12 | < | Inverse de la 7, même ressort |
+
+**Meilleure : 2** (11 juste derrière).
+**Signaux** : « danse comme si personne ne regardait » est un cliché, donc les répliques qui le visent risquent le déjà-entendu (7, 12). Proche d'octobre 09 (le micro du karaoké, refuser de se donner en spectacle) ; à espacer. Quasi-doublons : 7 et 12 (filmer).
+
+## Synthèse
+
+| Situation | Meilleure | « = » | Solidité de la situation |
+|---|---|---|---|
+| V1-A | 4 | 4 | Correcte ; proche d'octobre 03 |
+| V1-B | 3 | 3 | Bonne |
+| V1-C | 2 | 2, 4 | Bonne ; thème « nul en sport » déjà fréquent |
+| V1-D | 3 | 3 (sous réserve) | Faible : incohérence plafond/sourcils, réplique inaudible par construction, quasi-doublon d'octobre 06 |
+| V1-E | 8 | 8 | Correcte ; sujet rebattu |
+| V1-F | 8 | 8 | Faible : la phrase reçue contient la chute (couver/éclore) |
+| V1-G | 1 | 1 | Bonne |
+| V1-H | 2 | 2, 11 | Correcte ; cliché de départ, proche d'octobre 09 |
+
+Top 3 des répliques de la vague : V1-G 1, V1-F 8, V1-E 8.
