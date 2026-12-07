@@ -6,7 +6,7 @@ Les répliques (`reponse`) ne sont pas réécrites. Le seul point qui touche une
 ## Synthèse
 
 - **Fiches à 10/10 : 6** (05, 12, 15, 16, 19, 24).
-- **Fiches à 9 : 8**, avec une retouche mineure chacune. **Fiches à 8 : 12.** **Fiches à 7 : 3** (02, 21, 23), chacune avec une incohérence de scène.
+- **Fiches à 9 : 7** (01, 08, 09, 14, 17, 22, 27), avec une retouche mineure chacune. **Fiches à 8 : 13.** **Fiches à 7 : 3** (02, 21, 23), chacune avec une incohérence de scène.
 - **Incohérences majeures (à corriger avant publication)** :
   1. **23** : la situation dit que l'hôte « te regarde boire », alors que la réplique dit « avant de goûter ».
   2. **21** : le four a lâché, et le `siTendu` dit « la dinde finira de cuire », en plus d'« on passe à l'entrée » alors que la dinde est déjà servie.
@@ -99,3 +99,54 @@ L'excuse devient un compliment, la médaille de civisme fonctionne, la sortie es
 La construction de l'accroche est bancale (« resté sur le seuil »). Le `pourquoi` contient une tautologie (« Ta cuisine ordinaire n'a rien d'exceptionnel »).
 - `accroche` : « Vendredi, 19 h 30. Un ami passe te déposer un cadeau, resté sur le seuil, manteau fermé » → « Vendredi, 19 h 30. Un ami passe te déposer un cadeau et reste sur le seuil, manteau fermé »
 - `pourquoi` : « Il baisse la barre pour te rassurer, tu la poses au sol de ton côté aussi. Ta cuisine ordinaire n'a rien d'exceptionnel, et l'invité se sent à l'aise parce que personne ne joue la grande table. » → « Il baisse la barre par politesse, tu lui montres qu'elle était déjà au sol : son dîner d'invité sera ton dîner de tous les jours. L'aveu le met à l'aise, personne n'aura à jouer la grande table. »
+
+### 2026-12-19 · Tu fais quoi pour les fêtes : 10/10
+L'image de l'épreuve dont on choisit la distance minimale est juste, et l'exercice aux doigts est faisable.
+
+### 2026-12-20 · Le message d'absence : 8/10
+Dans l'exercice, l'écran est « éteint », alors que la situation dit « allumé ». Un message d'absence n'est pas « déjà envoyé à tout le monde » : il répond seulement à ceux qui écrivent.
+- `pourquoi` : « …tu réponds par ton message automatique, déjà envoyé à tout le monde. » → « …tu réponds par ton message automatique, prêt à répondre à tout le monde. »
+- `exercice` : « Fixe un écran éteint, tourne lentement la tête vers l'autre, et dis la réplique… » → « Fixe ton écran sans bouger, tourne lentement la tête vers un collègue imaginaire, et dis la réplique… »
+
+### 2026-12-21 · Le milieu de la dinde : 7/10
+Le `siTendu` est incohérent : le four a lâché, donc la dinde ne « finira » pas de cuire, et on ne « passe » pas à l'entrée quand la dinde est déjà découpée.
+- `siTendu` : « Tu as raison, le plus important est là. On passe à l'entrée, la dinde finira de cuire. » → « Tu as raison, le plus important est là. On mange les bords, il y en a largement pour tout le monde. »
+
+### 2026-12-22 · La lettre au Père Noël : 9/10
+Retouche du tic « verre à la main ». **À arbitrer (réplique verrouillée)** : la chute tient sur le 26 décembre, comme nov. 15 (« On a fini le 26 »). La mécanique est différente (horaire contre délai), donc le risque reste faible, mais Thomas doit le savoir.
+- `accroche` : « Noël, entre le fromage et la bûche. Ton oncle, verre à la main, se tourne vers toi en souriant » → « Noël, entre le fromage et la bûche. Ton oncle se tourne vers toi avec son sourire de chaque année »
+
+### 2026-12-23 · Le vin chaud de l'hôte : 7/10
+Il y a une incohérence entre la scène et la réplique : l'hôte « te regarde boire », alors que tu réponds « avant de goûter ». L'exercice, lui, est juste (« sans la porter à la bouche »).
+- `accroche` : « Chez des amis, l'hôte te tend un verre fumant, la louche à la main, et te regarde boire » → « Chez des amis, l'hôte te tend un verre fumant, la louche à la main, et attend que tu goûtes »
+- `situation` : « …et attend ta réaction en te regardant boire. » → « …et attend, les yeux fixés sur toi, que tu y trempes les lèvres. »
+
+### 2026-12-24 · Une petite part : 10/10
+La règle étendue, la « rigueur » et le chercheur qui présente ses résultats : tout est juste.
+
+### 2026-12-25 · Appelle-moi en arrivant : 8/10
+« les actes d'une pièce » est une image fausse (ce sont des répliques, pas des actes). Le `siTendu` est au masculin (« arrivé »), alors que le lecteur n'est pas genré.
+- `pourquoi` : « Tu comptes les phrases rituelles d'une mère comme les actes d'une pièce : … » → « Tu comptes les phrases rituelles d'une mère comme les répliques d'une pièce que tu connais par cœur : … »
+- `siTendu` : « Oui, je t'appelle dès que je suis arrivé. Prends soin de toi, à bientôt. » → « Oui, je t'appelle dès que j'arrive. Prends soin de toi, à bientôt. »
+
+### 2026-12-26 · Je vous ai déjà vu : 8/10
+Le `siTendu` est identique à celui de 27 (« connaissez l'hôte d'où ? »). « une politesse bien fermée » ne décrit pas une réplique qui reste joueuse.
+- `pourquoi` : « …Sa phrase d'approche, partie pour une découverte, retombe sur une politesse bien fermée. » → « …Sa phrase d'approche, faite pour ouvrir une enquête, se retrouve sans piste, et c'est lui qui doit relancer. »
+- `siTendu` : « Je ne crois pas qu'on se soit croisés, mais enchanté. Vous connaissez l'hôte d'où ? » → « Je ne crois pas qu'on se soit croisés, mais enchanté. On fait les présentations ? »
+
+### 2026-12-27 · Plein de points communs : 9/10
+« avant les présentations » est faux : l'hôte vient de faire les présentations.
+- `pourquoi` : « …et tu en fais un complice avant les présentations. » → « …et tu en fais un complice dès la première phrase. »
+
+### 2026-12-28 · Les résolutions en février : 8/10
+L'image de la salle de sport en janvier reprend nov. 22 (abonnement à la salle), et elle ne s'accorde pas avec l'exercice (médecin très demandé).
+- `pourquoi` : « Tu traites les résolutions comme une salle de sport en janvier : bondée, avec une file à l'entrée, donc on s'inscrit plus tard. Le calendrier remplace le courage, et on ne te reproche plus que d'avoir mal réservé. » → « Tu parles des résolutions comme d'un créneau à réserver : en janvier, tout le monde veut le même, alors tu vises février, quand il y aura de la place. Le calendrier remplace le courage, et on ne peut plus te reprocher que d'avoir mal réservé. »
+
+### 2026-12-29 · La première bise : 8/10
+« bonne année » dix minutes avant minuit sonne faux. « Le manteau, sur la patère, a tout compris » commente la blague.
+- `pourquoi` : « …et le geste de l'année devient une façon de préparer ta sortie. Le manteau, sur la patère, a tout compris. » → « …et le geste de l'année devient la première étape de ton départ. »
+- `siTendu` : « Je commence par toi, bonne année. Tu me ressers un verre ? » → « Par toi, si tu es encore là à minuit. En attendant, tu me ressers un verre ? »
+
+## Points à remonter à Thomas (répliques verrouillées)
+1. Chute « huit » en 06 et en 15 : proposition 06 → « J'allais mettre sept. »
+2. Chute sur le 26 décembre en 22, après « On a fini le 26 » en nov. 15 : à garder ou non.

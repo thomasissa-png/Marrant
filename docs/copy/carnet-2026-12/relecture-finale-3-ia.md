@@ -50,4 +50,65 @@ Abstractions relevées dans les `pourquoi` : « tri affectif » (04), « protoco
 
 ## Fiches
 
+### Intro du carnet : 9/10
+- `intro` : « Du dernier dossier à la bise de minuit, des répliques pour traverser les fêtes sans perdre la face. » → « Du dernier point de réunion à la bise de minuit, des répliques pour toutes les tables de décembre. »
+  Pourquoi : « sans perdre la face » est un cliché, et « dernier dossier » est repris tel quel dans le `pourquoi` de la 20.
+
+### 01 Avant les fêtes : 8/10
+- `pourquoi` : « Tu acceptes de bon cœur, puis tu comptes. Dans « notre », la promesse devient un projet commun que vous avez repoussé à deux, et l'ami reçoit le chiffre sans reproche. » → « Tu acceptes de bon cœur, puis tu comptes. Avec « notre », la promesse jamais tenue est à vous deux, et ton ami se met à compter avec toi. »
+  Pourquoi : R6, R7, R11, R20 (« projet commun » vient de novembre).
+
+### 02 Le poteau et le sac : 7/10
+- `titre` : « Le poteau et le sac » → « La barre et le sac » (la réplique dit « barre »).
+- `pourquoi` : « Il te demande de libérer la place, tu lui réponds en locataire : la rame devient un logement avec ses repères, et son sac en fait partie. La pression qu'il mettait sur toi change de côté. » → « Il te demande de libérer la place, tu lui réponds en locataire : tu as tes repères dans la rame, et son sac en fait partie. C'est lui, maintenant, qui se demande s'il va devoir pousser un résident. »
+  Pourquoi : R5, R6, R8.
+- `exercice` : « Debout, un sac sur l'épaule, tiens une barre imaginaire d'une main et dis la réplique sans bouger la tête, avec le ton d'un propriétaire qui fait visiter son salon. » → « Debout, un sac sur l'épaule, une main levée comme sur une barre, dis la réplique sans bouger la tête et appuie sur « mes marques ». »
+  Pourquoi : « propriétaire » contredit « locataire » du `pourquoi` ; R2, R3d.
+
+### 03 Le dernier point : 9/10
+- `pourquoi` : supprimer la dernière phrase « Tu n'accuses personne, tu constates. »
+  Pourquoi : R7, antithèse « pas X, Y » ; le naturaliste suffit.
+
+### 04 Juste les fautes : 7/10
+- `pourquoi` : « Tu transformes la relecture en tri affectif : parmi ses fautes, certaines méritent peut-être qu'on les garde. Le « juste » de sa demande se retrouve pris au sérieux, et il se surprend à hésiter sur laquelle protéger. » → « Tu acceptes de chasser les fautes, mais tu lui proposes d'en sauver une, comme on garde un chiot de la portée. Le voilà qui relit son mail pour choisir laquelle. »
+  Pourquoi : « tri affectif » est abstrait, la phrase sur « juste » ne se comprend pas.
+- `exercice` : « Prends un de tes mails récents, lis-le à voix haute en soulignant du doigt, puis pose la question avec le sérieux d'un correcteur qui sort son stylo rouge. » → « Prends un de tes mails récents, lis-le à voix haute en suivant les lignes du doigt, arrête-toi sur un mot, puis dis la réplique en ralentissant sur « préférée ». »
+  Pourquoi : la réplique n'est pas une question (erreur) ; R3.
+
+### 05 La toute petite modification : 7/10
+- `accroche` : « Fin d'après-midi, juste avant que ton entreprise ferme pour les fêtes, un client t'appelle » → « Dernier après-midi avant la fermeture des fêtes. Ton téléphone sonne, c'est un client »
+  Pourquoi : R21, accroche identique mot pour mot à la situation.
+- `pourquoi` : « Le client entend une formalité, pas un refus. » → « Le client, lui, n'entend qu'une formalité. »
+  Pourquoi : R7, antithèse « X, pas Y ».
+- `exercice` : « Décroche un téléphone imaginaire, tapote un stylo sur la table, puis dis la réplique d'une voix douce de pédiatre, avec le sourire dans le ton. » → « Porte ton téléphone à l'oreille, puis dis la réplique d'une voix douce de pédiatre, en laissant traîner « grandir ». »
+  Pourquoi : R2, R4, geste de remplissage (le stylo).
+
+### 06 Quinze euros maximum : 7/10
+- `pourquoi` : « Elle rappelle un plafond, tu le reçois comme un conseil dont tu avais besoin avant de t'engager trop haut. Le « merci » te fait passer pour quelqu'un de reconnaissant qu'on le cadre, et ton budget réel prend la parole. » → « Elle rappelle le plafond pour freiner les folies, et tu la remercies comme si elle venait de te sauver. Puis tu donnes ton chiffre : huit euros, à peine plus de la moitié du plafond qu'elle surveille. »
+  Pourquoi : R5, R9, R11, « ton budget réel prend la parole » est une abstraction.
+
+### 07 Le groupe a décidé : 8/10
+- `pourquoi` : « Pendant que le groupe avançait, tu es resté quelques messages en arrière, et tu le dis avec la précision d'un point GPS. L'ami parlait d'une décision, tu réponds sur ton retard de lecture, que tu situes au message près. » → « Le groupe a avancé sans toi dans la soirée, et tu donnes ta position dans le fil au message près : celui où personne n'était d'accord sur la date. Ton ami croyait t'annoncer une décision, il va devoir te raconter toute la soirée. »
+  Pourquoi : la précision est dite deux fois (« point GPS », « au message près ») ; la nouvelle fin montre la conséquence au lieu de l'expliquer.
+- `exercice` : « Fais défiler un fil imaginaire avec le pouce » → « Fais défiler un fil avec le pouce »
+  Pourquoi : R2.
+
+### 08 Chez les tiens ou chez les miens : 8/10
+- `accroche` : « Un soir de décembre sur le canapé » → « Un soir sur le canapé » ; `situation` : « Un soir de décembre sur le canapé » → « Un soir sur le canapé »
+  Pourquoi : R16.
+- `pourquoi` : « Entre deux familles, tout choix est un piège, alors tu déplaces la décision vers celles qui l'ont, selon toi, déjà prise. Les deux mères deviennent des stratèges patientes, et personne n'a pris parti. » → « Choisir une famille, c'est fâcher l'autre, alors tu ne choisis pas : tu soupçonnes les deux mères d'avoir réglé la question entre elles depuis longtemps. Ton ou ta partenaire rit, parce que c'est peut-être vrai. »
+  Pourquoi : aphorisme d'ouverture, R6, R7.
+
+### 09 La rambarde fidèle : 8/10
+- `pourquoi` : « Ta peur prend l'allure d'une fidélité, ce qui se défend bien mieux. » → « Ta peur se déguise en loyauté, et ton ami n'a plus qu'à te traiter d'ingrat pour insister. »
+  Pourquoi : R9, et « ce qui se défend bien mieux » explique la blague.
+
+### 10 La place qui manquait : 7/10
+- `accroche` : « Café du centre-ville, un samedi de décembre. » → « Café du centre-ville, un samedi. » ; `situation` : « un samedi de décembre, » → « un samedi, »
+  Pourquoi : R16.
+- `pourquoi` : « Il vient de passer vingt minutes à chercher une place, et tu lui en offres une, au seul endroit où elle ne lui sert à rien. Le mot « place » change de camp en une phrase, et son retard devient presque ta faute de réservation. » → « Il vient de perdre vingt minutes à chercher une place, et tu lui en offres une, au seul endroit où il n'a pas besoin de se garer. Le « malheureusement » fait le reste : tu t'excuses de n'avoir trouvé qu'une chaise. »
+  Pourquoi : R5, R6, R8.
+- `exercice` : « Tiens des clés imaginaires d'une main, désigne la chaise en face de toi de l'autre comme un maître d'hôtel, et dis la réplique sans sourire. » → « Désigne la chaise en face de toi d'un geste large de maître d'hôtel, et dis la réplique sans sourire, en baissant la voix sur « malheureusement ». »
+  Pourquoi : les clés sont celles de l'ami, pas les tiennes (rôle inversé) ; R2, R4.
+
 <!-- FICHES -->
