@@ -14,6 +14,8 @@ Les tâches programmées (outils `list_triggers`, `create_trigger`, `delete_trig
    - « Marrant, revue du samedi (blog, SEO, réseaux) » : `CRON_TZ=Europe/Paris 5 15 * * 6`, prompt = celui de la §4 ci-dessous.
    - « Marrant J+14 : SEO lot 1 et lettre blog » : une fois, le 09/12/2026 09h10 Paris (relevés décrits dans `docs/seo/plan-pages-qui-vendent-s27.md` §4, bilan dans `docs/marrant/bilan-j14-s27.md`).
    - « Marrant J+28 : bilan SEO et lettre » : une fois, le 23/12/2026 09h10 Paris (bilan dans `docs/marrant/bilan-j28-s27.md`).
+   - « Marrant : validation du lot S51 (jeudi) » : une fois, le 10/12/2026 09h20 Paris (méthode v2, étape 5).
+   - « Marrant : production des carnets de décembre et janvier » : une fois, le 13/12/2026 10h00 Paris (demande de Thomas du 07/12).
    Si une tâche attendue manque et que sa date n'est pas passée : la recréer. Si sa date est passée sans que son bilan existe dans le dépôt : faire le travail maintenant.
 4. Pourquoi rattachée à une session et pas « nouvelle session à chaque fois » : l'organisation ne permet pas de donner le connecteur Google Drive à une tâche qui crée sa propre session ; or la revue lit et écrit dans le vault.
 
