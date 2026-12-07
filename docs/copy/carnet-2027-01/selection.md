@@ -172,3 +172,13 @@ Total ferme : 27 sur 30. Vague 4 en cours (5 situations, 3 à trouver).
 | V4-E blind test | 5 | 5, 7, 12 | **Retenue : 5** |
 
 Total ferme : 28 sur 30. Départage 4 : V4-D, et arbitrage des réserves de V4-A et V4-B, pour les 2 dernières places.
+
+## Départage 4 (`departage-4.md`) et liste complète
+
+- V4-D 3 gardée (« S'il monte, je dirai toute ma vie que j'y étais, même si je n'ai pas ri. »), avec la phrase reçue reformulée par le départageur : « J'ai pris deux places pour jeudi, un humoriste qui monte. Tu vas voir, on va bien rire. »
+- V4-B 9 gardée à condition de sortir du boulot (doublon de 2027-01-07 et 2027-01-18) : assemblée générale de janvier d'un club de sport.
+- V4-A 12 écartée (thème trop vu ; démarchage sans consentement interdit depuis le 11/08/2026).
+
+Ces deux fiches changent de phrase reçue ou de cadre : elles repassent à l'aveugle dans le contrôle des 30 (règle d'or s18).
+
+**30 fiches** : les 25 de `fiches-v3.json` + V3-B 9, V3-F 8, V4-E 5, V4-D 3, V4-B 9.
