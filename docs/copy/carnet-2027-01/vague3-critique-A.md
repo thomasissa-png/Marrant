@@ -74,3 +74,87 @@ Situation : crédible, courante, pas de doublon de scène. Attention au mot « p
 **Meilleure : aucune au niveau.** La plus proche est la n° 3.
 
 Situation : crédible, quotidienne, aucun doublon. Le problème est la phrase reçue : « un gribouillis suffit » appelle d'elle-même la blague sur l'écriture illisible, et les répliques tombent presque toutes dedans. Quasi-doublons internes : 1/7/10 (mon écriture sert enfin) ; 2/5 (gribouillis = signature) ; 11/12.
+
+---
+
+## V3-D : le vélo qu'on te prête (sport)
+
+| # | Verdict | Raison |
+|---|---|---|
+| 1 | < | Courte et nette, mais le moule « X ne s'oublie pas. Y non plus » est très courant ; variante probablement déjà entendue |
+| 2 | < | « Sauf les freins » : attendu |
+| 3 | < | Plat |
+| 4 | = | Prend l'ami en flagrant délit : ses mots disent « facile », son geste dit « casque ». Le casque est dans la situation, la chute tombe d'elle-même. Pas méchante |
+| 5 | < | Bonne idée (« rien oublié » = je me souviens de l'échec), mais « ramené à pied » demande un temps de décodage |
+| 6 | < | Attendu |
+| 7 | < | Raisonnement trop long pour l'oral |
+| 8 | < | Même moule que la fiche de janvier « Sauter, oui. Atterrir, je délègue » (2027-01-26) : quasi-doublon |
+| 9 | < | « C'est là que je suis le meilleur » : déjà entendu |
+| 10 | < | Faible |
+| 11 | < | Faible, pas de chute |
+| 12 | < | Le vélo est pour toi : renvoyer l'ami en premier sonne faux |
+
+**Meilleure : n° 4** (« Si ça ne s'oublie pas, pourquoi tu me tends un casque ? »).
+
+Situation **faible**. Elle reprend la scène de « Deux mains sur la rambarde » (décembre 09) : un ami qui t'encourage à te lancer dans un sport d'équilibre avec une phrase qui banalise (« ça s'apprend en dix minutes » / « ça ne s'oublie pas »). Elle recoupe aussi « Trois marches » (2027-01-06), dont la chute repose déjà sur l'apprentissage du vélo et la selle lâchée. La phrase reçue est un proverbe usé, et le terrain a déjà été labouré. Quasi-doublons internes : 1/5 (le souvenir de la chute) ; 2/3/8 (je sais tout sauf X) ; 7/10 (le souvenir).
+
+---
+
+## V3-E : la cagnotte du départ (boulot)
+
+| # | Verdict | Raison |
+|---|---|---|
+| 1 | < | Vrai (tout le monde regarde ce que les autres ont mis), mais constat plus que chute |
+| 2 | = | Détourne « ce qu'il veut » : ce que tu veux, ce n'est pas un montant mais de la discrétion. Radinerie avouée, sans viser personne |
+| 3 | < | Logique floue |
+| 4 | < | Drôle, mais il faut comprendre que « pas de minimum » = rien ; trop de chemin à l'oral |
+| 5 | < | « Martine part les mains vides » si je donne ce que je veux : dit qu'on ne l'aime pas, méchant gratuitement |
+| 6 | < | Trop long, constat |
+| 7 | < | Hors sujet (la carte, pas l'argent) |
+| 8 | < | Joli jeu « chiffrer / compte », mais phrase lourde, et le sous-entendu (elle ne compte pas beaucoup) frôle la pique contre Martine |
+| 9 | < | Plat |
+| 10 | < | Sans chute |
+| 11 | < | Correct, sans plus |
+| 12 | < | Obscur |
+
+**Meilleure : n° 2** (« Ce que je veux, c'est que personne ne regarde pendant que je mets. »).
+
+Situation **faible**, doublon de deux fiches publiées. « Le papier plié » (décembre 06) : une collègue passe de bureau en bureau pour un cadeau collectif, avec une consigne sur le montant, et la chute est une radinerie avouée (« J'allais mettre sept »). La n° 2 et la n° 4 rejouent exactement ce ressort. « En avance au pot » (novembre 21) : pot de départ d'un collègue que tu connais à peine (Philippe / Martine du service voisin). Trop proche, un mois après, pour un lecteur fidèle. Quasi-doublons internes : 4/5/11 (radinerie) ; 1/10 (les autres, la moyenne) ; 7/9 (la carte).
+
+---
+
+## V3-F : se coucher tôt (couple)
+
+| # | Verdict | Raison |
+|---|---|---|
+| 1 | < | Le téléphone au lit : très entendu |
+| 2 | < | Trop long |
+| 3 | < | Déjà entendu |
+| 4 | < | Détourne bien « se couche », mais double lecture grivoise probable, et un doute suffit |
+| 5 | < | Courte et juste, mais « juste un épisode » est un mème usé ; et le décor canapé-télécommande est déjà dans « Le film du soir » (octobre 10) |
+| 6 | < | Sans chute |
+| 7 | < | La promesse renouvelée chaque soir reprend le ressort de l'étalon « quatrième "avant les fêtes" » |
+| 8 | = | Le deuxième souffle de 23 h, que tout le monde connaît, devient une menace à fuir : on se couche vite pour lui échapper. Neuf, court, sans méchanceté |
+| 9 | < | Attendu |
+| 10 | < | Faible |
+| 11 | < | Tendre mais long |
+| 12 | < | Hors sujet, et la « vérité » en dormant peut inquiéter |
+
+**Meilleure : n° 8** (« Couchons-nous vite, avant que mon deuxième souffle arrive. »).
+
+Situation crédible mais **décor usé** : couple, canapé, soir, télécommande (octobre 10), couple et sommeil (« Une nuit à découvert », 2027-01-11), couple sous le plaid sur le canapé (2027-01-17). Le sommeil est aussi dans « Tu dors assez ? » (octobre 07). Ce n'est pas un doublon de chute, mais c'est la troisième scène de couple au lit ou au canapé dans le même mois. Quasi-doublons internes : 1/4 (se coucher ≠ dormir) ; 2/5/8 (« tôt, c'est avant que… ») ; 3/9 (déjà couché).
+
+---
+
+## Synthèse
+
+| Situation | Meilleure | Au niveau | Alerte |
+|---|---|---|---|
+| V3-A restaurant | n° 3 | 1/12 | plat unique un peu rare ; formulation à resserrer |
+| V3-B neveux | n° 9 (puis n° 8) | 2/12 | aucune |
+| V3-C colis | aucune (n° 3 la plus proche) | 0/12 | la phrase reçue pousse vers la blague usée sur l'écriture |
+| V3-D vélo | n° 4 | 1/12 | **doublon** de décembre 09 (patinoire) et de 2027-01-06 (selle de vélo) ; n° 8 doublonne 2027-01-26 |
+| V3-E cagnotte | n° 2 | 1/12 | **doublon** de décembre 06 (Secret Santa, radinerie) et de novembre 21 (pot de départ) |
+| V3-F coucher tôt | n° 8 | 1/12 | décor couple-canapé-sommeil déjà très présent (octobre 10, 2027-01-11, 2027-01-17) |
+
+Ordre de confiance : B-9, F-8, D-4, E-2, A-3. Si une seule situation devait être écartée : V3-E (doublon le plus net avec un carnet publié il y a un mois), puis V3-D.
