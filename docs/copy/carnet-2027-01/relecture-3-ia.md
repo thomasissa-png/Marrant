@@ -77,3 +77,65 @@ Barème : 10 = niveau de décembre. Une note sous 10 correspond toujours à un d
 Je n'ai pas compté comme défaut deux choses, parce que décembre fait la même chose : l'accroche qui recopie la situation (01, 03 ; voir 2026-12-03) et les exercices construits en deux temps avec « puis ».
 
 ## Corrections exactes (champ : avant → après)
+
+**Intro (8)**
+- `intro` : « Des vœux au téléphone aux premières crêpes, des répliques pour tout le mois. » → « En janvier, on te souhaite la bonne année jusqu'au 31 et on te tend une couronne tous les dimanches. De quoi répondre. »
+- À décider par l'orchestrateur : si le gabarit « Du X au Y » est voulu comme signature de la série, garder l'ancienne intro. Sinon, c'est le troisième mois de suite avec la même formule.
+
+**01 (8)**
+- `pourquoi` : « Entre réveillé et endormi, tu ne tranches pas : tu te sépares en deux. Une moitié décroche, l'autre se réserve l'après-midi pour rappeler, comme un service qui se passe le dossier. Ta voix pas finie y trouve son excuse. » → « Tu es à moitié réveillé, et tu le dis tel quel, en deux morceaux : une moitié décroche, l'autre prend rendez-vous pour l'après-midi. Ta tante a eu la moins bonne. »
+
+**02 (8)**
+- `pourquoi` : « Remplir, tu ne l'as pas fait, mais tu as consulté : direct la semaine du 15 août, la seule qui se mérite. « Il fallait que je sache » traite ce coup d'œil comme une vérification de routine, alors que tu cherchais où se cachait le repos de l'année. » → « Tu as fait ce que tout le monde fait avec un agenda neuf : sauter directement à la semaine du 15 août, comme on lit la fin d'un livre avant le début. « Il fallait que je sache » donne à ce coup d'œil le sérieux d'une vérification. »
+- `exercice` : « et dis seulement alors « Il fallait que je sache » sur le ton d'un contrôleur des impôts. » → « et dis seulement alors « Il fallait que je sache », soulagé. »
+
+**03 (8)**
+- `pourquoi` : « Tu contredis l'écran avec deux témoins : l'expérience, qui multiplie par deux et demi, et les orteils, qui multiplient par dix. Le second est le seul à être sur place, dans le froid, depuis le début. » → « Tu opposes deux témoins à l'écran, et le plus pessimiste attend dans le froid depuis le début : ce sont tes orteils. Eux ne lisent pas l'affichage. »
+- `exercice` : « Dis la première phrase d'un ton de statisticien, puis » → « Dis la première phrase sans quitter l'écran des yeux, puis »
+
+**04 (8)**
+- `accroche` : « Début janvier, à la table de la salle à manger, » → « Un soir, à la table de la salle à manger, »
+- `pourquoi` : « Le total exact manque à ta mémoire, mais l'impression d'ensemble est là, et tu la livres comme un résultat. « Ambiance » range ton décembre du côté de la soirée plutôt que du budget : des lumières et des paquets, nulle part une addition. Le relevé, lui, a les chiffres. » → « On te demande un montant, et tu réponds avec le mot qu'on réserve aux soirées réussies. De décembre, ta mémoire a gardé les lumières et les paquets ; les tickets, c'est le relevé qui les a. »
+
+**05 (8)** (fiche offerte, à corriger en priorité)
+- `pourquoi` : « Cette confiance, ton père te l'a déjà demandée autrefois, à l'envers : la main qui tient la selle du vélo, puis celle qui lâche sans prévenir au meilleur moment. Aujourd'hui, c'est lui qui est en équilibre. » → « Petit, c'est toi qui demandais « tu me tiens, hein ? » sur ton vélo, et ton père qui lâchait la selle sans prévenir. Aujourd'hui, il est sur l'escabeau, et c'est toi qui tiens. »
+
+**06 (9)**
+- `pourquoi` : « Une flèche qui monte finit par retomber, et tu t'inquiètes de l'endroit : plus on vise haut, plus elle atterrit loin de chez soi. Ton conseil fait de l'objectif un moyen de choisir qui reçoit les dégâts. » → « Une flèche tirée vers le haut finit par retomber, et toi, tu as déjà fait le calcul : assez haut, elle passe par-dessus ton bureau et tombe chez la compta. »
+
+**07 (9)**
+- `pourquoi` : « Ton ami promet une visite rapide, et tu t'engages à la freiner, avec l'adjectif de visite par excellence : « lumineux » va à toutes les pièces, même celles où il faut allumer pour voir. Avec trois pièces, la minute prévue prend le temps d'une visite guidée. » → « Ton ami promet une visite rapide, et tu annonces que tu vas la ralentir avec le mot que tout le monde sort en visite : « lumineux », qui va à toutes les pièces, même celles où il faut allumer pour voir. »
+
+**08 (8)**
+- `pourquoi` : « Du plus petit, tu en avais : c'est même ce que tu annonces, au passé, avec la pudeur d'une disparition. Les fêtes l'ont emporté, comme le reste, et c'est Noël qui porte le chapeau pour ton portefeuille. » → « Tu parles de ton dernier petit billet comme d'un proche disparu pendant les fêtes : au passé, sans détails, et la vendeuse n'ose pas insister. »
+
+**09 (7)**
+- `pourquoi` : « La question parle du départ, et tu réponds par le retour, étape par étape. Le sifflement est celui des vieux modems, ce bruit hésitant qu'on entendait avant que la ligne passe : tu donnes la position exacte de ta reprise, entre le silence et la connexion. » → « Ta sœur demande si tu as bien coupé, et tu lui fais entendre la remise en marche : le sifflement des vieux modems, ce moment où la ligne cherche encore et où rien ne s'affiche. »
+- `exercice` : « Enregistre-toi : la première phrase d'une voix à plat, comme un message système, puis deux secondes de vrai sifflement avant de dire « au sifflement ». Réécoute : si on ne reconnaît pas le modem, recommence. » → « Dis la première phrase d'une voix à plat, comme un message d'attente. Avant « au sifflement », imite deux secondes le bruit du modem, aigu et grésillant, sans rire. »
+
+**10 (8)**
+- `situation` : « À la sortie du cinéma, un soir de début janvier, » → « À la sortie du cinéma, un mercredi soir, »
+- `pourquoi` : « Vos soirées, tu les traites comme un genou fragile : on y retourne doucement, avec un programme qui allonge les séances de semaine en semaine. Le protocole est précis, et il suppose que les fêtes t'ont bel et bien abîmé. » → « Tu parles de vos jeudis comme d'un genou après une entorse : une heure pour commencer, deux en février, avec les fêtes dans le rôle de l'accident. »
+- `siTendu` : « D'accord, mais en douceur. » → « Avec plaisir, mais en douceur. »
+- `exercice` : « Prends l'allure d'un convalescent qui reprend la marche et dis « Reprise progressive » d'un ton de kiné. Pose « jeudi je reste une heure » d'un souffle, puis laisse un temps avant « en février deux ». » → « Fais quelques pas en ménageant une jambe et dis « Reprise progressive » d'un ton raisonnable. Pose « jeudi je reste une heure » d'un souffle, puis lève deux doigts sur « en février deux ». »
+
+**11 (8)**
+- `pourquoi` : « La couronne est lue comme une offre d'emploi, et l'absence d'entretien t'inquiète : un poste qu'on décroche à la fève, c'est un poste dont personne d'autre ne voulait. Tu passes de la fête à la méfiance en une phrase. » → « Tu prends la couronne pour une promotion, et c'est l'absence d'entretien qui t'inquiète : un poste qu'on obtient à la fève, c'est souvent un poste dont personne ne voulait. »
+- `exercice` : « Pose une feuille pliée sur ta tête et dis « Premier poste que j'obtiens sans entretien » avec un grand sourire. Retire-la d'un geste lent, regarde-la, et lâche « Je m'en méfie » sur un ton de délégué syndical. » → « Pose un dessous-de-plat sur ta tête et dis « Premier poste que j'obtiens sans entretien » avec un grand sourire. Retire-le lentement, examine-le, puis dis « Je m'en méfie » sans le reposer. »
+
+**12 (7)**
+- `pourquoi` : « Tu laisses les faits en place et tu changes le verbe : un emprunt suppose un retour, et tu en donnes la date, celle où une couette ne sert plus à personne. Le prêt est long, et il court tout l'hiver. » → « Tu avoues la couette et tu corriges seulement le verbe. Un emprunt se rend, et tu fixes la date au printemps, quand plus personne n'en aura besoin. »
+- `exercice` : « Enroule-toi dans un plaid et dis « Pas pris » en secouant la tête, puis « emprunté » d'un ton de loueur de voitures. Laisse un temps avant « au printemps », qui fixe l'échéance. » → « Tire une couverture jusqu'au menton et dis « Pas pris » en secouant la tête, puis « emprunté » en levant un doigt. Ralentis sur « au printemps », comme sur une date déjà notée. »
+
+**13 (8)**
+- `pourquoi` : « Un bilan se réclame à la fin d'un mandat, et ton règne n'a pas fini sa première bouchée. Tu constates que la pression est la même qu'en vrai : à peine assis, on t'attend sur ce que tu as accompli. » → « On demande un bilan à la fin d'un mandat, et le tien a commencé il y a une bouchée : tu as encore de la frangipane dans la bouche quand ton oncle tape sur son verre. »
+- `exercice` : « puis dis « Un discours ? » comme si on te sortait d'une sieste. » → « puis dis « Un discours ? » en t'essuyant la bouche. »
+
+**14 (8)**
+- `pourquoi` : « Tu choisis la sécurité absolue : un congé posé sur un jour férié ne risque aucun refus, puisque personne ne travaille ce jour-là. Ta demande est validée d'avance, et elle n'a rien demandé à personne. » → « Un congé posé sur un jour férié ne peut pas être refusé, puisque ce jour-là personne ne travaille. Tu viens d'obtenir, sans aucun risque, des vacances que tu avais déjà. »
+
+**15 (8)**
+- `pourquoi` : « Tu as tout regardé, et tu en tires une statistique : le même mot revient presque à chaque story, sauf quand la fourchette est dans le cadre. Le décompte est juste, et il dit ce que contient un séjour au ski : de l'incroyable, et de temps en temps la pause déjeuner. » → « Ton ami voulait savoir si tu avais vu ses stories, et tu prouves que tu les as même comptées : trente-huit « incroyable » sur quarante, il ne s'est arrêté de s'émerveiller que pour manger. »
+- `exercice` : « Dis « J'ai compté » avec le sérieux d'un huissier, » → « Dis « J'ai compté » en levant les yeux de l'écran, »
+
+**16 (10)** : rien à corriger.
