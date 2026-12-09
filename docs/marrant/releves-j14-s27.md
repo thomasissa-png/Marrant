@@ -208,3 +208,18 @@ Les chiffres comprennent une part de visites internes (contrôles de mise en lig
 
 ## Base (Neon, transaction en lecture seule via le pilote HTTP)
 - `CancellationFeedback` : 0 ligne depuis le 25/11, et 0 ligne au total. Aucune résiliation n'est passée par l'écran de motif depuis sa mise en ligne.
+
+## Complément : historique hebdomadaire de la lettre (Umami, semaines du lundi)
+| Semaine | lettre-vu | lettre-envoi | inscription-reussie |
+|---|---|---|---|
+| 12/10 | 6 | 2 | 0 |
+| 19/10 | 10 | 0 | 2 |
+| 26/10 | 10 | 0 | 0 |
+| 02/11 | 9 | 0 | 1 |
+| 09/11 | 19 | 1 | 1 |
+| 16/11 | 13 | 0 | 0 |
+| 23/11 | 71 | 0 | 1 |
+| 30/11 | 111 | 0 | 0 |
+| 07/12 (lun → mer 9 h) | 30 | 0 | 0 |
+
+Les inscriptions à la lettre ont toujours été rares (3 en 9 semaines) ; depuis le 25/11 les vues sont multipliées par dix sans aucune inscription. Un événement `lettre-echec` est apparu la semaine du 09/11. Une panne n'est donc pas exclue : seul un envoi réel en production le tranchera (écrit une adresse en base, demande le go de Thomas).
