@@ -10,12 +10,14 @@ Les tâches programmées (outils `list_triggers`, `create_trigger`, `delete_trig
 
 1. `list_triggers` (avec `include_completed: false`) : chercher les tâches dont le nom commence par « Marrant ».
 2. Pour chacune, si son `persistent_session_id` n'est pas la session courante (`get_session` sans argument donne l'id courant) : la recréer à l'identique (même nom, même horaire, même prompt) rattachée à la session courante (`create_trigger` sans `persistent_session_id` ni `create_new_session_on_fire`), puis supprimer l'ancienne (`delete_trigger`). Ne jamais laisser deux copies actives.
-3. Tâches attendues (au 26/11/2026) :
+3. Tâches attendues (au 10/12/2026, clôture de s27) : 6 tâches « Marrant » rattachées à la session, à reprendre à l'identique (copier le prompt exact donné par `list_triggers`) :
    - « Marrant, revue du samedi (blog, SEO, réseaux) » : `CRON_TZ=Europe/Paris 5 15 * * 6`, prompt = celui de la §4 ci-dessous.
-   - « Marrant J+14 : SEO lot 1 et lettre blog » : une fois, le 09/12/2026 09h10 Paris (relevés décrits dans `docs/seo/plan-pages-qui-vendent-s27.md` §4, bilan dans `docs/marrant/bilan-j14-s27.md`).
-   - « Marrant J+28 : bilan SEO et lettre » : une fois, le 23/12/2026 09h10 Paris (bilan dans `docs/marrant/bilan-j28-s27.md`).
-   - « Marrant : validation du lot S51 (jeudi) » : une fois, le 10/12/2026 09h20 Paris (méthode v2, étape 5).
+   - « Marrant : suites du bilan J+14 (samedi 14 h) » : une fois, le 12/12/2026 14h00 Paris (demande de Thomas du 09/12 : « fais tout ça samedi 14h ») : actions SEO 6 + 3, chantiers 1 + 2 du plan conversion, inscription de test à la lettre en production (go donné pour ce test seulement).
    - « Marrant : carnet du mois suivant (le 15) » : `CRON_TZ=Europe/Paris 43 9 15 * *` (garde-fou demandé par Thomas le 07/12 : carnet du mois suivant validé et en ligne avant le 25).
+   - « Marrant J+28 : bilan SEO et lettre » : une fois, le 23/12/2026 09h10 Paris (bilan dans `docs/marrant/bilan-j28-s27.md`).
+   - « Marrant : carnet de janvier visible en ligne (01/01) » : une fois, le 01/01/2027 10h13 Paris.
+   - « Marrant préparation mensuelle » (le 20, 8h45) : tâche à session neuve, NE PAS la rattacher. Son prompt vise l'ancienne branche `claude/marrant-s10-session-recovery-CtZyw` : demander à Thomas s'il faut la corriger ou la couper.
+   Faites et closes (rien à recréer) : J+14 du 09/12 (`docs/marrant/bilan-j14-s27.md`), validation du lot S51 du 10/12 (`docs/social/validation-lot-s51-2026-12-10.md`).
    Si une tâche attendue manque et que sa date n'est pas passée : la recréer. Si sa date est passée sans que son bilan existe dans le dépôt : faire le travail maintenant.
 4. Pourquoi rattachée à une session et pas « nouvelle session à chaque fois » : l'organisation ne permet pas de donner le connecteur Google Drive à une tâche qui crée sa propre session ; or la revue lit et écrit dans le vault.
 
