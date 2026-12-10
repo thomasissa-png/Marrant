@@ -108,7 +108,8 @@ describe("catalogue des cartes", () => {
     const carnets = parseCarnets([carnetOctobre, carnetNovembre]);
     const fiches = carnets.flatMap((c) => c.fiches);
     expect(fiches).toHaveLength(45);
-    expect(FICHES_CARNET_RELUES.size).toBe(45);
+    // s27 : décembre 2026 et janvier 2027 relus (30 + 30) s'ajoutent aux 45 d'octobre et novembre.
+    expect(FICHES_CARNET_RELUES.size).toBe(105);
     expect(fiches.every((f) => FICHES_CARNET_RELUES.has(f.id))).toBe(true);
     const cartes = cartesCarnetRafale(FICHES_CARNET_RELUES, carnets, MAINTENANT);
     expect(cartes).toHaveLength(45);
@@ -125,19 +126,20 @@ describe("catalogue des cartes", () => {
   });
 
   it("carnet : une fiche non relue n'entre pas ; un mois sans fiche relue est « en retard »", () => {
-    const decembre = { ...carnetNovembre, mois: "2026-12", fiches: carnetNovembre.fiches.slice(0, 2).map((f, i) => ({ ...f, id: `2026-12-0${i + 1}` })) };
-    const carnets = parseCarnets([carnetNovembre, decembre]);
-    const enDecembre = new Date("2026-12-05T10:00:00Z");
-    const cartes = cartesCarnetRafale(FICHES_CARNET_RELUES, carnets, enDecembre);
+    // Mois fictif non relu (s27 : décembre et janvier sont désormais relus, février 2027 ne l'est pas encore).
+    const fevrier = { ...carnetNovembre, mois: "2027-02", fiches: carnetNovembre.fiches.slice(0, 2).map((f, i) => ({ ...f, id: `2027-02-0${i + 1}` })) };
+    const carnets = parseCarnets([carnetNovembre, fevrier]);
+    const enFevrier = new Date("2027-02-05T10:00:00Z");
+    const cartes = cartesCarnetRafale(FICHES_CARNET_RELUES, carnets, enFevrier);
     expect(cartes).toHaveLength(30);
-    expect(cartes.some((c) => c.id.startsWith("carnet-2026-12"))).toBe(false);
-    expect(carnetEnRetard(FICHES_CARNET_RELUES, carnets, enDecembre)).toBe(true);
+    expect(cartes.some((c) => c.id.startsWith("carnet-2027-02"))).toBe(false);
+    expect(carnetEnRetard(FICHES_CARNET_RELUES, carnets, enFevrier)).toBe(true);
     // Relue (ajoutée à la liste) : elle entre, le mois n'est plus en retard.
-    const relues = new Set([...FICHES_CARNET_RELUES, "2026-12-01"]);
-    expect(cartesCarnetRafale(relues, carnets, enDecembre).map((c) => c.id)).toContain("carnet-2026-12-01");
-    expect(carnetEnRetard(relues, carnets, enDecembre)).toBe(false);
+    const relues = new Set([...FICHES_CARNET_RELUES, "2027-02-01"]);
+    expect(cartesCarnetRafale(relues, carnets, enFevrier).map((c) => c.id)).toContain("carnet-2027-02-01");
+    expect(carnetEnRetard(relues, carnets, enFevrier)).toBe(false);
     // Liste vide : aucune carte du carnet.
-    expect(cartesCarnetRafale(new Set(), carnets, enDecembre)).toEqual([]);
+    expect(cartesCarnetRafale(new Set(), carnets, enFevrier)).toEqual([]);
   });
 });
 
