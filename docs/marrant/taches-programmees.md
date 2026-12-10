@@ -1,0 +1,74 @@
+# Tâches programmées Marrant : textes de référence
+
+Pourquoi ce fichier : le 10/12/2026 (ouverture de la session « DM69 »), `list_triggers` était vide. L'ancienne session (`session_012PS7SmPwAm6PYcDjujpv8y`) n'existait plus et ses tâches avaient disparu avec elle. Seul le prompt de la revue du samedi était conservé dans le dépôt (`ouverture-session.md` §4). Les 4 autres ont été réécrits à partir des documents sources (§1.3 de `ouverture-session.md`, `bilan-j14-s27.md`, `plan-conversion-2026-12.md`, `founder-preferences.md`), sur recommandation suivie par Thomas (« je suis tes recos »).
+
+Règle : toute tâche programmée Marrant a son texte ici, copié mot pour mot. Si `list_triggers` ne la montre plus et que sa date n'est pas passée, la recréer à partir de ce fichier. Toute modification d'un prompt (`update_trigger`) se reporte ici dans le même commit.
+
+État au 10/12/2026 (toutes rattachées à `session_012KNW65m1eswDNoskXtLJuJ`) :
+
+| Nom | Horaire | Id |
+|---|---|---|
+| Marrant, revue du samedi (blog, SEO, réseaux) | `CRON_TZ=Europe/Paris 5 15 * * 6` | `trig_01Xt33qPFUfGUSL3jyVUiFGr` |
+| Marrant : suites du bilan J+14 (samedi 14 h) | une fois, 12/12/2026 14:00 Paris | `trig_01RAXYUCPnsXVY6ADZ6Rxm3T` |
+| Marrant : carnet du mois suivant (le 15) | `CRON_TZ=Europe/Paris 43 9 15 * *` | `trig_01GsNieWmE7d5LhZxHF12Ryg` |
+| Marrant J+28 : bilan SEO et lettre | une fois, 23/12/2026 09:10 Paris | `trig_01Ji1rE1WjwiTunxa663vnan` |
+| Marrant : carnet de janvier visible en ligne (01/01) | une fois, 01/01/2027 10:13 Paris | `trig_01WeQbXLEpbQJM2cDDjxioH6` |
+
+« Marrant préparation mensuelle » (le 20, session neuve, ancienne branche `claude/marrant-s10-session-recovery-CtZyw`) : disparue aussi, **non recréée** (préparation mensuelle et Buffer éteints depuis s27, `docs/social/systeme-hebdo-claude-grok-s27.md` §6 ; le carnet est couvert par la tâche du 15).
+
+## Revue du samedi
+
+Texte = `docs/marrant/ouverture-session.md` §4, sans les `> ` de citation.
+
+## Suites du bilan J+14 (samedi 14 h)
+
+```text
+C'est samedi 12/12 14h : lance les suites du bilan J+14 de Deviens Marrant (demande de Thomas du 09/12 : « fais tout ça samedi 14h »). Applique CLAUDE.md (Brief compris + Plan, délégation aux agents, anti-timeout). git pull de la branche de travail ; relis le mémo de project-context.md, docs/marrant/bilan-j14-s27.md (§4 lot suivant et §5 handoff), docs/marrant/plan-conversion-2026-12.md (chantiers et contrôles obligatoires) et la ligne du 07/12 de docs/founder-preferences.md.
+0. Contrôles systématiques (docs/marrant/ouverture-session.md §1 bis) : CI GitHub du dernier commit de la branche verte, sinon cause trouvée et dite à Thomas.
+1. SEO, actions 6 puis 3 dans une même mise en ligne (bilan J+14 §4) : 6 = ancres exactes « comment devenir drôle », un lien par article, dans autoderision-interactions, repondre-moqueries-avec-humour et 5-types-humour (pas meilleures-blagues ni phrases-droles) ; 3 = title et description sur l'intention pour comment-devenir-drole et comment-avoir-de-la-repartie (vérifier d'abord les titles actuels dans le code). @seo pour le contenu, @fullstack pour le code ; diff réel mesuré, intouchables P0 s11 (slugs, H2, FAQ, liens existants, chiffres, prix) ; relecture à l'aveugle P0 s18. Action 4 : ne pas toucher (attente J+28).
+2. Plan conversion, chantiers 1 puis 2 (feu vert SEO du bilan J+14 : sur meilleures-blagues et phrases-droles, ni title, ni H1, ni H2, ni FAQ, ni les 2 liens de l'action 1 ; ajout sous la ligne de flottaison seulement). Suivre les 7 contrôles obligatoires du plan : vraies captures de l'existant, conception @design et @ux à l'aveugle jusqu'à 10/10, étalons de textes calibrés AVEC Thomas avant tout brief @copywriter (P0 s8 : présente-lui 3 à 5 étalons et attends sa réponse), case de consentement relue par @legal, code @fullstack avec tests, @reviewer à l'aveugle, @qa sur la préversion. Un seul changement par page par fenêtre de 4 semaines.
+3. Lettre : une inscription de test en production (go de Thomas donné pour ce test seulement), selon docs/qa/lettre-formulaire-2026-12-07.md, par @qa ; adresse de test, jamais une adresse réelle ; vérifier l'arrivée de l'e-mail de confirmation, la confirmation, l'état en base (lecture seule) et les événements Umami (lettre-focus, blog-lettre-envoi, lettre-confirmee) ; rien d'autre écrit en base ; noter le résultat dans le bilan J+14 ou un fichier daté de docs/qa/.
+4. Documenter dans REPLIT_ACTIONS.md, commit et push, vérifier la CI du commit. Aucune mise en ligne des actions 6 + 3 ni des chantiers 1 + 2 sans go explicite de Thomas : préparer jusqu'à la préversion et lui demander le go.
+5. Résumé court à Thomas : CI, ce qui est prêt (diff réel), résultat du test de la lettre, étalons à valider, go demandés.
+Rien en ligne sur le site, ni base, ni Stripe, ni DNS sans go explicite de Thomas (seule exception : l'inscription de test ci-dessus). Tout serveur local sous env -i (jamais avec les clés de la session). Zéro tiret cadratin dans le client-facing.
+```
+
+## Carnet du mois suivant (le 15)
+
+```text
+C'est le 15 du mois, 9h43 : contrôle du carnet du mois suivant de Deviens Marrant (garde-fou demandé par Thomas le 07/12/2026 : carnet du mois suivant validé et en ligne avant le 25 ; le carnet de décembre 2026 avait manqué du 01/12 au 07/12). Applique CLAUDE.md (Brief compris + Plan, délégation, anti-timeout). git pull de la branche de travail ; relis le mémo de project-context.md et docs/marrant/ouverture-session.md §1 bis.
+0. CI GitHub du dernier commit de la branche verte, sinon cause trouvée et dite à Thomas.
+1. Mois suivant (M+1) : apps/web/src/data/carnet/AAAA-MM.json présent, 30 fiches, validé (barre : étalons validés par Thomas et carnets précédents, double critique à l'aveugle, P0 s18), test Jest d'empreinte présent, fiches ajoutées à FICHES_CARNET_RELUES (apps/web/src/lib/espace/carnet-cartes.ts, sinon la rafale de l'espace abonné passe en « carnet en retard »), CI verte ; en ligne mais masqué jusqu'au 1er (vérification en lecture seule : /carnet/AAAA-MM en 404, mois courant en 200, /api/health avec checks.content.carnet ok).
+2. S'il manque quoi que ce soit : le dire à Thomas tout de suite avec ce qui reste à faire et le planning pour finir avant le 20 (alerte du garde-fou contenu-mensuel) et au plus tard le 25 ; lancer la production selon la méthode du carnet de janvier 2027 (docs/copy/carnet-2027-01/ : étalons calibrés AVEC Thomas, vagues de candidates, critiques à l'aveugle A et B, versions fiches-vN.json) ; mise en ligne seulement avec son go explicite, par @infrastructure (contrôles, tail 10 min, retour arrière prêt), consignée dans REPLIT_ACTIONS.md.
+3. Mois d'après (M+2) : si sa production n'a pas commencé, proposer à Thomas de la lancer maintenant, pour qu'il soit validé avant le 15 du mois prochain.
+4. Trace : une ligne datée dans project-context.md (mémo), commit et push, CI du commit vérifiée.
+5. Résumé court à Thomas : état de M+1 (présent, validé, relu, masqué), M+2, décisions à prendre.
+Rien en ligne sur le site, ni base, ni Stripe, ni DNS sans go explicite de Thomas. Tout serveur local sous env -i (jamais avec les clés de la session). Zéro tiret cadratin dans le client-facing.
+```
+
+## J+28 : bilan SEO et lettre
+
+```text
+C'est le 23/12 9h10 : lance le bilan J+28 de la mise en ligne SEO s27 de Deviens Marrant et le point sur la lettre. Applique CLAUDE.md (Brief compris + Plan, délégation à @seo et @data-analyst, anti-timeout). git pull de la branche de travail ; relis le mémo de project-context.md, docs/marrant/bilan-j14-s27.md (en particulier « Prochaine mesure : J+28 »), docs/marrant/releves-j14-s27.md, docs/seo/plan-pages-qui-vendent-s27.md et docs/marrant/plan-conversion-2026-12.md.
+0. CI GitHub du dernier commit de la branche verte, sinon cause trouvée et dite à Thomas.
+1. Relevés bruts en lecture seule, même méthode que le J+14 : Search Console (compte de service du vault, téléchargé dans le scratchpad, jamais affiché ni commité), Bing Webmaster (BING_WEBMASTER_API_KEY), Umami (UMAMI_API_KEY, NEXT_PUBLIC_UMAMI_WEBSITE_ID), Stripe (abonnements, résiliations, lecture seule), base (lecture seule, CancellationFeedback, inscriptions à la lettre) ; dans docs/marrant/releves-j28-s27.md, commité.
+2. Bilan par @seo dans docs/marrant/bilan-j28-s27.md : deux fenêtres de même longueur (28 j se terminant le 24/11 contre 26/11 → dernier jour disponible) plus ref28 ; seuils J+28 du plan (autoderision-interactions position < 9, comment-devenir-drole position < 10 sur sa requête, 5-types CTR > 2 % à position égale) ; contrôle de saison (pages non retouchées et non saisonnières contre pages blagues, baisse attendue du 24/12 au 01/01) ; lot 2 (actions 6 + 3, si mis en ligne) : position seulement ; meilleures-blagues : position (4,6 au J+14) et CTR après le chantier 1 s'il est en ligne ; décision sur l'action 4 (exercices-developper-humour) ; points de suivi du J+14 (humour observationnel, canonical de /vannes?page=N, comment-faire-rire-un-homme).
+3. Lettre : inscriptions et confirmations depuis le 26/11 (Umami blog-lettre-envoi, lettre-focus, blog-cta-clic, lettre-confirmee ; base en lecture seule), résultat du test d'inscription en production du 12/12, seuil du chantier 2 (≥ 4 inscriptions sur ~160 vues), panne exclue ou non.
+4. Commit et push, CI du commit vérifiée. Mettre à jour le suivi du plan conversion.
+5. Résumé court à Thomas : verdict SEO, lettre, conversion, décisions proposées (lot suivant).
+Rien en ligne sur le site, ni base, ni Stripe, ni DNS sans go explicite de Thomas. Tout serveur local sous env -i (jamais avec les clés de la session).
+```
+
+## Carnet de janvier visible en ligne (01/01)
+
+```text
+C'est le 01/01/2027 10h13 : vérifie que le carnet de janvier 2027 de Deviens Marrant est bien visible en ligne (déposé masqué le 07/12/2026, version 7b71d525, bascule automatique au 01/01 à minuit Paris par listPublishedCarnets). Applique CLAUDE.md (Brief compris + Plan, anti-timeout). git pull de la branche de travail ; relis le mémo de project-context.md et l'entrée du 07/12 de REPLIT_ACTIONS.md (vérifs prod et détecteur de janvier).
+Contrôles en lecture seule sur https://deviens-marrant.fr :
+1. /carnet montre janvier comme carnet courant (time[dateTime] 2027-01) ; /carnet/2027-01 et ses fiches (/1, /6, /30) en 200 ; /carnet/2026-12 toujours accessible ; fiche offerte de janvier sur /abonnement, /carnet et les articles qui l'affichent ; sitemap à jour ; /api/health ok avec checks.content.carnet ok.
+2. Espace abonné : les fiches de janvier figurent dans FICHES_CARNET_RELUES (apps/web/src/lib/espace/carnet-cartes.ts) et la version en ligne les contient (sinon la rafale passe en « carnet en retard ») ; lettre hebdo et lettre mensuelle de janvier alimentées par le bon carnet.
+3. Aucune 5xx ni erreur dans les logs de la nuit de la bascule si accessibles en lecture seule.
+4. CI GitHub du dernier commit de la branche verte, sinon cause trouvée et dite à Thomas.
+5. Si quelque chose cloche : diagnostic, correctif préparé et retour arrière prêt, mais rien en ligne sans go explicite de Thomas.
+6. Trace : ligne datée dans REPLIT_ACTIONS.md, commit et push, CI du commit vérifiée. Résumé court à Thomas.
+Rien en ligne sur le site, ni base, ni Stripe, ni DNS sans go explicite de Thomas. Tout serveur local sous env -i (jamais avec les clés de la session).
+```
