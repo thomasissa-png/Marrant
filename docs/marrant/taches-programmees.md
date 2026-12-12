@@ -13,6 +13,7 @@ Règle : toute tâche programmée Marrant a son texte ici, copié mot pour mot. 
 | Marrant : carnet du mois suivant (le 15) | `CRON_TZ=Europe/Paris 43 9 15 * *` | `trig_01GsNieWmE7d5LhZxHF12Ryg` |
 | Marrant J+28 : bilan SEO et lettre | une fois, 23/12/2026 09:10 Paris | `trig_01Ji1rE1WjwiTunxa663vnan` |
 | Marrant : carnet de janvier visible en ligne (01/01) | une fois, 01/01/2027 10:13 Paris | `trig_01WeQbXLEpbQJM2cDDjxioH6` |
+| Marrant : fin du test de la lettre (désinscription) | une fois, 13/12/2026 10:40 Paris (rappel `send_later`) | `trig_01PbkD1kS4e1hLqYLARDNpS8` |
 
 « Marrant préparation mensuelle » (le 20, session neuve, ancienne branche `claude/marrant-s10-session-recovery-CtZyw`) : disparue aussi, **non recréée** (préparation mensuelle et Buffer éteints depuis s27, `docs/social/systeme-hebdo-claude-grok-s27.md` §6 ; le carnet est couvert par la tâche du 15).
 
@@ -71,4 +72,10 @@ Contrôles en lecture seule sur https://deviens-marrant.fr :
 5. Si quelque chose cloche : diagnostic, correctif préparé et retour arrière prêt, mais rien en ligne sans go explicite de Thomas.
 6. Trace : ligne datée dans REPLIT_ACTIONS.md, commit et push, CI du commit vérifiée. Résumé court à Thomas.
 Rien en ligne sur le site, ni base, ni Stripe, ni DNS sans go explicite de Thomas. Tout serveur local sous env -i (jamais avec les clés de la session).
+```
+
+## Fin du test de la lettre (désinscription), 13/12/2026 10:40 Paris
+
+```text
+Fin du test d'inscription à la lettre (go de Thomas du 09/12 pour ce test seulement). Relis docs/qa/lettre-test-production-2026-12-12.md. Avec @qa : réinscrire l'adresse de test delivered+lettre-test-20261212@resend.dev par le formulaire d'un article (plus de 24 h depuis le 12/12 09:31:53 UTC), lire l'e-mail « déjà inscrit » via l'API Resend (lecture), suivre le lien de désinscription et cliquer « Me désinscrire », vérifier la page de résultat. Aucune autre écriture, rien d'autre en production. Noter l'heure des événements Umami de test. Compléter le fichier QA, commit et push, CI vérifiée, une ligne de résultat à Thomas.
 ```
