@@ -54,4 +54,14 @@ Auteur : @design. Preuves : Read sur les PNG de `docs/qa/captures-conversion-202
 
 Tokens seuls, aucune valeur hors système relevée (rangée = `rounded-lg border-border bg-background-card`, pastilles = `chipClass`, bloc = `BLOC_APPEL`). Anti-look IA : rien. Pas de tiret cadratin dans les textes visibles. Dark seul, pas de mode clair à contrôler.
 
+## 6. v3 (correctif 789cde20, variante B : hauteur figée, message centré)
+
+Captures lues : `docs/qa/captures-conversion-2026-12-12-v3/` (`-lettre-succes` aux 3 largeurs, `390-lettre-initial`, `390-lettre-contexte`).
+- Succès 390 (373 px) : message centré, ≈ 85 px au-dessus du titre et ≈ 85 px sous le lien « Mauvaise adresse ? ». Vide en bas = vide en haut, lisible comme un état intentionnel. Même hauteur que l'initial : aucun saut (spec UX §4.5).
+- Succès 768 (229 px) : ≈ 48 px haut, ≈ 55 px bas. 1280 (213 px) : idem. Équilibré, aucune carte à moitié vide.
+- Initial 390 : inchangé (373 px). Contexte 390 : filet → 41 px → bloc → ≈ 50 px → H2, bord aligné sur le texte, rien de régressé.
+- **Succès : 10 / 10 aux 3 largeurs. S1 levé.**
+
+**Verdict global : 10 / 10, GO** (rangées 10, module et pastilles 10, bloc lettre 10 dans tous ses états). Réserve inchangée : la position de la lettre dans l'article n'est pas jugée ici (correctif d'écart en cours) ; refaire les captures de position puis ne juger que l'insertion.
+
 Handoff → @orchestrator : `/home/user/Marrant/docs/design/notes-captures-v2-chantiers-1-2-2026-12-12.md`. Aucun code modifié, aucun commit.
