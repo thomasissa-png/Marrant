@@ -88,6 +88,23 @@ Deux relecteurs indépendants (@reviewer = A, @copywriter = B), sans les notes d
 5. **Tests de la revue S50**, à appliquer pendant la semaine. T1 : musique sur les carrousels, avec une capture en preuve dès le premier. T2 : profil TikTok (bio et 3 vidéos épinglées) à partir du 14/12. La règle de déclenchement Instagram s'applique aussi.
 6. **Contrôle des fichiers refaits** : la tâche programmée du jeu. 17/12 vérifie les fichiers corrigés déposés sur le Drive, au lieu de refaire la validation.
 
+## 7. Contrôle des fichiers corrigés (12/12, 18h, avancé du 17/12)
+
+Grok a déposé dans `lot-2026-S52` 9 fichiers neufs : `lot-2026-S52-v2.md`, 2 vidéos -v2 et 6 images -v2. Aucun fichier existant n'a été modifié. Contrôle sur fichier par la session :
+
+| Fichier | Contrôle | Statut |
+|---|---|---|
+| `lot-2026-S52-v2.md` | Comparé ligne à ligne avec le lot d'origine : les 8 corrections reprennent exactement les textes du § 2, C4 et C5 ont échangé leur jour, rien d'autre n'a changé | Conforme |
+| V1 `arbre-spectacle-v2.mp4` | 9,2 s, 1080x1920, 30 i/s, piste AAC stéréo (-21,3 dB, comme l'original), aucun écran noir ; écrans 1 à 3 identiques ; carte « Le drame annoncé se dégonfle en une phrase. » affichée environ 2 s | Conforme |
+| V2 `armoire-notice-v2.mp4` | 9,8 s, 1080x1920, 30 i/s, piste AAC stéréo (-20,6 dB, comme l'original), aucun écran noir ; écran 1 « Mon frère dit que la notice, c'est pour les débutants. » présent dès 0 s ; écrans 2 et 3 et carte inchangés | Conforme |
+| C5 au 21/12 (images 1 et 2 -v2) | Mot pour mot identiques à C5 d'origine | Conforme |
+| C4 au 22/12 (images 1 et 2 -v2) | Image 1 mot pour mot conforme au § 2 ; image 2 inchangée | Conforme |
+| C7 au 24/12 (images 1 et 2 -v2) | Image 1 « Ma sœur… / Elle dit… » et image 2 « Plutôt que d'avouer son intérêt, elle le présente comme une attention. » mot pour mot conformes | Conforme |
+
+**Résultat : les 28 contenus du lot S52 sont validés** (à publier dans leur version -v2 quand il y en a une). La tâche du 17/12 est désactivée.
+
+Grok signale que 14 contenus sur 28 commencent par « Mon » ou « Ma » alors que le plafond de 10 vaut pour S01. C'est exact : ce plafond est une amélioration pour S01 (message, point 6), pas une correction du S52, qui reste tel quel.
+
 ## Message pour Grok
 
 ```
