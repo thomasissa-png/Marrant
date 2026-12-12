@@ -107,6 +107,29 @@ AJOUTS_POSTERIEURS[EN_BREF_DEVENIR_DROLE_S27.slug].remplacements = [
 ];
 
 /**
+ * Lot SEO 2 (12/12/2026, docs/seo/lot2-actions-6-3-2026-12-12.md §1) : ancres exactes
+ * « comment devenir drôle » vers le pilier. updatedAt inchangé (2026-10-12). Vérifiés mot
+ * pour mot par liens-pilier-s15.test.tsx.
+ */
+export const ANCRE_AUTODERISION_LOT2 = {
+  slug: "autoderision-interactions",
+  avant: "C'est d'ailleurs un des piliers pour [devenir drôle](/blog/comment-devenir-drole).",
+  apres: "C'est d'ailleurs un des piliers du guide [comment devenir drôle](/blog/comment-devenir-drole).",
+};
+export const PHRASE_MOQUERIES_LOT2 =
+  "Si tu veux aussi savoir [comment devenir drôle](/blog/comment-devenir-drole) sans attendre qu'on te chambre, le guide part de zéro.";
+// Lot SEO 2 : phrase-lien ajoutée (précédée d'une espace) dans le dernier paragraphe existant.
+AJOUTS_POSTERIEURS["repondre-moqueries-avec-humour"] = {
+  insertions: [` ${PHRASE_MOQUERIES_LOT2}`],
+  updatedAtAvant: "2026-10-12",
+  updatedAtApres: "2026-10-12",
+};
+// Lot SEO 2 : ancre de autoderision-interactions (l'article a déjà son paragraphe de tête s27).
+AJOUTS_POSTERIEURS[ANCRE_AUTODERISION_LOT2.slug].remplacements = [
+  { avant: ANCRE_AUTODERISION_LOT2.avant, apres: ANCRE_AUTODERISION_LOT2.apres },
+];
+
+/**
  * s27 : title + excerpt réécrits pour le SEO (gains rapides Search Console du 25/11). Seul le
  * couple title/excerpt change (corps, H2, FAQ, liens, chiffres intacts, vérifiés par les empreintes) ;
  * les tests historiques les comparent à leur valeur d'avant.

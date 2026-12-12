@@ -9,6 +9,10 @@ export interface BlogArticle {
    * dans le JSON-LD. Si absent, on retombe sur `date` (comportement historique).
    */
   updatedAt?: string;
+  /** Balise <title> si différente du H1 (facultatif ; H1, cartes et JSON-LD gardent `title`). */
+  metaTitle?: string;
+  /** Meta description si différente de l'excerpt (facultatif ; listes et JSON-LD gardent `excerpt`). */
+  metaDescription?: string;
   readingTime: string;
   category: string;
   faqs?: { question: string; answer: string }[];
@@ -20,6 +24,9 @@ export const blogArticles: BlogArticle[] = [
     title: "Comment devenir drôle : 5 piliers et un plan sur 30 jours",
     excerpt:
       "Devenir drôle, ça s'apprend, n'en déplaise à l'oncle qui répète « t'es drôle ou tu l'es pas » : les 5 piliers, ce qu'en dit la science et un plan sur 30 jours.",
+    metaTitle: "Comment devenir drôle en 30 jours",
+    metaDescription:
+      "Comment devenir drôle sans être « né drôle » ? 5 piliers à travailler et un plan sur 30 jours, 5 à 10 minutes par jour.",
     content: `Si tu restes muet quand tes potes se chambrent, en rentrant, note dans ton téléphone la phrase qui a fait rire le plus fort, et pourquoi elle marche. Au bout de quelques soirées, tu vois venir les moments où ta réplique a sa place, et tu arrêtes de regarder passer les vannes.
 
 > **En bref :** Pour devenir drôle, prends le réflexe de noter ce qui fait rire, puis travaille 5 piliers : observation, surprise, timing, autodérision et pratique. Ensuite, suis un plan sur 30 jours en quatre étapes (observer, reformuler, tester auprès d'un ami, élargir aux réunions et aux soirées), 5 à 10 minutes par jour.
@@ -130,6 +137,9 @@ Sur deviens-marrant.fr, on a conçu des [parcours](/parcours) progressifs qui te
     title: "Avoir de la répartie : 10 techniques",
     excerpt:
       "Avoir de la répartie, c'est trouver la réplique sur le moment, pas sous la douche 2h après. 10 techniques concrètes, en soirée comme au bureau.",
+    metaTitle: "Comment avoir de la répartie : 10 techniques",
+    metaDescription:
+      "Comment avoir de la répartie sans trouver la réplique sous la douche 2h après ? 10 techniques concrètes, en soirée comme au bureau.",
     content: `Si on te balance une pique devant tout le monde et que tu réponds par un rire gêné, en rentrant, note la pique, et en face la réplique que tu aurais voulu sortir. Au bout de quelques soirées, tu remarques que les piques se ressemblent, et quand la suivante arrive, ta réponse est déjà prête.
 
 > **En bref :** Avoir de la répartie, ça s'apprend : c'est un répertoire de réflexes verbaux qu'on entraîne, pas un don. Pour débuter, trois techniques suffisent : l'accusé de réception pour gagner du temps, le rebond sur un mot-clé et le retournement. Avec 5 minutes de pratique par jour, la plupart des gens progressent en 2 à 4 semaines.
@@ -445,7 +455,7 @@ Option B : "Salut, je suis celui qui connaît personne et qui hésite entre le b
 
 **Étape 2 :** Pour chacun, écris une phrase d'autodérision avec une exagération comique. "Mauvais en cuisine" devient "La dernière fois que j'ai cuisiné, ma poêle a demandé sa mutation."
 
-**Étape 3 :** Teste la meilleure avec des proches. Si tu souris en la disant et qu'ils rient, c'est validé. Si tu as l'air triste en la disant, retravaille le ton. C'est d'ailleurs un des piliers pour [devenir drôle](/blog/comment-devenir-drole).
+**Étape 3 :** Teste la meilleure avec des proches. Si tu souris en la disant et qu'ils rient, c'est validé. Si tu as l'air triste en la disant, retravaille le ton. C'est d'ailleurs un des piliers du guide [comment devenir drôle](/blog/comment-devenir-drole).
 
 L'autodérision, ça se travaille comme le reste. Sur deviens-marrant.fr, le [parcours Confiance](/parcours/confiance) consacre une semaine entière à maîtriser cette compétence, avec des exercices progressifs et des exemples adaptés. Nos [conseils](/conseils) sur l'autodérision te guident pas à pas. Pioche dans nos [vannes](/vannes) pour trouver du matériel autodérisoire prêt à l'emploi, et regarde nos [vidéos](/videos) de pros pour voir comment Blanche Gardin ou Panayotis Pascot dosent leur autodérision sur scène. **1,99 €/mois**, et tes défauts deviennent enfin rentables.`,
     date: "2026-02-15",
@@ -2073,7 +2083,7 @@ L'humour est un bon outil de défense, pas une réponse à tout : savoir *quand*
 
 En 2 semaines de pratique, ces réponses deviendront des réflexes. Tu n'auras plus besoin d'y penser : elles sortiront naturellement.
 
-Pour aller plus loin, nos [10 techniques de répartie](/blog/comment-avoir-de-la-repartie) couvrent des situations bien au-delà des moqueries. Et si tu veux un parcours complet, le [Parcours Répartie](/parcours/repartie) te guide semaine par semaine pour passer de "je sais jamais quoi répondre" à "je gère".`,
+Pour aller plus loin, nos [10 techniques de répartie](/blog/comment-avoir-de-la-repartie) couvrent des situations bien au-delà des moqueries. Si tu veux aussi savoir [comment devenir drôle](/blog/comment-devenir-drole) sans attendre qu'on te chambre, le guide part de zéro. Et si tu veux un parcours complet, le [Parcours Répartie](/parcours/repartie) te guide semaine par semaine pour passer de "je sais jamais quoi répondre" à "je gère".`,
     date: "2026-03-24",
     updatedAt: "2026-10-12",
     readingTime: "7 min",

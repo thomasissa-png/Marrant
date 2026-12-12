@@ -96,12 +96,38 @@ describe("L5 : les 4 articles les mieux vus citent le pilier dans le corps", () 
     ["comment-avoir-de-la-repartie", "devenir plus drôle"],
     ["5-types-humour-lequel-pour-toi", "comment devenir drôle"],
     ["phrases-droles-conversations", "le guide pour devenir drôle"],
-    ["autoderision-interactions", "devenir drôle"],
+    // Lot SEO 2 (12/12, docs/seo/lot2-actions-6-3-2026-12-12.md §1.1) : ancre exacte.
+    ["autoderision-interactions", "comment devenir drôle"],
   ])("%s : ancre « %s », hors du dernier paragraphe", (slug, ancre) => {
     const { content } = article(slug);
     expect(renderMarkdown(content)).toContain(`<a href="${PILIER}" class="text-accent-link underline underline-offset-2">${ancre}</a>`);
     const paragraphes = content.trimEnd().split("\n\n");
     expect(paragraphes[paragraphes.length - 1]).not.toContain(PILIER);
+  });
+});
+
+describe("Lot SEO 2 (12/12) : ancres exactes « comment devenir drôle »", () => {
+  const ancreExacte = `<a href="${PILIER}" class="text-accent-link underline underline-offset-2">comment devenir drôle</a>`;
+
+  it("autoderision-interactions : un seul lien vers le pilier, phrase « du guide »", () => {
+    const { content } = article("autoderision-interactions");
+    expect(content).toContain("C'est d'ailleurs un des piliers du guide [comment devenir drôle](/blog/comment-devenir-drole).");
+    expect(content.split(`](${PILIER})`).length - 1).toBe(1);
+    expect(content).not.toContain("[devenir drôle](/blog/comment-devenir-drole)");
+  });
+
+  it("repondre-moqueries-avec-humour : +1 lien dans le dernier paragraphe, entre les deux liens existants", () => {
+    const { content } = article("repondre-moqueries-avec-humour");
+    expect(renderMarkdown(content)).toContain(ancreExacte);
+    expect(content.split(`](${PILIER})`).length - 1).toBe(1);
+    const paragraphes = content.trimEnd().split("\n\n");
+    expect(paragraphes[paragraphes.length - 1]).toBe(
+      "Pour aller plus loin, nos [10 techniques de répartie](/blog/comment-avoir-de-la-repartie) couvrent des situations bien au-delà des moqueries. Si tu veux aussi savoir [comment devenir drôle](/blog/comment-devenir-drole) sans attendre qu'on te chambre, le guide part de zéro. Et si tu veux un parcours complet, le [Parcours Répartie](/parcours/repartie) te guide semaine par semaine pour passer de \"je sais jamais quoi répondre\" à \"je gère\".",
+    );
+  });
+
+  it("5-types-humour-lequel-pour-toi : ancre déjà exacte, inchangée", () => {
+    expect(renderMarkdown(article("5-types-humour-lequel-pour-toi").content)).toContain(ancreExacte);
   });
 });
 

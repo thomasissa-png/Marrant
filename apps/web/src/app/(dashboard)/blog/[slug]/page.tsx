@@ -27,16 +27,20 @@ export async function generateMetadata({
   }
   // Titre = H1 exact (jamais tronqué en « ... ») : template si ≤ 60 car. avec
   // la marque, sinon titre seul (cf. lib/seo-meta.ts — passe SEO finale s11).
-  const description = fitDescription(article.excerpt);
+  // metaTitle / metaDescription (facultatifs, lot SEO 2 du 12/12) priment pour
+  // les balises <title>, description, og et twitter ; H1, cartes et JSON-LD
+  // gardent title / excerpt.
+  const metaTitle = article.metaTitle ?? article.title;
+  const description = fitDescription(article.metaDescription ?? article.excerpt);
   return {
-    title: fitTitle(article.title),
+    title: fitTitle(metaTitle),
     description,
     alternates: {
       canonical: `https://deviens-marrant.fr/blog/${article.slug}`,
     },
     openGraph: {
       type: "article",
-      title: article.title,
+      title: metaTitle,
       description,
       url: `https://deviens-marrant.fr/blog/${article.slug}`,
       siteName: "deviens-marrant.fr",
@@ -48,7 +52,7 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: article.title,
+      title: metaTitle,
       description,
     },
   };
