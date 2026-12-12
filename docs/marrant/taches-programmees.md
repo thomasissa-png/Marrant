@@ -4,16 +4,19 @@ Pourquoi ce fichier : le 10/12/2026 (ouverture de la session « DM69 »), `list_
 
 Règle : toute tâche programmée Marrant a son texte ici, copié mot pour mot. Si `list_triggers` ne la montre plus et que sa date n'est pas passée, la recréer à partir de ce fichier. Toute modification d'un prompt (`update_trigger`) se reporte ici dans le même commit.
 
-État au 10/12/2026 (toutes rattachées à `session_012KNW65m1eswDNoskXtLJuJ`) :
+État au 12/12/2026 (session « DM69 » reprise, `session_012PS7SqH24Ww5mFtptrmQ25`) : le 12/12, `list_triggers` montrait les tâches Marrant rattachées à l'ancienne session `session_012PS7SmPwAm6PYcDjujpv8y` (ids différents de ceux du 10/12, celle du 13/12 absente). Recréées à l'identique, texte de ce fichier, sur la session courante ; anciennes copies supprimées.
 
 | Nom | Horaire | Id |
 |---|---|---|
-| Marrant, revue du samedi (blog, SEO, réseaux) | `CRON_TZ=Europe/Paris 5 15 * * 6` | `trig_01Xt33qPFUfGUSL3jyVUiFGr` |
-| ~~Marrant : suites du bilan J+14 (samedi 14 h)~~ | avancée au 12/12 10:30 Paris à la demande de Thomas (« fais la revue de 14h exceptionnellement maintenant ») ; tâche supprimée avant son déclenchement | ~~`trig_01RAXYUCPnsXVY6ADZ6Rxm3T`~~ |
-| Marrant : carnet du mois suivant (le 15) | `CRON_TZ=Europe/Paris 43 9 15 * *` | `trig_01GsNieWmE7d5LhZxHF12Ryg` |
-| Marrant J+28 : bilan SEO et lettre | une fois, 23/12/2026 09:10 Paris | `trig_01Ji1rE1WjwiTunxa663vnan` |
-| Marrant : carnet de janvier visible en ligne (01/01) | une fois, 01/01/2027 10:13 Paris | `trig_01WeQbXLEpbQJM2cDDjxioH6` |
-| Marrant : fin du test de la lettre (désinscription) | une fois, 13/12/2026 10:40 Paris (rappel `send_later`) | `trig_01PbkD1kS4e1hLqYLARDNpS8` |
+| Marrant, revue du samedi (blog, SEO, réseaux) | `CRON_TZ=Europe/Paris 5 15 * * 6` | `trig_01GDzVusuTvZtXbr16UAZujS` |
+| Marrant : carnet du mois suivant (le 15) | `CRON_TZ=Europe/Paris 43 9 15 * *` | `trig_01W33pAiYnxvBnhfDaCmtakH` |
+| Marrant J+28 : bilan SEO et lettre | une fois, 23/12/2026 09:10 Paris | `trig_012sELrQNM9rU7niQVxQe68X` |
+| Marrant : carnet de janvier visible en ligne (01/01) | une fois, 01/01/2027 10:13 Paris | `trig_01KtFXWZwHizxH3TdJ6Ryhu5` |
+| Marrant : fin du test de la lettre (désinscription) | une fois, 13/12/2026 10:40 Paris | `trig_01Vica2fWbSnKobaDZY5MT63` |
+
+Restes trouvés le 12/12 sur d'autres sessions, hors liste ci-dessus : « Marrant : suites du bilan J+14 (samedi 14 h) » (`trig_018pwEeH7JyQ4mfssRFS87Li`, 12/12 14:00 Paris, ancienne session ; travail déjà fait le matin, suppression refusée par le garde-fou de la session, soumise à Thomas) ; « Marrant préparation mensuelle » (`trig_018HPZGK61DEf2bSnKTBXE8D`, le 20 à 08:45 Paris, session neuve, ancienne branche, toujours active malgré la décision ci-dessous : à supprimer sur décision de Thomas).
+
+Historique du 10/12 (session `session_012KNW65m1eswDNoskXtLJuJ`) : revue `trig_01Xt33qPFUfGUSL3jyVUiFGr`, J+14 `trig_01RAXYUCPnsXVY6ADZ6Rxm3T` (avancée au 12/12 10:30 à la demande de Thomas), carnet du 15 `trig_01GsNieWmE7d5LhZxHF12Ryg`, J+28 `trig_01Ji1rE1WjwiTunxa663vnan`, janvier `trig_01WeQbXLEpbQJM2cDDjxioH6`, fin du test de la lettre `trig_01PbkD1kS4e1hLqYLARDNpS8`.
 
 « Marrant préparation mensuelle » (le 20, session neuve, ancienne branche `claude/marrant-s10-session-recovery-CtZyw`) : disparue aussi, **non recréée** (préparation mensuelle et Buffer éteints depuis s27, `docs/social/systeme-hebdo-claude-grok-s27.md` §6 ; le carnet est couvert par la tâche du 15).
 
