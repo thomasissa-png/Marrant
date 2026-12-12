@@ -2,8 +2,10 @@ import { cn } from "@/lib/utils";
 
 const BASE =
   "inline-flex min-h-[44px] shrink-0 snap-start items-center whitespace-nowrap rounded-full border px-4 text-sm transition-colors lg:px-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-primary";
+// Notes @design du 12/12 (M1) : texte du repos en `text-primary` (≈ 14:1 sur #2A2A2A, au lieu du gris secondaire) ;
+// l'état actif reste distinct par son fond et sa bordure violets et sa graisse.
 const IDLE =
-  "border-border bg-background-elevated text-text-secondary hover:border-accent-primary hover:text-text-primary";
+  "border-border bg-background-elevated text-text-primary hover:border-accent-primary";
 const ACTIVE = "border-accent-secondary-hover bg-accent-secondary-hover font-semibold text-white";
 
 /** Pastille de lien/filtre : bordée = cliquable. `active` = sélection courante (audit forme s14, P0-3). */

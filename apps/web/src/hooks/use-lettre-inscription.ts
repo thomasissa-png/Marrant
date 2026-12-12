@@ -176,8 +176,9 @@ export function useLettreInscription(
           resultat = raison = "limite";
         } else if (res.status === 400) {
           const corps = (await res.json().catch(() => ({}))) as { code?: string };
-          resultat = corps.code === "case" ? "case" : "email";
-          raison = formule && resultat === "email" ? "email-serveur" : resultat;
+          // Code `formule` (12/12) : défaut de notre côté, message neutre « l'envoi n'a pas abouti ».
+          resultat = corps.code === "case" ? "case" : corps.code === "formule" ? "reseau" : "email";
+          raison = corps.code === "formule" ? "formule" : formule && resultat === "email" ? "email-serveur" : resultat;
         } else if (res.status === 410) {
           raison = "ferme";
         }

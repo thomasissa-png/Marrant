@@ -120,9 +120,13 @@ describe("POST /api/newsletter, interrupteur ouvert", () => {
     );
     expect(res.status).toBe(303);
     expect(db.create.mock.calls[0][0].data.consentText).toBe(LETTRE_CONSENT_TEXT_LIGNE);
-    // Formule inconnue : refusée comme une saisie invalide, rien n'est écrit.
+    // Formule inconnue ou « case » (recette du 12/12, P2-2) : code dédié `formule`, jamais « email », rien n'est écrit.
     db.create.mockClear();
-    expect((await POST(requete({ ...valide, formule: "autre" }))).status).toBe(400);
+    for (const formule of ["autre", "case"]) {
+      const res = await POST(requete({ ...valide, formule }));
+      expect(res.status).toBe(400);
+      expect(await res.json()).toEqual({ code: "formule" });
+    }
     expect(db.create).not.toHaveBeenCalled();
   });
 

@@ -95,57 +95,61 @@ export function visibleTextLength(html: string): number {
 }
 
 /**
- * Chantier 2 (12/12, spec §4.3) : bloc lettre unique vers 55 % du texte (poids visible des sections, jamais
- * le HTML ajouté au rendu comme les rangées du chantier 1).
- *  1. Candidats : fin de chaque section H2, sauf l'intro et la dernière (le bloc de fin suit).
- *  2. Fenêtre 45 à 65 % ; hors fenêtre (ou moins de `ENCART_AUTO_MIN_H2` H2) : pas de bloc, sans repli.
- *  3. Préférence : une section sans rangée « suite » (`avecSuite`), puis la plus proche de 55 %.
- *  4. Au moins une section complète entre la lettre et l'encart (jamais deux appels d'affilée) : la lettre
- *     prend le meilleur candidat qui respecte cet écart ; s'il n'y en a aucun, elle garde le meilleur et
- *     l'encart s'écarte (section la plus proche qui respecte l'écart, jamais la dernière), sinon il est retiré.
+ * Fins de section H2 utilisables par le bloc lettre unique : toute section H2 sauf l'intro et la dernière
+ * (le bloc de fin suit). Aucune : l'article garde la lettre du bas (blog-article-view, recette P1-1).
+ */
+export function finsDeH2Utilisables(sections: readonly BlogSection[]): number[] {
+  const derniere = sections.length - 1;
+  return sections.flatMap((s, i) => (i > 0 && i < derniere && s.heading !== null ? [i] : []));
+}
+
+/**
+ * Chantier 2 (12/12, spec §4.1 et §4.3, corrigé après la recette du 12/12, P1-1 et P1-2) : bloc lettre
+ * unique vers 55 % du texte (poids visible des sections, jamais le HTML ajouté au rendu comme les rangées
+ * du chantier 1). L'ENCART NE BOUGE JAMAIS (il garde son placement automatique) : c'est la lettre qui
+ * s'adapte. Parmi les fins de H2 utilisables, ordre de préférence :
+ *  1. écart avec l'encart : au moins une section complète entre les deux, sinon une section collée,
+ *     en dernier recours la même fin de section (jamais retenue s'il existe autre chose) ;
+ *  2. dans la fenêtre 45 à 65 % ;
+ *  3. sans rangée « suite » (`avecSuite`) ;
+ *  4. après l'encart plutôt qu'avant ;
+ *  5. la plus proche de 55 %.
+ * Aucune fin de H2 utilisable : `lettreApres` nul (la page garde alors la lettre du bas).
  */
 export function placerLettreUnique(
   sections: readonly BlogSection[],
   encarts: readonly EncartPlacement[],
   avecSuite: ReadonlySet<number> = new Set(),
 ): { lettreApres: number | null; encarts: EncartPlacement[] } {
-  const derniere = sections.length - 1;
-  const h2Count = sections.filter((s) => s.heading !== null).length;
+  const fins = finsDeH2Utilisables(sections);
   const total = sections.reduce((sum, s) => sum + Math.max(0, s.weight), 0);
-  if (h2Count < ENCART_AUTO_MIN_H2 || total <= 0) return { lettreApres: null, encarts: [...encarts] };
+  if (fins.length === 0) return { lettreApres: null, encarts: [...encarts] };
   const [min, max] = LETTRE_BLOC_UNIQUE_FENETRE;
-  const candidats: { index: number; gap: number }[] = [];
+  const cumuls: number[] = [];
   let cumul = 0;
-  for (let i = 0; i < derniere; i++) {
-    cumul += Math.max(0, sections[i].weight);
-    const ratio = cumul / total;
-    if (sections[i].heading === null || ratio < min || ratio > max) continue;
-    candidats.push({ index: i, gap: Math.abs(ratio - LETTRE_BLOC_UNIQUE_CIBLE) });
+  for (const s of sections) {
+    cumul += Math.max(0, s.weight);
+    cumuls.push(cumul);
   }
-  if (candidats.length === 0) return { lettreApres: null, encarts: [...encarts] };
-  candidats.sort((a, b) => Number(avecSuite.has(a.index)) - Number(avecSuite.has(b.index)) || a.gap - b.gap);
-  const loin = (i: number, j: number) => Math.abs(i - j) >= 2;
-  const libre = candidats.find((c) => encarts.every((e) => loin(c.index, e.apresIndex)));
-  if (libre) return { lettreApres: libre.index, encarts: [...encarts] };
-
-  const lettre = candidats[0].index;
-  const occupes = new Set<number>([lettre]);
-  const suite: EncartPlacement[] = [];
-  for (const encart of encarts) {
-    if (loin(lettre, encart.apresIndex)) {
-      suite.push(encart);
-      occupes.add(encart.apresIndex);
-      continue;
-    }
-    const possibles = sections
-      .map((s, i) => i)
-      .filter((i) => i > 0 && i < derniere && sections[i].heading !== null && loin(lettre, i) && !occupes.has(i))
-      .sort((a, b) => Math.abs(a - encart.apresIndex) - Math.abs(b - encart.apresIndex) || a - b);
-    if (possibles.length === 0) continue;
-    occupes.add(possibles[0]);
-    suite.push({ ...encart, apresIndex: possibles[0] });
-  }
-  return { lettreApres: lettre, encarts: suite.sort((a, b) => a.apresIndex - b.apresIndex) };
+  const candidats = fins.map((index) => {
+    const ratio = total > 0 ? cumuls[index] / total : index / sections.length;
+    const ecart = encarts.length === 0 ? 2 : Math.min(2, ...encarts.map((e) => Math.abs(index - e.apresIndex)));
+    return {
+      index,
+      cle: [
+        2 - ecart,
+        ratio >= min && ratio <= max ? 0 : 1,
+        avecSuite.has(index) ? 1 : 0,
+        encarts.every((e) => index > e.apresIndex) ? 0 : 1,
+        Math.abs(ratio - LETTRE_BLOC_UNIQUE_CIBLE),
+      ],
+    };
+  });
+  candidats.sort((a, b) => {
+    for (let k = 0; k < a.cle.length; k++) if (a.cle[k] !== b.cle[k]) return a.cle[k] - b.cle[k];
+    return a.index - b.index;
+  });
+  return { lettreApres: candidats[0].index, encarts: [...encarts] };
 }
 
 /**

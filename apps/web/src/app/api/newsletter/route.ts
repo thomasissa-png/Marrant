@@ -18,7 +18,7 @@ export const dynamic = "force-dynamic";
  * contrôle d'origine, limite par IP (429 + Retry-After) et par adresse
  * (silencieuse), puis réponse IDENTIQUE quel que soit le statut de l'adresse
  * (anti-fuite, spec §2.4) : `{ ok: true }`. Codes d'erreur pour le formulaire :
- * `email`, `case`, `limite`, `serveur`. Jamais d'adresse dans les journaux.
+ * `email`, `case`, `formule` (formule inconnue, 12/12), `limite`, `serveur`. Jamais d'adresse dans les journaux.
  */
 const corpsSchema = z.object({
   email: z.string().trim().min(3).max(254).email(),
@@ -44,7 +44,7 @@ export async function POST(request: Request) {
   // Sans JavaScript, le formulaire part en POST classique : même traitement, réponse
   // par redirection vers /lettre (spec §9.3 « JavaScript lent ou bloqué »).
   const formulaire = (request.headers.get("content-type") ?? "").includes("form");
-  const repondre = (code: "ok" | "email" | "case" | "limite" | "serveur", status: number, headers?: Record<string, string>) => {
+  const repondre = (code: "ok" | "email" | "case" | "formule" | "limite" | "serveur", status: number, headers?: Record<string, string>) => {
     if (formulaire) {
       const statut = code === "ok" ? "verifie" : code === "email" || code === "case" ? `saisie-${code}` : "erreur";
       return NextResponse.redirect(new URL(`/lettre?statut=${statut}`, process.env.NEXTAUTH_URL || request.url), 303);
@@ -78,6 +78,9 @@ export async function POST(request: Request) {
   const parsed = corpsSchema.safeParse(brut);
   if (!parsed.success) {
     const champs = new Set(parsed.error.issues.map((i) => String(i.path[0])));
+    // Recette du 12/12 (P2-2) : formule inconnue (champ caché, jamais saisi) = code dédié, jamais « email » (le
+    // formulaire afficherait « adresse incomplète » pour une adresse valide). Sans JavaScript : page d'erreur neutre.
+    if (champs.has("formule")) return repondre("formule", 400);
     return repondre(!champs.has("email") && champs.has("consent") ? "case" : "email", 400);
   }
   const { email, emplacement, slug, formule } = parsed.data;

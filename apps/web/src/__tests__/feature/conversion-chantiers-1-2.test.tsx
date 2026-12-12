@@ -65,7 +65,7 @@ import {
   SUITE_THEME_T2,
 } from "@/config/textes/conversion-chantiers-1-2";
 import { getArticleBySlug } from "@/lib/blog-articles";
-import { placerLettreUnique, type EncartPlacement } from "@/lib/blog-encarts";
+import { computeEncartPlacements, finsDeH2Utilisables, placerLettreUnique, type EncartPlacement } from "@/lib/blog-encarts";
 import type * as ExtraitModule from "@/lib/lettre/extrait";
 
 // Version réelle (le module est figé au 12/12 pour le rendu, plus haut).
@@ -160,6 +160,11 @@ describe("chantier 1 : rangées « suite du thème »", () => {
       expect(r.className).toContain("border-border");
       expect(r.className).not.toContain("border-input");
       expect(r.querySelector("svg")?.getAttribute("aria-hidden")).toBe("true");
+      // Notes @design R1 (12/12) : écart rangée → filet = la seule marge haute du filet (40 px, mesuré au DOM à
+      // 390, 768 et 1280 sur les 4 rangées) ; ni la rangée ni l'enveloppe du filet n'ajoutent de marge.
+      expect(r.className).not.toMatch(/(^|\s)(mb|my)-/);
+      expect(r.nextElementSibling?.getAttribute("class")).toBeNull();
+      expect(r.nextElementSibling?.firstElementChild?.getAttribute("class")).toBe("my-10 border-border");
     }
     expect(rangees[0].className).toContain("mt-8");
     expect(rangees[1].className).toContain("mt-6");
@@ -237,8 +242,10 @@ describe("chantier 2 : règle des articles concernés", () => {
   });
 });
 
-describe("chantier 2 : placement vers 55 %", () => {
+describe("chantier 2 : placement vers 55 %, l'encart ne bouge jamais (recette du 12/12, P1-1 et P1-2)", () => {
   const sections = (poids: number[]) => poids.map((weight, i) => ({ heading: i === 0 ? null : `S${i}`, weight }));
+  /** Sections à partir des fins cumulées en % (intro comprise, dernière = 100), comme la recette §3. */
+  const depuisFins = (fins: number[]) => sections(fins.map((f, i) => f - (i === 0 ? 0 : fins[i - 1])));
   const encart = (apresIndex: number): EncartPlacement => ({ apresIndex, position: "milieu-1", parcours: "repartie" });
 
   it("fin de section la plus proche de 55 %, dans la fenêtre 45 à 65 %", () => {
@@ -246,9 +253,11 @@ describe("chantier 2 : placement vers 55 %", () => {
     expect(placerLettreUnique(sections([10, 20, 17, 10, 13, 30]), []).lettreApres).toBe(3);
   });
 
-  it("hors fenêtre ou moins de 3 H2 : pas de bloc, encarts intacts", () => {
-    expect(placerLettreUnique(sections([10, 80, 5, 5]), [encart(1)])).toEqual({ lettreApres: null, encarts: [encart(1)] });
-    expect(placerLettreUnique(sections([10, 50, 40]), [])).toEqual({ lettreApres: null, encarts: [] });
+  it("aucune fin dans la fenêtre : la plus proche de 55 % (P1-1) ; aucune fin de H2 utilisable : null", () => {
+    // Halloween : la 1re section porte 67 % du texte.
+    expect(placerLettreUnique(depuisFins([3, 66.9, 80, 90, 100]), []).lettreApres).toBe(1);
+    expect(placerLettreUnique(sections([10, 90]), [])).toEqual({ lettreApres: null, encarts: [] });
+    expect(placerLettreUnique(sections([10]), [encart(1)])).toEqual({ lettreApres: null, encarts: [encart(1)] });
   });
 
   it("préférence pour une section sans rangée « suite »", () => {
@@ -256,18 +265,42 @@ describe("chantier 2 : placement vers 55 %", () => {
     expect(placerLettreUnique(sections([10, 20, 24, 8, 28, 10]), [], new Set([2])).lettreApres).toBe(3);
   });
 
-  it("une section complète au moins entre la lettre et l'encart", () => {
+  it("une section complète au moins entre la lettre et l'encart, encart inchangé", () => {
     // Fins : 10, 30, 50, 56, 64, 100 % : 3 (56 %) est le meilleur, l'encart en 2 le gêne, 4 (64 %) est libre.
-    const s = sections([10, 20, 20, 6, 8, 36]);
-    expect(placerLettreUnique(s, [encart(2)])).toEqual({ lettreApres: 4, encarts: [encart(2)] });
+    expect(placerLettreUnique(sections([10, 20, 20, 6, 8, 36]), [encart(2)])).toEqual({ lettreApres: 4, encarts: [encart(2)] });
   });
 
-  it("aucun candidat à distance : la lettre garde le meilleur, l'encart s'écarte (jamais deux appels d'affilée)", () => {
-    // Fins : 10, 30, 50, 58, 100 % : candidats 3 (58 %) puis 2 (50 %), tous deux collés à l'encart en 2.
-    const s = sections([10, 20, 20, 8, 42]);
-    const { lettreApres, encarts } = placerLettreUnique(s, [encart(2)]);
-    expect(lettreApres).toBe(3);
-    expect(encarts).toEqual([encart(1)]);
+  it("aucune place à distance : la fin la moins collée à l'encart, jamais la même que lui ; encart intact", () => {
+    // IA : 3 H2, la 1re section porte 75 % ; l'encart est en 1, la lettre prend 2 (collée) plutôt que 1.
+    expect(placerLettreUnique(depuisFins([4, 75.3, 88, 100]), [encart(1)])).toEqual({ lettreApres: 2, encarts: [encart(1)] });
+  });
+
+  // Recette §3 : fins cumulées reconstituées (encart actuel, bloc de la 1re version, encart déplacé) ; les fins
+  // non publiées par la recette sont réparties régulièrement jusqu'à 100 %.
+  const ARTICLES: Record<string, number[]> = {
+    "blagues-de-couple-drole": [5, 28.9, 43.1, 61.6, 75, 88, 100],
+    "blagues-de-gamer-jeux-video": [5, 29.7, 46.4, 58.1, 72, 86, 100],
+    "message-anniversaire-drole-par-situation": [5, 25.1, 42.1, 56, 70, 85, 100],
+    "mot-de-depart-collegue-drole": [5, 24, 39.6, 54, 69, 84, 100],
+    "premier-message-drole-appli-de-rencontre": [5, 30.4, 44.7, 64.7, 76, 88, 100],
+    "refuser-une-invitation-avec-humour": [5, 27.4, 39.4, 54.9, 70, 85, 100],
+    "voeux-drole-nouvelle-annee": [4, 12.8, 31.3, 51.8, 64, 76, 88, 100],
+    "blagues-halloween-soiree-deguisee": [3, 66.9, 80, 90, 100],
+    "blagues-sur-l-ia-assistants-vocaux": [4, 75.3, 88, 100],
+  };
+
+  it.each(Object.entries(ARTICLES))("%s : encart à sa place d'avant le chantier, une lettre au fil du texte", (slug, fins) => {
+    const s = depuisFins(fins);
+    const avant = computeEncartPlacements(slug, "CATALOGUE", s);
+    expect(avant.length).toBeGreaterThan(0);
+    const { lettreApres, encarts } = placerLettreUnique(s, avant);
+    expect(encarts).toEqual(avant);
+    expect(lettreApres).not.toBeNull();
+    expect(finsDeH2Utilisables(s)).toContain(lettreApres);
+    for (const e of encarts) expect(lettreApres).not.toBe(e.apresIndex);
+    // Écart d'au moins une section complète dès qu'une fin le permet.
+    const possible = finsDeH2Utilisables(s).some((i) => avant.every((e) => Math.abs(i - e.apresIndex) >= 2));
+    if (possible) for (const e of encarts) expect(Math.abs(lettreApres! - e.apresIndex)).toBeGreaterThanOrEqual(2);
   });
 });
 
@@ -359,6 +392,46 @@ describe("chantier 2 : bloc unique rendu", () => {
     });
     expect(track).toHaveBeenCalledWith("lettre-envoi", { emplacement: "article", slug, position: "milieu", variante: "extrait-v2" });
     expect(JSON.parse(fetchMock.mock.calls[0][1].body)).toMatchObject({ email: "yanis@exemple.fr", consent: true, formule: "ligne", slug });
+
+    // Recette P2-1 : « Regarde ta boîte mail » remplace tout le contenu du bloc (une colonne, version compacte).
+    const bloc = container.querySelector<HTMLElement>("[data-lettre]")!;
+    expect(within(bloc).getByText("Regarde ta boîte mail.")).toBeInTheDocument();
+    expect(bloc.querySelector("figure, form, .md\\:grid")).toBeNull();
+    expect(normal(bloc.textContent ?? "")).not.toContain(normal(LETTRE_BLOC_UNIQUE.titre));
+    const texte = within(bloc).getByText((_, el) => el?.tagName === "P" && (el.textContent ?? "").includes("spams"));
+    expect(texte.textContent).toContain("Confirmer mon adresse");
+  });
+
+  it("serveur : formule refusée (code `formule`) = message neutre, jamais « adresse incomplète »", async () => {
+    const fetchMock = jest.fn().mockResolvedValue({ ok: false, status: 400, json: async () => ({ code: "formule" }) });
+    (global as unknown as { fetch: jest.Mock }).fetch = fetchMock;
+    render(<BlogArticleView article={articleCatalogue("x-catalogue")} navigation={nav} />);
+    const champ = screen.getByLabelText("Ton adresse e-mail");
+    fireEvent.change(champ, { target: { value: "yanis@exemple.fr" } });
+    await act(async () => {
+      fireEvent.submit(champ.closest("form")!);
+    });
+    expect(screen.queryByText(/pas l’air complète/)).toBeNull();
+    expect(screen.getByRole("alert").textContent).toContain("de notre côté");
+    expect(track).toHaveBeenCalledWith("lettre-echec", { emplacement: "article", raison: "formule" });
+  });
+
+  it("P1-1 : jamais de page CATALOGUE éligible sans inscription", () => {
+    // Première section à 75 % du texte (aucune fin dans la fenêtre) : bloc unique quand même.
+    const dominante = ["Intro.", "## Liste", "x".repeat(750), "## Bonus", "x".repeat(150), "## Fin", "x".repeat(100)].join("\n\n");
+    const a = render(<BlogArticleView article={{ ...articleCatalogue("x-ia"), content: dominante }} navigation={nav} />);
+    expect(Array.from(a.container.querySelectorAll<HTMLElement>("[data-lettre]")).map((b) => b.dataset.lettreVariante)).toEqual(["extrait-v2"]);
+    a.unmount();
+    // Une seule section H2 (aucune fin utilisable) : la lettre du bas de l'ancien dispositif reste.
+    for (const contenu of [["Intro.", "## Seule", "Texte."].join("\n\n"), "Texte sans titre."]) {
+      const { container, unmount } = render(<BlogArticleView article={{ ...articleCatalogue("x-court"), content: contenu }} navigation={nav} />);
+      const blocs = container.querySelectorAll<HTMLElement>("[data-lettre]");
+      expect(blocs).toHaveLength(1);
+      expect(blocs[0].hasAttribute("data-lettre-variante")).toBe(false);
+      expect(blocs[0].hasAttribute("data-blog-lettre-position")).toBe(false);
+      expect(container.querySelector("[data-blog-body]")!.contains(blocs[0])).toBe(false);
+      unmount();
+    }
   });
 
   it("Premium connecté : aucun bloc", () => {

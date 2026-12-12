@@ -11,6 +11,12 @@ interface LettreSuccesProps {
   erreur: LettreErreur;
   onRenvoyer: () => void;
   onChanger: () => void;
+  /**
+   * Bloc lettre unique (chantier 2, recette du 12/12 P2-1) : sans marge haute, aide « spams » dans le même
+   * paragraphe que le texte. Le bloc remplace alors tout son contenu par ce message (une colonne) et ne
+   * grandit pas par rapport à son état initial (`minHeight` figé par le bloc).
+   */
+  compact?: boolean;
 }
 
 const S = TEXTES_LETTRE.succes;
@@ -20,7 +26,7 @@ const S = TEXTES_LETTRE.succes;
  * une adresse déjà inscrite (anti-fuite). Jamais « C'est confirmé » avant le clic de
  * confirmation. Focus sur le titre ; compte à rebours annoncé toutes les 15 s.
  */
-export function LettreSucces({ id, attente, erreur, onRenvoyer, onChanger }: LettreSuccesProps) {
+export function LettreSucces({ id, attente, erreur, onRenvoyer, onChanger, compact = false }: LettreSuccesProps) {
   const titreRef = useRef<HTMLParagraphElement>(null);
 
   useEffect(() => {
@@ -30,20 +36,28 @@ export function LettreSucces({ id, attente, erreur, onRenvoyer, onChanger }: Let
   const annonce = attente > 0 && attente % 15 === 0 ? S.renvoyerDans.replace("{s}", String(attente)) : "";
 
   return (
-    <div className="mt-3">
+    <div className={compact ? undefined : "mt-3"}>
       <div role="status">
         <p ref={titreRef} tabIndex={-1} id={`${id}-succes`} className="font-semibold text-text-primary focus:outline-none">
           {S.titre}
         </p>
-        <p className="mt-1 text-sm text-text-secondary">{S.texte}</p>
-        <p className="mt-2 text-xs text-text-muted">{S.aide}</p>
+        {compact ? (
+          <p className="mt-1 text-sm text-text-secondary">
+            {S.texte} <span className="text-text-muted">{S.aide}</span>
+          </p>
+        ) : (
+          <>
+            <p className="mt-1 text-sm text-text-secondary">{S.texte}</p>
+            <p className="mt-2 text-xs text-text-muted">{S.aide}</p>
+          </>
+        )}
       </div>
       {(erreur === "reseau" || erreur === "limite") && (
         <p role="alert" className="mt-2 text-sm text-error-text">
           {erreur === "limite" ? TEXTES_LETTRE.erreurs.limite : TEXTES_LETTRE.erreurs.reseau}
         </p>
       )}
-      <div className="mt-2 flex flex-wrap gap-x-6">
+      <div className={compact ? "mt-1 flex flex-wrap gap-x-6" : "mt-2 flex flex-wrap gap-x-6"}>
         <button
           type="button"
           onClick={onRenvoyer}

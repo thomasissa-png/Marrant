@@ -12,6 +12,8 @@ import { BLOG_CTA_BY_SLUG, boutonFinArticle } from "@/config/blog-cta";
 import { FORTE_FRAPPE_SHARE } from "@/config/blog-forte-frappe";
 import { BLOC_FIN_PAR_ARTICLE } from "@/config/textes/encarts-blog-s20";
 import { resolveArticleParcours } from "@/lib/blog-parcours";
+import { finsDeH2Utilisables } from "@/lib/blog-encarts";
+import { renderMarkdownSections } from "@/components/ui/markdown-renderer";
 import {
   JsonLd,
   buildArticleJsonLd,
@@ -56,6 +58,10 @@ export function BlogArticleView({ article, navigation, banner }: BlogArticleView
   // (plus de lettre après la 1re section ni au-dessus du bloc payant, qui reste en contour).
   const blocUnique = LETTRE_INSCRIPTIONS_OUVERTES && lettreBlocUniqueSurArticle(article.slug, article.category);
   const lettreEnPremier = LETTRE_INSCRIPTIONS_OUVERTES && lettreEnPremierSurArticle(article.category) && !blocUnique;
+  // Recette du 12/12 (P1-1) : sans aucune fin de H2 utilisable (intro et dernière section exclues), pas de bloc au
+  // fil du texte ; l'article garde alors la lettre du bas, jamais une page CATALOGUE sans inscription.
+  const blocUniqueAuFil =
+    blocUnique && finsDeH2Utilisables(renderMarkdownSections(article.content).map((s) => ({ heading: s.heading, weight: 0 }))).length > 0;
   const faqs = article.faqs ?? [];
   const howToSteps = ["GUIDE", "PRATIQUE", "ROADMAP"].includes(article.category)
     ? (article.content.match(/^## (.+)$/gm) ?? [])
@@ -167,7 +173,7 @@ export function BlogArticleView({ article, navigation, banner }: BlogArticleView
         {/* Lettre mensuelle APRÈS les articles liés (textes-trajet-v2 F05 : au moins un écran sous le
             bouton payant, plus trois demandes empilées), sans attribut data-blog-cta* (mesure du
             lot 1 isolée). Textes B18 du tour 4, inchangés. */}
-        {LETTRE_INSCRIPTIONS_OUVERTES && !lettreEnPremier && !blocUnique && (
+        {LETTRE_INSCRIPTIONS_OUVERTES && !lettreEnPremier && !blocUniqueAuFil && (
           <LettreInscription
             emplacement="article"
             slug={article.slug}
