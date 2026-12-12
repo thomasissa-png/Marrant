@@ -111,7 +111,12 @@ function verifierArticleBlagues(container: HTMLElement, slug: string) {
   const corps = container.querySelector("[data-blog-body]")!;
   expect(corps.contains(milieu)).toBe(true);
   const sections = corps.querySelectorAll("[data-blog-section]");
-  expect(milieu.previousElementSibling).toBe(sections[1]);
+  // Chantier 1 (12/12) : une rangée « suite du thème » et le filet de fin peuvent suivre la section.
+  let avant = milieu.previousElementSibling;
+  while (avant && (avant.hasAttribute("data-blog-suite") || (avant.children.length === 1 && avant.firstElementChild?.tagName === "HR"))) {
+    avant = avant.previousElementSibling;
+  }
+  expect(avant).toBe(sections[1]);
   const encart = corps.querySelector("[data-demo-vanne]");
   if (encart) expect(suit(milieu, encart)).toBe(true);
   // Fin : juste au-dessus du bloc payant, plus rien après les articles liés.
@@ -140,7 +145,7 @@ describe("articles « blagues » : la lettre d'abord", () => {
     verifierArticleBlagues(container, slug);
   });
 
-  it("article en base (Halloween, CATALOGUE) : même traitement", () => {
+  it("article en base (Halloween, CATALOGUE) : chantier 2 (12/12), plus de lettre milieu + fin", () => {
     const contenu = ["Intro.", "## Les costumes", "**1.** Vanne un.", "## Les déguisements ratés", "**2.** Vanne deux.", "## En vrai", "Fin."].join("\n\n");
     const article = {
       slug: "blagues-halloween-soiree-deguisee",
@@ -153,7 +158,10 @@ describe("articles « blagues » : la lettre d'abord", () => {
     };
     const nav = { cluster: undefined, nextArticle: null, prevArticle: null, relatedArticles: [] };
     const { container } = render(<BlogArticleView article={article} navigation={nav} />);
-    expect(Array.from(container.querySelectorAll<HTMLElement>("[data-lettre]")).map((b) => b.dataset.blogLettrePosition)).toEqual(["milieu", "fin"]);
+    // Bloc unique vers 55 % (tests : conversion-chantiers-1-2), jamais de lettre de fin ni de lettre du bas.
+    const blocs = Array.from(container.querySelectorAll<HTMLElement>("[data-lettre]"));
+    expect(blocs.length).toBeLessThanOrEqual(1);
+    expect(container.querySelector('[data-blog-lettre-position="fin"]')).toBeNull();
   });
 
   it("abonné Premium : aucune lettre, bloc de fin abonné inchangé", async () => {

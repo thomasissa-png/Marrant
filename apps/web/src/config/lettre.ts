@@ -68,6 +68,34 @@ export function lettreEnPremierSurArticle(category: string | null | undefined): 
 export type LettreBlogPosition = "milieu" | "fin";
 
 /**
+ * Chantier 2 du plan conversion (12/12/2026, spec `docs/ux/conversion-chantiers-1-2-2026-12-12.md` §4) :
+ * sur les articles CATALOGUE, UN seul bloc lettre vers 55 % du texte (plus de lettre après la 1re section
+ * ni au-dessus du bloc payant). Les deux grands articles gardent le dispositif du 25/11 jusqu'à 4 semaines
+ * après leur chantier 1 (règle « un changement par page et par fenêtre de 4 semaines », spec §4.6).
+ */
+export const LETTRE_BLOC_UNIQUE_EXCLUS: readonly string[] = ["meilleures-blagues-droles-2026", "phrases-droles-conversations"];
+
+export function lettreBlocUniqueSurArticle(slug: string, category: string | null | undefined): boolean {
+  return lettreEnPremierSurArticle(category) && !LETTRE_BLOC_UNIQUE_EXCLUS.includes(slug);
+}
+
+/** Placement du bloc unique : fin de section H2 au plus près de 55 % du texte, dans la fenêtre 45 à 65 %. */
+export const LETTRE_BLOC_UNIQUE_CIBLE = 0.55;
+export const LETTRE_BLOC_UNIQUE_FENETRE = [0.45, 0.65] as const;
+
+/** Propriété Umami `variante` du bloc unique : sépare les cohortes ancien et nouveau bloc (spec §5.2). */
+export const LETTRE_BLOC_UNIQUE_VARIANTE = "extrait-v2";
+
+/**
+ * Bloc unique sans case (décision de Thomas du 12/12, « juridique au strict minimum ») : la soumission
+ * part avec `formule: "ligne"` et le serveur stocke comme preuve la ligne affichée sous le bouton
+ * (`LETTRE_CONSENT_TEXT_LIGNE`), jamais le texte d'une case qui n'a pas été montrée.
+ */
+export const LETTRE_FORMULES = ["ligne"] as const;
+export type LettreFormule = (typeof LETTRE_FORMULES)[number];
+export const LETTRE_CONSENT_VERSION_LIGNE = "lettre-mensuelle-v4-ligne";
+
+/**
  * Version du consentement. Toute modification du texte de la case
  * (`TEXTES_LETTRE.formulaire.case`) = nouvelle version (spec §2.3), l'ancien
  * texte reste dans `CONSENTEMENTS_LETTRE_ARCHIVES` (preuve des consentements

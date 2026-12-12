@@ -111,7 +111,7 @@ describe("Lot SEO 2 (12/12) : ancres exactes « comment devenir drôle »", () =
 
   it("autoderision-interactions : un seul lien vers le pilier, phrase « du guide »", () => {
     const { content } = article("autoderision-interactions");
-    expect(content).toContain("C'est d'ailleurs un des piliers du guide [comment devenir drôle](/blog/comment-devenir-drole).");
+    expect(content).toContain("C'est d'ailleurs un des piliers quand on cherche [comment devenir drôle](/blog/comment-devenir-drole).");
     expect(content.split(`](${PILIER})`).length - 1).toBe(1);
     expect(content).not.toContain("[devenir drôle](/blog/comment-devenir-drole)");
   });
@@ -122,7 +122,7 @@ describe("Lot SEO 2 (12/12) : ancres exactes « comment devenir drôle »", () =
     expect(content.split(`](${PILIER})`).length - 1).toBe(1);
     const paragraphes = content.trimEnd().split("\n\n");
     expect(paragraphes[paragraphes.length - 1]).toBe(
-      "Pour aller plus loin, nos [10 techniques de répartie](/blog/comment-avoir-de-la-repartie) couvrent des situations bien au-delà des moqueries. Si tu veux aussi savoir [comment devenir drôle](/blog/comment-devenir-drole) sans attendre qu'on te chambre, le guide part de zéro. Et si tu veux un parcours complet, le [Parcours Répartie](/parcours/repartie) te guide semaine par semaine pour passer de \"je sais jamais quoi répondre\" à \"je gère\".",
+      "Pour aller plus loin, nos [10 techniques de répartie](/blog/comment-avoir-de-la-repartie) couvrent des situations bien au-delà des moqueries. Faire rire sans attendre qu'on te chambre, ça s'apprend aussi : on t'explique [comment devenir drôle](/blog/comment-devenir-drole) en partant de zéro. Et si tu veux un parcours complet, le [Parcours Répartie](/parcours/repartie) te guide semaine par semaine pour passer de \"je sais jamais quoi répondre\" à \"je gère\".",
     );
   });
 

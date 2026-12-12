@@ -23,7 +23,8 @@ interface BlogArticleTrackingProps {
  *  - `blog-sortie-clic` {slug, zone, section, cible} : tout autre lien (2e page). Zone =
  *    `data-blog-zone` du bloc (related, cluster, parcours), sinon, dans le corps
  *    (`data-blog-body`) : « sommaire » (intro avant le 1er H2) ou
- *    « section » (section = id du H2 précédent) ;
+ *    « section » (section = id du H2 précédent) ; chantier 1 (12/12) : rangée « suite du thème »
+ *    (`data-blog-suite`) = zone « suite-theme », section = ancre du H2, avant toute autre règle ;
  *  - `blog-scroll` {slug, palier: 25 | 50 | 75 | 100} : chaque palier une fois, quand
  *    cette part du corps est passée.
  * Le partage d'une vanne (`blog-vanne-partage`) est mesuré par BlogVanneShare.
@@ -126,6 +127,9 @@ export function ctaPlacement(el: HTMLElement): { position: string; parcours: str
 
 /** Zone et section d'un lien cliqué (voir la doc du composant). */
 export function linkZone(link: HTMLAnchorElement): { zone: string; section: string } {
+  // Chantier 1 (12/12) : rangée « suite du thème », zone propre (section = ancre du H2), avant toute autre.
+  const suite = link.closest<HTMLElement>("[data-blog-suite]");
+  if (suite) return { zone: "suite-theme", section: suite.dataset.blogSuite ?? "" };
   const zoned = link.closest<HTMLElement>("[data-blog-zone]");
   if (zoned) return { zone: zoned.dataset.blogZone ?? "autre", section: "" };
 

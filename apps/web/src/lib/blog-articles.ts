@@ -455,7 +455,7 @@ Option B : "Salut, je suis celui qui connaît personne et qui hésite entre le b
 
 **Étape 2 :** Pour chacun, écris une phrase d'autodérision avec une exagération comique. "Mauvais en cuisine" devient "La dernière fois que j'ai cuisiné, ma poêle a demandé sa mutation."
 
-**Étape 3 :** Teste la meilleure avec des proches. Si tu souris en la disant et qu'ils rient, c'est validé. Si tu as l'air triste en la disant, retravaille le ton. C'est d'ailleurs un des piliers du guide [comment devenir drôle](/blog/comment-devenir-drole).
+**Étape 3 :** Teste la meilleure avec des proches. Si tu souris en la disant et qu'ils rient, c'est validé. Si tu as l'air triste en la disant, retravaille le ton. C'est d'ailleurs un des piliers quand on cherche [comment devenir drôle](/blog/comment-devenir-drole).
 
 L'autodérision, ça se travaille comme le reste. Sur deviens-marrant.fr, le [parcours Confiance](/parcours/confiance) consacre une semaine entière à maîtriser cette compétence, avec des exercices progressifs et des exemples adaptés. Nos [conseils](/conseils) sur l'autodérision te guident pas à pas. Pioche dans nos [vannes](/vannes) pour trouver du matériel autodérisoire prêt à l'emploi, et regarde nos [vidéos](/videos) de pros pour voir comment Blanche Gardin ou Panayotis Pascot dosent leur autodérision sur scène. **1,99 €/mois**, et tes défauts deviennent enfin rentables.`,
     date: "2026-02-15",
@@ -2083,7 +2083,7 @@ L'humour est un bon outil de défense, pas une réponse à tout : savoir *quand*
 
 En 2 semaines de pratique, ces réponses deviendront des réflexes. Tu n'auras plus besoin d'y penser : elles sortiront naturellement.
 
-Pour aller plus loin, nos [10 techniques de répartie](/blog/comment-avoir-de-la-repartie) couvrent des situations bien au-delà des moqueries. Si tu veux aussi savoir [comment devenir drôle](/blog/comment-devenir-drole) sans attendre qu'on te chambre, le guide part de zéro. Et si tu veux un parcours complet, le [Parcours Répartie](/parcours/repartie) te guide semaine par semaine pour passer de "je sais jamais quoi répondre" à "je gère".`,
+Pour aller plus loin, nos [10 techniques de répartie](/blog/comment-avoir-de-la-repartie) couvrent des situations bien au-delà des moqueries. Faire rire sans attendre qu'on te chambre, ça s'apprend aussi : on t'explique [comment devenir drôle](/blog/comment-devenir-drole) en partant de zéro. Et si tu veux un parcours complet, le [Parcours Répartie](/parcours/repartie) te guide semaine par semaine pour passer de "je sais jamais quoi répondre" à "je gère".`,
     date: "2026-03-24",
     updatedAt: "2026-10-12",
     readingTime: "7 min",

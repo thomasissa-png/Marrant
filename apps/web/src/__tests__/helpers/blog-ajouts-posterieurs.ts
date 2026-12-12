@@ -114,10 +114,10 @@ AJOUTS_POSTERIEURS[EN_BREF_DEVENIR_DROLE_S27.slug].remplacements = [
 export const ANCRE_AUTODERISION_LOT2 = {
   slug: "autoderision-interactions",
   avant: "C'est d'ailleurs un des piliers pour [devenir drôle](/blog/comment-devenir-drole).",
-  apres: "C'est d'ailleurs un des piliers du guide [comment devenir drôle](/blog/comment-devenir-drole).",
+  apres: "C'est d'ailleurs un des piliers quand on cherche [comment devenir drôle](/blog/comment-devenir-drole).",
 };
 export const PHRASE_MOQUERIES_LOT2 =
-  "Si tu veux aussi savoir [comment devenir drôle](/blog/comment-devenir-drole) sans attendre qu'on te chambre, le guide part de zéro.";
+  "Faire rire sans attendre qu'on te chambre, ça s'apprend aussi : on t'explique [comment devenir drôle](/blog/comment-devenir-drole) en partant de zéro.";
 // Lot SEO 2 : phrase-lien ajoutée (précédée d'une espace) dans le dernier paragraphe existant.
 AJOUTS_POSTERIEURS["repondre-moqueries-avec-humour"] = {
   insertions: [` ${PHRASE_MOQUERIES_LOT2}`],

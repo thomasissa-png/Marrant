@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
 import { ArticleCta } from "@/components/blog/article-cta";
 import { LettreInscription } from "@/components/lettre/lettre-inscription";
-import { LETTRE_INSCRIPTIONS_OUVERTES, lettreEnPremierSurArticle } from "@/config/lettre";
+import { LETTRE_INSCRIPTIONS_OUVERTES, lettreBlocUniqueSurArticle, lettreEnPremierSurArticle } from "@/config/lettre";
 import { BlogArticleTracking } from "@/components/blog/blog-article-tracking";
 import { BlogVanneShare } from "@/components/blog/blog-vanne-share";
 import { BlogArticleBody } from "@/components/blog/blog-article-body";
@@ -52,7 +52,10 @@ export function BlogArticleView({ article, navigation, banner }: BlogArticleView
   const shareMode = FORTE_FRAPPE_SHARE[article.slug];
   // s27 (décision de Thomas, 25/11) : articles « blagues » (catégorie CATALOGUE), lettre gratuite
   // d'abord (au fil du texte et au-dessus du bloc payant, qui passe en contour), mesure à part.
-  const lettreEnPremier = LETTRE_INSCRIPTIONS_OUVERTES && lettreEnPremierSurArticle(article.category);
+  // Chantier 2 (12/12) : articles CATALOGUE hors deux grands articles, UN bloc lettre vers 55 % du texte
+  // (plus de lettre après la 1re section ni au-dessus du bloc payant, qui reste en contour).
+  const blocUnique = LETTRE_INSCRIPTIONS_OUVERTES && lettreBlocUniqueSurArticle(article.slug, article.category);
+  const lettreEnPremier = LETTRE_INSCRIPTIONS_OUVERTES && lettreEnPremierSurArticle(article.category) && !blocUnique;
   const faqs = article.faqs ?? [];
   const howToSteps = ["GUIDE", "PRATIQUE", "ROADMAP"].includes(article.category)
     ? (article.content.match(/^## (.+)$/gm) ?? [])
@@ -132,6 +135,7 @@ export function BlogArticleView({ article, navigation, banner }: BlogArticleView
           content={article.content}
           shareJokes={Boolean(shareMode)}
           lettreEnPremier={lettreEnPremier}
+          blocUnique={blocUnique}
         />
         {shareMode && <BlogVanneShare slug={article.slug} mode={shareMode} />}
 
@@ -151,7 +155,7 @@ export function BlogArticleView({ article, navigation, banner }: BlogArticleView
           />
         )}
         <ArticleCta
-          discret={lettreEnPremier}
+          discret={lettreEnPremier || blocUnique}
           parcours={parcours}
           src={`blog-${article.slug}`}
           title={s21Copy?.titre ?? finCopy?.titre ?? ctaCopy?.title}
@@ -163,7 +167,7 @@ export function BlogArticleView({ article, navigation, banner }: BlogArticleView
         {/* Lettre mensuelle APRÈS les articles liés (textes-trajet-v2 F05 : au moins un écran sous le
             bouton payant, plus trois demandes empilées), sans attribut data-blog-cta* (mesure du
             lot 1 isolée). Textes B18 du tour 4, inchangés. */}
-        {LETTRE_INSCRIPTIONS_OUVERTES && !lettreEnPremier && (
+        {LETTRE_INSCRIPTIONS_OUVERTES && !lettreEnPremier && !blocUnique && (
           <LettreInscription
             emplacement="article"
             slug={article.slug}

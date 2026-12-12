@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
-import { LETTRE_EMPLACEMENTS, LETTRE_INSCRIPTIONS_OUVERTES, lettreSource } from "@/config/lettre";
+import { LETTRE_EMPLACEMENTS, LETTRE_FORMULES, LETTRE_INSCRIPTIONS_OUVERTES, lettreSource } from "@/config/lettre";
 import { LETTRE_CONTACT } from "@/config/textes/lettre-s21";
 import { sendServiceTextEmail } from "@/lib/email";
 import { inscrireALaLettre } from "@/lib/lettre/inscription";
@@ -25,6 +25,8 @@ const corpsSchema = z.object({
   consent: z.literal(true),
   emplacement: z.enum(LETTRE_EMPLACEMENTS),
   slug: z.string().trim().max(150).regex(/^[a-z0-9-]*$/).optional(),
+  /** Chantier 2 (12/12) : bloc sans case, la preuve stockée est la ligne sous le bouton. */
+  formule: z.enum(LETTRE_FORMULES).optional(),
   /** Champ piège : rempli = robot. */
   "site-web": z.string().max(500).optional(),
 });
@@ -64,6 +66,7 @@ export async function POST(request: Request) {
         consent: texte("consent") === "true",
         emplacement: texte("emplacement"),
         slug: texte("slug") || undefined,
+        formule: texte("formule") || undefined,
         "site-web": texte("site-web") || undefined,
       };
     } else {
@@ -77,7 +80,7 @@ export async function POST(request: Request) {
     const champs = new Set(parsed.error.issues.map((i) => String(i.path[0])));
     return repondre(!champs.has("email") && champs.has("consent") ? "case" : "email", 400);
   }
-  const { email, emplacement, slug } = parsed.data;
+  const { email, emplacement, slug, formule } = parsed.data;
 
   // Robot : même réponse, rien n'est écrit ni envoyé.
   if (parsed.data["site-web"]) return repondre("ok", 200);
@@ -88,7 +91,7 @@ export async function POST(request: Request) {
 
   try {
     await inscrireALaLettre(
-      { email, source: lettreSource(emplacement, slug), ip: ip === "local" ? null : ip },
+      { email, source: lettreSource(emplacement, slug), ip: ip === "local" ? null : ip, ...(formule ? { formule } : {}) },
       {
         baseUrl: siteBaseUrl(),
         envoyer: (to, subject, text, headers) =>

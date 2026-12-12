@@ -35,7 +35,8 @@ import { POST } from "@/app/api/newsletter/route";
 import { prisma } from "@/lib/prisma";
 import { sendServiceTextEmail } from "@/lib/email";
 import { sharedRateLimit } from "@/lib/rate-limit";
-import { LETTRE_CONSENT_TEXT } from "@/lib/lettre/inscription";
+import { LETTRE_CONSENT_TEXT, LETTRE_CONSENT_TEXT_LIGNE } from "@/lib/lettre/inscription";
+import { LETTRE_LIGNE_SOUS_BOUTON } from "@/config/textes/conversion-chantiers-1-2";
 import { TEXTES_LETTRE } from "@/config/textes/lettre-s21";
 import { LETTRE_DEJA_INSCRIT_HEURES } from "@/config/lettre";
 import { NBSP } from "@/lib/fr-typo";
@@ -102,6 +103,27 @@ describe("POST /api/newsletter, interrupteur fermé", () => {
 describe("POST /api/newsletter, interrupteur ouvert", () => {
   beforeEach(() => {
     mockOuvert = true;
+  });
+
+  it("chantier 2 (12/12), formule « ligne » (bloc sans case) : preuve = ligne affichée sous le bouton, en JSON comme sans JavaScript", async () => {
+    expect((await POST(requete({ ...valide, formule: "ligne" }))).status).toBe(200);
+    expect(db.create.mock.calls[0][0].data.consentText).toBe(LETTRE_CONSENT_TEXT_LIGNE);
+    expect(LETTRE_CONSENT_TEXT_LIGNE).toBe(`lettre-mensuelle-v4-ligne : ${LETTRE_LIGNE_SOUS_BOUTON}`);
+    db.create.mockClear();
+    const corps = new URLSearchParams({ email: "sophie@exemple.fr", consent: "true", formule: "ligne", emplacement: "article", slug: "x" });
+    const res = await POST(
+      new Request("http://localhost:3000/api/newsletter", {
+        method: "POST",
+        headers: { "content-type": "application/x-www-form-urlencoded", "cf-connecting-ip": "203.0.113.9" },
+        body: corps.toString(),
+      }),
+    );
+    expect(res.status).toBe(303);
+    expect(db.create.mock.calls[0][0].data.consentText).toBe(LETTRE_CONSENT_TEXT_LIGNE);
+    // Formule inconnue : refusée comme une saisie invalide, rien n'est écrit.
+    db.create.mockClear();
+    expect((await POST(requete({ ...valide, formule: "autre" }))).status).toBe(400);
+    expect(db.create).not.toHaveBeenCalled();
   });
 
   it("nouvelle adresse : PENDING, consentement serveur, empreinte d'IP, pas d'agent utilisateur, e-mail de confirmation", async () => {

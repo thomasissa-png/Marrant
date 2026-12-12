@@ -8,6 +8,7 @@ import {
   LETTRE_RENVOI_SECONDES,
   LETTRE_STORAGE_KEY,
   type LettreEmplacement,
+  type LettreFormule,
 } from "@/config/lettre";
 import { trackUmami } from "@/lib/umami";
 
@@ -110,6 +111,11 @@ export function useLettreInscription(
   ignorerDrapeau = false,
   /** s27 : article « blagues », `blog-lettre-envoi` {slug, position} en plus de `lettre-envoi`. */
   mesureBlog?: LettreMesure,
+  /**
+   * Chantier 2 (12/12) : bloc sans case (`ligne`). Envoyé au serveur (preuve = ligne sous le bouton) ;
+   * `lettre-echec` y distingue `email-local` (vérification du navigateur) et `email-serveur` (spec §5.2).
+   */
+  formule?: LettreFormule,
 ) {
   const [etat, setEtat] = useState<LettreEtat>("formulaire");
   const [erreur, setErreur] = useState<LettreErreur>(null);
@@ -134,7 +140,7 @@ export function useLettreInscription(
       const local: LettreErreur = !EMAIL_RE.test(propre) ? "email" : !consent ? "case" : null;
       if (local) {
         setErreur(local);
-        trackUmami("lettre-echec", { emplacement, raison: local });
+        trackUmami("lettre-echec", { emplacement, raison: formule && local === "email" ? "email-local" : local });
         return local;
       }
       enCours.current = true;
@@ -154,7 +160,14 @@ export function useLettreInscription(
         const res = await fetch("/api/newsletter", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ email: propre, consent: true, emplacement, ...(slug ? { slug } : {}), "site-web": siteWeb }),
+          body: JSON.stringify({
+            email: propre,
+            consent: true,
+            emplacement,
+            ...(slug ? { slug } : {}),
+            ...(formule ? { formule } : {}),
+            "site-web": siteWeb,
+          }),
           signal: controleur.signal,
         });
         if (res.ok) {
@@ -163,7 +176,8 @@ export function useLettreInscription(
           resultat = raison = "limite";
         } else if (res.status === 400) {
           const corps = (await res.json().catch(() => ({}))) as { code?: string };
-          resultat = raison = corps.code === "case" ? "case" : "email";
+          resultat = corps.code === "case" ? "case" : "email";
+          raison = formule && resultat === "email" ? "email-serveur" : resultat;
         } else if (res.status === 410) {
           raison = "ferme";
         }
@@ -186,7 +200,7 @@ export function useLettreInscription(
       }
       return resultat;
     },
-    [emplacement, slug, mesure, mesureBlog],
+    [emplacement, slug, mesure, mesureBlog, formule],
   );
 
   return { etat, setEtat, erreur, setErreur, lente, attente, envoyer };

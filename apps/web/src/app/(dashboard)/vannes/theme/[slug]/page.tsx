@@ -7,6 +7,8 @@ import { PageHeader } from "@/components/layout/page-header";
 import { ListPagination } from "@/components/ui/list-pagination";
 import { buttonVariants } from "@/components/ui/button";
 import { VannesThemeNav } from "@/components/vannes/vannes-theme-nav";
+import { AutresThemes } from "@/components/vannes/autres-themes";
+import { VannesThemeTracking } from "@/components/vannes/vannes-theme-tracking";
 import { getThemeJokesPage } from "@/lib/catalogue-pages";
 import { buildJokeSlug } from "@/lib/catalogue-slug";
 import { listCanonical, parsePageParam } from "@/lib/list-pagination";
@@ -17,6 +19,8 @@ import { frTypo } from "@/lib/fr-typo";
 // Liste en cache serveur 1 h (unstable_cache, lib/catalogue-pages) : le HTML
 // contient les liens vers les fiches et une pagination crawlable. Sans base
 // (build, panne) : en-tête et liens de navigation seuls, pas d'erreur.
+// Chantier 1 (12/12) : module « autres thèmes » en bas de page (hors données) et mesure Umami
+// (`theme-suite-clic`, `theme-fiche-clic`) ; haut de page, title, description et intro inchangés.
 interface ThemePageProps {
   params: { slug: string };
   searchParams: { [key: string]: string | string[] | undefined };
@@ -76,6 +80,7 @@ export default async function VannesThemePage({ params, searchParams }: ThemePag
       </nav>
       <PageHeader title={frTypo(theme.h1)} lead={frTypo(theme.intro)} />
       <VannesThemeNav current={theme.slug} />
+      <VannesThemeTracking theme={theme.slug} />
 
       {listPage && listPage.items.length > 0 && (
         <ul className="grid gap-3 sm:grid-cols-2">
@@ -83,6 +88,7 @@ export default async function VannesThemePage({ params, searchParams }: ThemePag
             <li key={joke.id}>
               <Link
                 href={`/vannes/${buildJokeSlug(joke)}`}
+                data-theme-fiche=""
                 className="block h-full rounded-lg border border-border bg-background-card p-4 transition-colors hover:border-accent-primary/40"
               >
                 <p className="text-sm text-text-primary">{joke.content}</p>
@@ -94,8 +100,10 @@ export default async function VannesThemePage({ params, searchParams }: ThemePag
 
       <ListPagination basePath={path} page={page} totalPages={listPage?.totalPages ?? 0} />
 
-      <div className="mt-8">
-        <Link href="/vannes" className={buttonVariants({ variant: "outline" })}>
+      <AutresThemes courant={theme.slug} />
+
+      <div className="mt-6">
+        <Link href="/vannes" data-theme-suite="vannes" className={buttonVariants({ variant: "outline", className: "min-h-11" })}>
           Voir toutes les vannes
         </Link>
       </div>

@@ -16,16 +16,22 @@ import { prisma } from "@/lib/prisma";
 import {
   LETTRE_CONFIRMATIONS_MAX,
   LETTRE_CONSENT_VERSION,
+  LETTRE_CONSENT_VERSION_LIGNE,
   LETTRE_DEJA_INSCRIT_HEURES,
   LETTRE_PENDING_JOURS,
   LETTRE_RENVOI_SECONDES,
 } from "@/config/lettre";
 import { EMAILS_LETTRE, TEXTES_LETTRE } from "@/config/textes/lettre-s21";
+import { LETTRE_LIGNE_SOUS_BOUTON } from "@/config/textes/conversion-chantiers-1-2";
+import type { LettreFormule } from "@/config/lettre";
 import { buildConfirmUrl, buildOneClickUnsubscribeUrl, buildUnsubscribeUrl, generateOpaqueToken } from "@/lib/newsletter";
 import { desinscrireCompte } from "@/lib/lettre/compte";
 
 /** Texte stocké comme preuve : version + texte exact de la case. */
 export const LETTRE_CONSENT_TEXT = `${LETTRE_CONSENT_VERSION} : ${TEXTES_LETTRE.formulaire.case}`;
+
+/** Chantier 2 (12/12) : bloc sans case, preuve = version + ligne exacte affichée sous le bouton. */
+export const LETTRE_CONSENT_TEXT_LIGNE = `${LETTRE_CONSENT_VERSION_LIGNE} : ${LETTRE_LIGNE_SOUS_BOUTON}`;
 
 /** Délai d'envoi d'un e-mail transactionnel (appel externe : 5 s). */
 export const LETTRE_EMAIL_TIMEOUT_MS = 5_000;
@@ -44,6 +50,8 @@ export interface InscriptionInput {
   source: string;
   ip: string | null;
   now?: Date;
+  /** Chantier 2 : formulaire sans case (`ligne`) ; absent = formulaire à case. */
+  formule?: LettreFormule;
 }
 
 /** Ce qui s'est passé (pour les tests et les journaux ; jamais renvoyé au navigateur). */
@@ -115,7 +123,8 @@ export async function inscrireALaLettre(
 ): Promise<InscriptionIssue> {
   const now = input.now ?? new Date();
   const email = normaliserEmail(input.email);
-  const preuve = { consentText: LETTRE_CONSENT_TEXT, consentAt: now, ipAddress: empreinteIp(input.ip), userAgent: null };
+  const consentText = input.formule === "ligne" ? LETTRE_CONSENT_TEXT_LIGNE : LETTRE_CONSENT_TEXT;
+  const preuve = { consentText, consentAt: now, ipAddress: empreinteIp(input.ip), userAgent: null };
 
   let existant = await prisma.newsletterSubscriber.findUnique({ where: { email } });
 
