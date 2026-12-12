@@ -14,7 +14,7 @@ Règle : toute tâche programmée Marrant a son texte ici, copié mot pour mot. 
 | Marrant : carnet de janvier visible en ligne (01/01) | une fois, 01/01/2027 10:13 Paris | `trig_01KtFXWZwHizxH3TdJ6Ryhu5` |
 | Marrant : fin du test de la lettre (désinscription) | une fois, 13/12/2026 10:40 Paris | `trig_01Vica2fWbSnKobaDZY5MT63` |
 
-Restes trouvés le 12/12 sur d'autres sessions, hors liste ci-dessus : « Marrant : suites du bilan J+14 (samedi 14 h) » (`trig_018pwEeH7JyQ4mfssRFS87Li`, 12/12 14:00 Paris, ancienne session ; travail déjà fait le matin, suppression refusée par le garde-fou de la session, soumise à Thomas) ; « Marrant préparation mensuelle » (`trig_018HPZGK61DEf2bSnKTBXE8D`, le 20 à 08:45 Paris, session neuve, ancienne branche, toujours active malgré la décision ci-dessous : à supprimer sur décision de Thomas).
+Restes trouvés le 12/12 sur d'autres sessions, hors liste ci-dessus : « Marrant : suites du bilan J+14 (samedi 14 h) » (`trig_018pwEeH7JyQ4mfssRFS87Li`, 12/12 14:00 Paris, ancienne session ; travail déjà fait le matin ; supprimée le 12/12 vers 12:20 UTC avec l'accord de Thomas, avant son déclenchement) ; « Marrant préparation mensuelle » (`trig_018HPZGK61DEf2bSnKTBXE8D`, le 20 à 08:45 Paris, session neuve, ancienne branche, toujours active malgré la décision ci-dessous : à supprimer sur décision de Thomas).
 
 Historique du 10/12 (session `session_012KNW65m1eswDNoskXtLJuJ`) : revue `trig_01Xt33qPFUfGUSL3jyVUiFGr`, J+14 `trig_01RAXYUCPnsXVY6ADZ6Rxm3T` (avancée au 12/12 10:30 à la demande de Thomas), carnet du 15 `trig_01GsNieWmE7d5LhZxHF12Ryg`, J+28 `trig_01Ji1rE1WjwiTunxa663vnan`, janvier `trig_01WeQbXLEpbQJM2cDDjxioH6`, fin du test de la lettre `trig_01PbkD1kS4e1hLqYLARDNpS8`.
 
