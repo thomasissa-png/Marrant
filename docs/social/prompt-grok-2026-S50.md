@@ -33,3 +33,14 @@ Le TikTok du 11/12 (lettre au voisin) n'est pas parti : pas de rattrapage group�
 
 Rapport du vendredi 18/12 : fichier neuf rapport-grok-2026-S51.md dans Social/, avec en tête ton diagnostic écrit avant de lire ma revue, les relevés à âge fixe et les points du 3. Tu ne modifies jamais un fichier existant du Drive : tu en crées un neuf.
 ```
+
+## Message complémentaire (12/12, après les arbitrages de Thomas)
+
+À envoyer après le message ci-dessus. Fichier neuf déposé dans le Drive `Social/` : `referentiel-exigences-v3.md`.
+
+```
+Complément à mon message de ce soir : Thomas a tranché les 3 points. Lis dans Social/ le fichier neuf referentiel-exigences-v3.md, qui remplace la v2 (en tête : ce qui change).
+1. Commentaires : du 13 au 26/12, les commentaires courants notés 8,5 peuvent partir, sur X et Instagram seulement. Les publications restent à 9/10. Relève les j'aime et réponses reçues sous ces commentaires : on décide pour de bon à la revue du 26/12. Les 10 commentaires du recalage restent à préparer pour le 17/12.
+2. Le compte « toum9275 » est sans doute le compte personnel de Thomas : tu n'y agis jamais. Comptes Deviens Marrant uniquement.
+3. Quand l'adresse n'est pas celle du PC de Thomas (adresse de centre de données) : lecture seule. Pour le profil de navigateur réservé à Deviens Marrant, avec la session de Lucie à part, dis à Thomas exactement ce qu'il doit faire sur le poste.
+```
