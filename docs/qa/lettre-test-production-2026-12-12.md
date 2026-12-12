@@ -38,16 +38,16 @@ Navigateur : Chrome 131 sans interface, 1280 x 900, agent utilisateur de Chrome 
 | 09:36:08.117 | **Clic « Confirmer mon adresse »** | POST `/api/newsletter/confirm/<jeton>` | [LIVE] |
 | 09:36:08.488 | Réponse du serveur | **303 vers `/lettre?statut=confirmee&mesure=1&emplacement=article`** : `confirmerLettre` a trouvé le jeton et l'adresse n'est pas dans la liste d'exclusion (sinon pas de `mesure=1`) | [LIVE] |
 | 09:36:08 | Page d'arrivée | « C’est bon, c’est confirmé. », lien vers la vanne du jour, aperçu du dernier numéro | capture 4 |
-| 09:36:09 | Mesure | **`lettre-confirmee` `{emplacement: article}`** parti, puis enregistré dans Umami (contrôle API à 09:36:22) | [LIVE] |
+| 09:36:09 | Mesure | **`lettre-confirmee` `{emplacement: article}`** parti, puis enregistré dans Umami (contrôle API vers 09:36:30) | [LIVE] |
 | 13/12 après 09:32 | Désinscription | **à faire**, voir « Suite prévue » | — |
 
 Statuts en base : **non lus** (pas d'accès). PENDING après l'inscription : l'e-mail de confirmation ne part qu'après la création de la ligne (`lib/lettre/inscription.ts` l. 121-145), et un e-mail de confirmation (et non « déjà inscrit ») prouve que l'adresse était nouvelle. CONFIRMED après le clic : la redirection `statut=confirmee` n'est produite qu'après la mise à jour PENDING → CONFIRMED sans erreur (`confirmerLettre`, l. 196-207 ; une erreur aurait donné `statut=erreur`). [STATIQUE + déduction des réponses LIVE]
 
-Captures relues : `docs/captures/lettre-test-prod-2026-12-12/1-formulaire-rempli.png`, `2-succes.png`, `3-page-confirmer.png`. Rien de tronqué ni de chevauché. Seul détail : le bloc garde sa hauteur après envoi (vide d'environ 100 px sous les liens), choix probable contre le saut de mise en page, sans gravité.
+Captures relues : `docs/captures/lettre-test-prod-2026-12-12/1-formulaire-rempli.png`, `2-succes.png`, `3-page-confirmer.png`, `4-confirmee.png`. Rien de tronqué ni de chevauché. Détails sans gravité : le bloc garde sa hauteur après envoi (vide d'environ 100 px sous les liens) ; sur `/lettre?statut=confirmee`, le bouton d'en-tête « Tout ouvrir · 1,99 €/mois » n'apparaît pas (présent sur `/lettre/confirmer`) : cause non recherchée (hors mission), à regarder par @fullstack si ce n'est pas voulu.
 
 ## Événements Umami de test (à retirer de la lecture des chiffres)
 
-**8 événements, le 12/12/2026 de 09:31:47 à 09:32:31 UTC**, 2 visites (sessions `65faacd9…` et `26b4c36a…`), pays US, navigateur chrome, appareil laptop.
+**11 événements, le 12/12/2026 de 09:31:47 à 09:36:09 UTC**, 3 visites (sessions `65faacd9…`, `26b4c36a…`, `06b04055…`), pays US, navigateur chrome, appareil laptop. Les 13/12 s'y ajouteront ceux de la désinscription (voir « Suite prévue »).
 
 | Heure UTC | Événement | Données |
 |---|---|---|
@@ -59,22 +59,37 @@ Captures relues : `docs/captures/lettre-test-prod-2026-12-12/1-formulaire-rempli
 | 09:31:52 | `lettre-envoi` | article, milieu |
 | 09:31:52 | `blog-lettre-envoi` | milieu |
 | 09:32:31 | page vue | `/lettre/confirmer` |
+| 09:36:06 | page vue | `/lettre/confirmer` |
+| 09:36:08 | page vue | `/lettre?statut=confirmee&mesure=1&emplacement=article` |
+| 09:36:09 | `lettre-confirmee` | article |
 
-**Attention pour @data-analyst** : ce `lettre-envoi` / `blog-lettre-envoi` est le premier jamais compté depuis un article. Ce n'est PAS une inscription réelle. Aucun `lettre-confirmee` émis.
+**Attention pour @data-analyst** : ce `lettre-envoi` / `blog-lettre-envoi` est le premier compté depuis un article et ce `lettre-confirmee` le premier du site depuis au moins le 09/11 (API Umami, 09/11 → 12/12 09:35 UTC : `lettre-envoi` 2 dont celui-ci et celui du quiz, `lettre-focus` 1 = celui-ci, `lettre-confirmee` 0 avant le test). Ce n'est PAS une inscription réelle : les retirer de toute lecture (bilan J+28 du 23/12 compris).
 
-## État final
+## État au 12/12 09:36 UTC (provisoire)
 
-- Adresse `delivered+lettre-test-20261212@resend.dev` : **PENDING** (déduit, non lu en base). Ne reçoit aucune lettre : l'envoi ne vise que les CONFIRMED (`lib/lettre/envoi.ts` l. 492). [STATIQUE]
-- Effacement automatique par l'entretien quotidien (4 h, heure de Paris) dès que la ligne a plus de 7 jours : **le 20/12/2026 vers 03:00 UTC** (`lib/lettre/entretien.ts` l. 45-49, `lib/scheduler/jobs.ts` l. 931-944). [STATIQUE]
-- Lien de confirmation valable jusqu'au **19/12/2026 09:31 UTC** ; relisible à tout moment par l'API Resend (id ci-dessus). Jeton non recopié ici.
-- Écritures en production faites par le parcours lui-même : 1 ligne `NewsletterSubscriber` (PENDING), 2 lignes du limiteur (`lettre-ip`, `lettre-email`, expirent seules), 1 e-mail Resend vers une adresse de test. Rien d'autre : pas de déploiement, Stripe, DNS, ni écriture directe en base. Aucun serveur local lancé.
+- Adresse `delivered+lettre-test-20261212@resend.dev` : **CONFIRMED** (déduit de la redirection, non lu en base). Elle est dans la liste d'envoi de la lettre du mois (`lib/lettre/envoi.ts` l. 492), mais aucun envoi n'est prévu avant le 07/01/2027 (décembre parti le 03/12). Comme c'est une adresse de test Resend, un envoi par erreur n'aurait aucun effet sur la réputation ; il fausserait seulement le compte des destinataires.
+- Écritures en production faites par le parcours lui-même : 1 ligne `NewsletterSubscriber` (créée PENDING, passée CONFIRMED), 2 lignes du limiteur (`lettre-ip`, `lettre-email`, expirent seules), 1 e-mail Resend vers une adresse de test. Rien d'autre : pas de déploiement, Stripe, DNS, ni écriture directe en base. Aucun serveur local lancé.
 
-## Pour finir le test (confirmation + désinscription)
+## Suite prévue (13/12/2026, après 09:32 UTC)
 
-Il faut un accès en LECTURE à la base de production (hôte `ep-icy-moon-b1jcd6ye`, celui de l'Hyperdrive `marrant-neon` `fab86e8a`). Avec lui, avant le 19/12 09:31 UTC : clic « Confirmer mon adresse » (attendu : `/lettre?statut=confirmee&mesure=1&emplacement=article`, `lettre-confirmee`), lecture CONFIRMED, lecture du `unsubscribeToken`, bouton « Me désinscrire » de `/lettre/desinscrire?token=…` (attendu : `/lettre?statut=desinscrit`), lecture UNSUBSCRIBED. Sans cet accès, laisser l'adresse s'effacer seule le 20/12.
+Le premier e-mail est parti à 09:31:53 UTC le 12/12 : la réinscription n'enverra « déjà inscrit » qu'après **09:31:53 UTC le 13/12** (avant, le serveur répond 200 mais n'envoie rien, issue `plafond`). Prendre une marge : pas avant 09:35 UTC.
+
+1. Réinscription par le formulaire (même article, bloc du milieu, même adresse, case cochée) : attendu 200 `{"ok":true}`. Événements de test attendus : page vue, `lettre-vu`, `blog-lettre-vu`, `lettre-focus`, `lettre-envoi`, `blog-lettre-envoi` (et `blog-scroll`), à noter avec l'heure.
+2. Lecture via l'API Resend de l'e-mail « Tu reçois déjà la lettre » vers l'adresse de test : `last_event`, lien `…/lettre/desinscrire?token=…` dans le texte, en-têtes `List-Unsubscribe` présents.
+3. Ouverture du lien : page « Arrêter la lettre ? », bouton « Me désinscrire ».
+4. Clic : attendu 303 vers `/lettre?statut=desinscrit`, page « C’est fait, tu ne recevras plus la lettre. ».
+5. Contrôle : ne pas utiliser le bouton « Me désinscrire » une deuxième fois (inutile, la route est idempotente). Statut UNSUBSCRIBED déduit de la redirection ; lecture en base seulement si un accès à la vraie base de production est fourni (Anomalie 1).
+
+Si la réinscription répond autre chose que 200, ou si aucun e-mail « déjà inscrit » n'apparaît chez Resend dans les 5 minutes : s'arrêter, ne rien bricoler, documenter ; l'adresse reste CONFIRMED et devra être désinscrite avant le 07/01/2027.
 
 ## Anomalies
 
-1. **`NEON_DATABASE_URL` de la session ne pointe PAS sur la base de Marrant.** Hôte `ep-calm-recipe-b1utipvq` : 37 tables (`users`, `rte_daily`, `weather_cache`, `sms_logs`…), aucune table `NewsletterSubscriber`. La production lit `ep-icy-moon-b1jcd6ye` (Hyperdrive `marrant-neon`, lu par l'API Cloudflare). `REPLIT_DATABASE_URL` pointe sur un troisième hôte (`ep-round-wildflower-aijaq8y1`, us-east-1). Le runbook (`docs/infra/lancement-s26-runbook.md` l. 15) dit le contraire : tout script « lecture seule » lancé avec cette variable lit une autre base. À corriger dans la configuration de la session (Thomas). Seule une requête de lecture a touché cette base (liste des tables).
-2. **Aucun jeton de désinscription dans l'e-mail de confirmation.** Normal pour le RGPD (rien n'est envoyé avant confirmation), mais un test de bout en bout en production exige une lecture de la base. Pas un défaut.
-3. Mineur : 0 erreur, 0 lenteur ; POST en 729 ms.
+1. **`NEON_DATABASE_URL` de la session ne pointe PAS sur la base de Marrant.**
+   - Hôte `ep-calm-recipe-b1utipvq` (eu-central-1) : 37 tables (`users`, `rte_daily`, `weather_cache`, `sms_logs`…), aucune table `NewsletterSubscriber`.
+   - La production lit `ep-icy-moon-b1jcd6ye` (Hyperdrive `marrant-neon` `fab86e8a`, origine lue par l'API Cloudflare en lecture).
+   - `REPLIT_DATABASE_URL` pointe sur un troisième hôte (`ep-round-wildflower-aijaq8y1`, us-east-1).
+   - Le runbook (`docs/infra/lancement-s26-runbook.md` l. 15) dit le contraire (« `NEON_DATABASE_URL` = même hôte que l'Hyperdrive ») : tout script « lecture seule » lancé avec cette variable (`tableau-abonnes.ts`, exporteurs, contrôles d'infra) lit aujourd'hui une autre base, sans erreur visible si les tables portent le même nom. À corriger dans la configuration de la session (Thomas), puis à revérifier par comparaison d'hôte avec l'Hyperdrive.
+   - Seules des lectures ont touché cette base (une requête d'essai, la liste des tables, deux requêtes en échec sur la table absente).
+2. **Aucun jeton de désinscription dans l'e-mail de confirmation.** Normal (rien n'est envoyé avant confirmation), mais un test de bout en bout en production impose soit une lecture de la base, soit le détour de 24 h par « déjà inscrit ». Pas un défaut.
+3. Le bouton d'en-tête « Tout ouvrir · 1,99 €/mois » est absent de `/lettre?statut=confirmee` (capture 4). Non vérifié s'il est voulu.
+4. Mineur : 0 erreur JS ; POST d'inscription en 729 ms, confirmation en 371 ms.
