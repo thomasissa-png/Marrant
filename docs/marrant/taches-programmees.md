@@ -13,6 +13,7 @@ Règle : toute tâche programmée Marrant a son texte ici, copié mot pour mot. 
 | Marrant J+28 : bilan SEO et lettre | une fois, 23/12/2026 09:10 Paris | `trig_012sELrQNM9rU7niQVxQe68X` |
 | Marrant : carnet de janvier visible en ligne (01/01) | une fois, 01/01/2027 10:13 Paris | `trig_01KtFXWZwHizxH3TdJ6Ryhu5` |
 | Marrant : fin du test de la lettre (désinscription) | une fois, 13/12/2026 10:40 Paris | `trig_01Vica2fWbSnKobaDZY5MT63` |
+| Marrant validation du lot S52 (créée par la revue S50 ; texte dans la tâche, prompt de référence : `docs/social/revues/2026-S50.md`) | une fois, 17/12/2026 10:17 Paris | `trig_011w574BEPU3vLpncjeee6z9` |
 
 Restes trouvés le 12/12 sur d'autres sessions, hors liste ci-dessus : « Marrant : suites du bilan J+14 (samedi 14 h) » (`trig_018pwEeH7JyQ4mfssRFS87Li`, 12/12 14:00 Paris, ancienne session ; travail déjà fait le matin ; supprimée le 12/12 vers 12:20 UTC avec l'accord de Thomas, avant son déclenchement) ; « Marrant préparation mensuelle » (`trig_018HPZGK61DEf2bSnKTBXE8D`, le 20 à 08:45 Paris, session neuve, ancienne branche) : supprimée le 12/12 sur décision de Thomas.
 
