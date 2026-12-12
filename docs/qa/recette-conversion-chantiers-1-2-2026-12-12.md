@@ -178,3 +178,66 @@ Lecture visuelle faite (Read) sur les rangées 3 et focus (390), la section caf�
 - **@ux ou Thomas** : arbitrer P1-1 et P1-2 (correctifs proposés ci-dessus) avant le déploiement du chantier 2 ; répondre au [À VÉRIFIER] §4.2 avec la liste des 9 articles.
 - **@fullstack** : après arbitrage, correctif plus test unitaire ; P2-1 et P2-2 au choix.
 - Validations : [LIVE] partout sauf la simulation de placement sur 7 articles non chargés ([STATIQUE]).
+
+## Re-recette 009d5610 (corrections P1-1, P1-2, P2-1, P2-2, notes @design R1 et M1)
+
+Mêmes conditions qu'au §1. Nouveau build sous `env -i`, dont l'environnement a été revérifié par `/proc/<pid>/environ` (mêmes 16 clés factices). Postgres a été lancé directement sur le chemin monté (`/srv/pg-recette`, hors de `/tmp/claude-0`). Les **9 articles CATALOGUE éligibles** ont été reconstitués en local depuis leur HTML public (GET). Captures : `docs/qa/captures-conversion-2026-12-12-v2/` (62 PNG). Fin de session : aucun processus Next, Postgres ni faux Resend ; ports 5300, 5301 et 55432 fermés (vérifié par `curl`).
+
+Correctif au rapport du §3 : la commande `ss` est absente de ce poste. Le contrôle « aucun port en écoute » du premier passage n'avait donc rien prouvé : seul le contrôle `ps` comptait. Il est refait ici avec `curl`.
+
+### Verdict re-recette
+
+- **Chantier 1 : GO** (R1 et M1 vérifiés).
+- **Chantier 2 : NO-GO pour un seul point, P1-3 ci-dessous.** Les corrections P1-1, P2-1 et P2-2 sont conformes, et l'encart ne bouge plus sur 7 articles sur 9. En revanche, la lettre se retrouve hors de la fenêtre 45-65 % sur 6 articles sur 9, à cause d'un écart minimal compté une section de trop. Le correctif tient en une ligne.
+
+### Mesures [LIVE]
+
+| Contrôle | Attendu | Obtenu | Preuve |
+|---|---|---|---|
+| P1-1 : bloc présent sur halloween et IA | 1 bloc lettre | 1 bloc (`milieu`, `extrait-v2`) sur les deux, à 85,9 % et 82,6 % (390) | `blagues-halloween-soiree-deguisee-390-lettre-contexte.png`, `blagues-sur-l-ia-assistants-vocaux-390-lettre-contexte.png` |
+| Un seul bloc sur les 9 articles | 1 | 1 sur chacun des 9, aucune lettre du bas en plus | rendu local 390 et 1280 |
+| Hauteur avant / après envoi | aucun agrandissement | 390 : 371,6 / 371,6 px ; 768 : 227,6 / 227,6 ; 1280 : 211,6 / 211,6 (succès compact sur une colonne, `minHeight` figé) | `mot-de-depart-collegue-drole-{390,768,1280}-lettre-initial.png` et `-lettre-succes.png` |
+| Erreur d'adresse | message, focus, saisie conservée | inchangé (390 : 415,6 px) | `-lettre-erreur-adresse.png` |
+| P2-2 : formule inconnue | 400 `{code:"formule"}`, message neutre | `inconnue` et `case` : 400 `{"code":"formule"}` ; `ligne` : 200. Navigateur (réponse réelle du serveur pour une formule inconnue) : « L’envoi n’a pas abouti, et c’est de notre côté. Ce que tu as saisi reste dans le champ : réessaie dans un instant. », adresse conservée, `lettre-echec {raison: "formule"}`. Sans JavaScript : 303 vers `/lettre?statut=erreur` | `mot-de-depart-collegue-drole-390-lettre-erreur-formule.png` |
+| Preuve en base | `lettre-mensuelle-v4-ligne` | présente pour les 3 envois | `SELECT` local |
+| Mesure du bloc | inchangée | `lettre-vu`, `blog-lettre-vu`, `lettre-focus`, `lettre-echec`, `lettre-envoi`, `blog-lettre-envoi` identiques au premier passage | faux traceur |
+| R1 : écart rangée → filet | 40 ± 2 px | **40 px** pour les 4 rangées aux 3 largeurs ; marge au-dessus 32 px (café) et 24 px (autres) | mesure DOM |
+| Rangée 2 (soirées) à 390 | élément après le filet | encart `milieu-1` (« Situation offerte ce mois-ci ») | `phrases-droles-conversations-390-rangee-2-phrases-droles-pour-les-soirees.png` |
+| Rangées : premier écran, liens, nom accessible | inchangés | 0 dans le premier écran ; 4 × 200 ; « T1 T2 » | `-rangee-N-zoom.png` |
+| M1 : pastilles au repos | texte lisible | blanc sur `#2A2A2A`, **14,35:1**, 44 px (`VannesThemeNav` et module « autres thèmes ») | `vannes-theme-soirees-{390,768,1280}-pastilles-nav-repos-actif.png`, `-autres-themes-zoom.png` |
+| État actif distinct | fond, bordure, graisse | « Soirées & Apéro » : fond et bordure `#7C3AED`, graisse 600 (repos 400), `aria-current="page"`, blanc sur violet 5,7:1 | idem |
+| Module « autres thèmes » | liens 200, mesure | 3 × 200 ; `theme-suite-clic {theme: soirees, cible: boulot}` | faux traceur |
+| Console, tirets cadratins, réseau | 0 | 0 tiret cadratin sur toutes les pages. 0 erreur console, sauf la ligne « 400 (Bad Request) » provoquée exprès par le test de la formule. 0 requête hors du poste | |
+
+### Position de l'encart et de la lettre sur les 9 articles
+
+Section = fin du H2 n° k. Production : HTML public (GET). Local : rendu du serveur local. Poids : simulation **[STATIQUE]** sur le texte des sections.
+
+| Article | Encart prod | Encart local (% px 390) | Lettre locale (% px 390 / % poids) | Lettre si l'écart minimal était d'1 section [STATIQUE] |
+|---|---|---|---|---|
+| blagues-de-couple-drole | s2 | s2 (38,8 %) | s4 (72,1 % / 77,0 %) | s3 (61,6 %) |
+| blagues-de-gamer-jeux-video | s2 | s2 (40,8 %) | s4 (72,1 % / 77,6 %) | s3 (58,1 %) |
+| message-anniversaire-drole-par-situation | s2 | s2 (36,8 %) | s4 (64,2 % / 68,5 %) | s3 (56,0 %) |
+| mot-de-depart-collegue-drole | s2 | s2 (35,1 %) | s4 (67,0 % / 71,5 %) | s3 (54,0 %) |
+| premier-message-drole-appli-de-rencontre | s2 | s2 (40,5 %) | s4 (81,4 % / 85,5 %) | s3 (64,7 %) |
+| refuser-une-invitation-avec-humour | s2 | s2 (35,1 %) | s4 (64,9 % / 68,8 %) | s3 (54,9 %) |
+| voeux-drole-nouvelle-annee | s2 | s2 (28,3 %) | s4 (60,8 % / 65,1 %) | s3 (51,8 %) |
+| blagues-halloween-soiree-deguisee | **s2** | **s1** (63,1 %) | s3 (85,9 % / 88,8 %) | s2 (76,8 %) |
+| blagues-sur-l-ia-assistants-vocaux | **s2** | **s1** (68,4 %) | s2 (82,6 % / 86,6 %) | s2 (86,6 %) |
+
+### P1-3 (nouveau, bloquant pour le chantier 2) : l'écart minimal est compté une section de trop
+
+- **Constat** : `placerLettreUnique` donne la priorité à `ecart = |index lettre - index encart| ≥ 2`. Or un encart posé après la section 2 et une lettre posée après la section 3 ont déjà **une section complète entre eux** (la section 3), ce qui est exactement la règle de la spec §4.3 point 3 (« au moins une section complète entre les deux, jamais deux appels d'affilée »). Le code exige donc deux sections au lieu d'une.
+- **Effet [LIVE]** : sur 7 articles sur 9, la lettre saute de s3 (52-65 % du poids, dans la fenêtre) à s4 : 65 à 86 % du poids, soit 61 à 81 % en pixels à 390. L'hypothèse du chantier (bloc vers 55 %) tombe sur 6 articles sur 9. La lettre est vue par moins de lecteurs (seuil du chantier : ≥ 4 inscriptions pour ~160 vues).
+- **Rectificatif du premier passage** : le symptôme P1-2 (encart remonté) venait du même décompte. J'avais écrit que la règle de la spec n'avait « pas de solution ». C'est faux : avec un écart d'1 section, s3 respecte la spec, et l'encart pouvait rester en s2 sans conflit.
+- **Correctif proposé** (`apps/web/src/lib/blog-encarts.ts`, `placerLettreUnique`) : compter l'écart comme « index différent », pour qu'une section complète suffise. Par exemple, remplacer `Math.min(2, ...)` et la clé `2 - ecart` par une clé `ecart >= 1 ? 0 : 1`. Il faut aussi ajuster les attentes de `conversion-chantiers-1-2.test.tsx`, puis ajouter un test de non-régression : « encart s2, lettre s3, une section entre les deux ». Résultat attendu [STATIQUE] : la lettre en s3 dans la fenêtre sur 7 articles sur 9, l'encart identique à la production sur ces 7.
+
+### P2-3 : encart différent de la production sur halloween et IA
+
+- **Constat** : la production place l'encart en s2, parce que l'ancien `placerLettreEnPremier` l'avait fait descendre derrière la lettre en s1. En local, il revient à sa place automatique, s1 (63 et 68 %).
+- **Analyse** : c'est conforme à la spec §4.1 (« l'encart retrouve son placement automatique »), mais pas identique à la production. Il faut juste le noter dans la revue du samedi pour ces 2 pages saisonnières. Pas de correctif nécessaire.
+
+### Observations
+
+- Succès compact à 390 : le texte tient en environ 240 px dans un bloc figé à 372 px, soit environ 130 px vides sous « Mauvaise adresse ? La corriger ». C'est le prix du « sans saut » et c'est acceptable (`-390-lettre-succes.png`).
+- Rangée 2 (soirées) à 390 : la rangée, puis le filet, puis l'encart à bouton plein tiennent dans le même écran. La mise en page est la même qu'en production avant la rangée ; c'est l'exception rangée + bloc voisins de la spec §9.
