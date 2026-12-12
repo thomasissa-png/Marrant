@@ -9,7 +9,7 @@ Règle : toute tâche programmée Marrant a son texte ici, copié mot pour mot. 
 | Nom | Horaire | Id |
 |---|---|---|
 | Marrant, revue du samedi (blog, SEO, réseaux) | `CRON_TZ=Europe/Paris 5 15 * * 6` | `trig_01Xt33qPFUfGUSL3jyVUiFGr` |
-| Marrant : suites du bilan J+14 (samedi 14 h) | une fois, 12/12/2026 14:00 Paris | `trig_01RAXYUCPnsXVY6ADZ6Rxm3T` |
+| ~~Marrant : suites du bilan J+14 (samedi 14 h)~~ | avancée au 12/12 10:30 Paris à la demande de Thomas (« fais la revue de 14h exceptionnellement maintenant ») ; tâche supprimée avant son déclenchement | ~~`trig_01RAXYUCPnsXVY6ADZ6Rxm3T`~~ |
 | Marrant : carnet du mois suivant (le 15) | `CRON_TZ=Europe/Paris 43 9 15 * *` | `trig_01GsNieWmE7d5LhZxHF12Ryg` |
 | Marrant J+28 : bilan SEO et lettre | une fois, 23/12/2026 09:10 Paris | `trig_01Ji1rE1WjwiTunxa663vnan` |
 | Marrant : carnet de janvier visible en ligne (01/01) | une fois, 01/01/2027 10:13 Paris | `trig_01WeQbXLEpbQJM2cDDjxioH6` |
