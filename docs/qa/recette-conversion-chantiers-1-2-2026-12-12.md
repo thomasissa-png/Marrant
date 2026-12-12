@@ -241,3 +241,41 @@ Section = fin du H2 n° k. Production : HTML public (GET). Local : rendu du serv
 
 - Succès compact à 390 : le texte tient en environ 240 px dans un bloc figé à 372 px, soit environ 130 px vides sous « Mauvaise adresse ? La corriger ». C'est le prix du « sans saut » et c'est acceptable (`-390-lettre-succes.png`).
 - Rangée 2 (soirées) à 390 : la rangée, puis le filet, puis l'encart à bouton plein tiennent dans le même écran. La mise en page est la même qu'en production avant la rangée ; c'est l'exception rangée + bloc voisins de la spec §9.
+
+## Re-recette 789cde20 (correctif P1-3, succès centré S1)
+
+Mêmes conditions : build neuf sous `env -i`, dont l'environnement a été revérifié par `/proc/<pid>/environ` (mêmes clés factices). Postgres a été lancé sur `/srv/pg-recette` (montage hors de `/tmp/claude-0`). Les 9 articles CATALOGUE éligibles ont été reconstitués en local. Captures : `docs/qa/captures-conversion-2026-12-12-v3/` (7 PNG). Fin de session : `ps` vide (Next, Postgres, faux Resend), ports 5300, 5301 et 55432 fermés (`curl`), montage retiré.
+
+### Verdict final
+
+- **Chantier 1 : GO.**
+- **Chantier 2 : GO.** P1-3 est corrigé : la lettre est en s3, dans la fenêtre, sur les 7 articles où l'encart est en s2, et l'encart y est identique à la production. Chaque article a un seul bloc. L'état succès garde exactement la hauteur initiale, avec le message centré.
+- Aucun défaut ouvert. P2-3 (encart en s1 sur halloween et IA, conforme à la spec §4.1) reste une note pour la revue du samedi.
+
+### Positions [LIVE] (rendu local, % du corps en pixels, 390 / 1280)
+
+| Article | Encart (prod) | Encart local | Lettre locale | Blocs lettre |
+|---|---|---|---|---|
+| blagues-de-couple-drole | s2 | s2 (38,8 / 37,2 %) | **s3 (58,3 / 57,1 %)** | 1 |
+| blagues-de-gamer-jeux-video | s2 | s2 (40,8 / 37,7 %) | **s3 (55,4 / 53,9 %)** | 1 |
+| message-anniversaire-drole-par-situation | s2 | s2 (36,8 / 33,7 %) | **s3 (52,9 / 51,9 %)** | 1 |
+| mot-de-depart-collegue-drole | s2 | s2 (35,1 / 33,4 %) | **s3 (51,9 / 52,0 %)** | 1 |
+| premier-message-drole-appli-de-rencontre | s2 | s2 (40,5 / 38,1 %) | **s3 (63,4 / 62,9 %)** | 1 |
+| refuser-une-invitation-avec-humour | s2 | s2 (35,1 / 33,8 %) | **s3 (52,2 / 51,2 %)** | 1 |
+| voeux-drole-nouvelle-annee | s2 | s2 (28,3 / 27,4 %) | **s3 (48,7 / 47,4 %)** | 1 |
+| blagues-halloween-soiree-deguisee | s2 | s1 attendu (63,1 / 62,8 %) | s2 (75,0 / 76,0 %) | 1 |
+| blagues-sur-l-ia-assistants-vocaux | s2 | s1 attendu (68,4 / 67,3 %) | s2 (82,6 / 83,3 %) | 1 |
+
+- Sur les 7 articles où l'encart est en s2, la lettre est en s3, entre 47,4 et 63,4 % en pixels, et entre 51,8 et 64,7 % en poids de texte ([STATIQUE], §Re-recette 009d5610) : tout est dans la fenêtre 45-65 %.
+- Encart et lettre sont séparés par une section complète, l'encart est identique à la production, et il n'y a pas de lettre du bas en plus.
+- Halloween et IA : la première section porte 67 à 75 % du texte, donc aucune fin de H2 ne tombe dans la fenêtre. La lettre prend la fin de H2 utilisable la plus proche, comme prévu par la correction de P1-1.
+
+### État succès [LIVE] (`mot-de-depart-collegue-drole`)
+
+| Largeur | Hauteur avant envoi | Hauteur en succès | Espace au-dessus / au-dessous du message | Preuve |
+|---|---|---|---|---|
+| 390 | 371,6 px | 371,6 px | 75 / 75 px | `mot-de-depart-collegue-drole-390-lettre-initial.png`, `-390-lettre-succes.png` |
+| 768 | 227,6 px | 227,6 px | 45 / 45 px | `-768-lettre-initial.png`, `-768-lettre-succes.png` |
+| 1280 | 211,6 px | 211,6 px | 47 / 47 px | `-1280-lettre-initial.png`, `-1280-lettre-succes.png` |
+
+Aucun saut de page et message centré verticalement. Ce qui n'a pas bougé : `lettre-envoi` et `blog-lettre-envoi` partent, avec zéro tiret cadratin, zéro erreur console et zéro requête hors du poste. Le bloc en contexte (état initial, 390) se voit sur `mot-de-depart-collegue-drole-390-lettre-contexte.png` : il est placé après le filet, avant le H2 « Quel mail d’adieu drôle écrire quand c’est toi qui pars ? ». Lecture visuelle faite sur les captures succès 390 et 1280 et sur le contexte 390.
