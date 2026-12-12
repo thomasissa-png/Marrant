@@ -265,14 +265,16 @@ describe("chantier 2 : placement vers 55 %, l'encart ne bouge jamais (recette du
     expect(placerLettreUnique(sections([10, 20, 24, 8, 28, 10]), [], new Set([2])).lettreApres).toBe(3);
   });
 
-  it("une section complète au moins entre la lettre et l'encart, encart inchangé", () => {
-    // Fins : 10, 30, 50, 56, 64, 100 % : 3 (56 %) est le meilleur, l'encart en 2 le gêne, 4 (64 %) est libre.
-    expect(placerLettreUnique(sections([10, 20, 20, 6, 8, 36]), [encart(2)])).toEqual({ lettreApres: 4, encarts: [encart(2)] });
+  it("une section complète au moins entre la lettre et l'encart (fin suivante suffisante, P1-3), encart inchangé", () => {
+    // Fins : 10, 30, 50, 56, 64, 100 % ; encart en 2 : la lettre en 3 (56 %) a la section 3 entre les deux.
+    expect(placerLettreUnique(sections([10, 20, 20, 6, 8, 36]), [encart(2)])).toEqual({ lettreApres: 3, encarts: [encart(2)] });
+    // La même fin que l'encart n'est jamais retenue s'il existe une autre fin, même hors fenêtre.
+    expect(placerLettreUnique(sections([10, 20, 30, 20, 20]), [encart(2)]).lettreApres).toBe(3);
   });
 
-  it("aucune place à distance : la fin la moins collée à l'encart, jamais la même que lui ; encart intact", () => {
-    // IA : 3 H2, la 1re section porte 75 % ; l'encart est en 1, la lettre prend 2 (collée) plutôt que 1.
+  it("IA (3 H2, 1re section à 75 %) : lettre en 2, jamais sur la fin de l'encart ; seule fin = celle de l'encart : dernier recours", () => {
     expect(placerLettreUnique(depuisFins([4, 75.3, 88, 100]), [encart(1)])).toEqual({ lettreApres: 2, encarts: [encart(1)] });
+    expect(placerLettreUnique(sections([10, 50, 40]), [encart(1)])).toEqual({ lettreApres: 1, encarts: [encart(1)] });
   });
 
   // Recette §3 : fins cumulées reconstituées (encart actuel, bloc de la 1re version, encart déplacé) ; les fins
@@ -298,9 +300,21 @@ describe("chantier 2 : placement vers 55 %, l'encart ne bouge jamais (recette du
     expect(lettreApres).not.toBeNull();
     expect(finsDeH2Utilisables(s)).toContain(lettreApres);
     for (const e of encarts) expect(lettreApres).not.toBe(e.apresIndex);
-    // Écart d'au moins une section complète dès qu'une fin le permet.
-    const possible = finsDeH2Utilisables(s).some((i) => avant.every((e) => Math.abs(i - e.apresIndex) >= 2));
-    if (possible) for (const e of encarts) expect(Math.abs(lettreApres! - e.apresIndex)).toBeGreaterThanOrEqual(2);
+  });
+
+  // Re-recette du 12/12 (P1-3), non-régression : encart en s2 (inchangé), lettre en s3, dans la fenêtre 45-65 %.
+  const AVEC_ENCART_S2 = Object.keys(ARTICLES).filter((slug) => !/halloween|assistants-vocaux/.test(slug));
+  it.each(AVEC_ENCART_S2)("%s : encart en s2 inchangé, lettre en s3 dans la fenêtre", (slug) => {
+    expect(AVEC_ENCART_S2).toHaveLength(7);
+    const fins = ARTICLES[slug];
+    const s = depuisFins(fins);
+    const avant = computeEncartPlacements(slug, "CATALOGUE", s);
+    expect(avant.map((e) => e.apresIndex)).toEqual([2]);
+    const { lettreApres, encarts } = placerLettreUnique(s, avant);
+    expect(encarts).toEqual(avant);
+    expect(lettreApres).toBe(3);
+    expect(fins[3]).toBeGreaterThanOrEqual(45);
+    expect(fins[3]).toBeLessThanOrEqual(65);
   });
 });
 
@@ -396,6 +410,8 @@ describe("chantier 2 : bloc unique rendu", () => {
     // Recette P2-1 : « Regarde ta boîte mail » remplace tout le contenu du bloc (une colonne, version compacte).
     const bloc = container.querySelector<HTMLElement>("[data-lettre]")!;
     expect(within(bloc).getByText("Regarde ta boîte mail.")).toBeInTheDocument();
+    // Notes @design v2 (S1) : message centré verticalement dans la hauteur gardée.
+    expect(bloc.className).toMatch(/\bflex\b.*\bflex-col\b.*\bjustify-center\b/);
     expect(bloc.querySelector("figure, form, .md\\:grid")).toBeNull();
     expect(normal(bloc.textContent ?? "")).not.toContain(normal(LETTRE_BLOC_UNIQUE.titre));
     const texte = within(bloc).getByText((_, el) => el?.tagName === "P" && (el.textContent ?? "").includes("spams"));

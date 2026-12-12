@@ -108,8 +108,9 @@ export function finsDeH2Utilisables(sections: readonly BlogSection[]): number[] 
  * unique vers 55 % du texte (poids visible des sections, jamais le HTML ajouté au rendu comme les rangées
  * du chantier 1). L'ENCART NE BOUGE JAMAIS (il garde son placement automatique) : c'est la lettre qui
  * s'adapte. Parmi les fins de H2 utilisables, ordre de préférence :
- *  1. écart avec l'encart : au moins une section complète entre les deux, sinon une section collée,
- *     en dernier recours la même fin de section (jamais retenue s'il existe autre chose) ;
+ *  1. une section complète au moins entre l'encart et la lettre, soit une fin de H2 différente de celle de
+ *     l'encart (encart après sN, lettre après sN+1 : la section N+1 les sépare) ; la même fin seulement en
+ *     dernier recours ;
  *  2. dans la fenêtre 45 à 65 % ;
  *  3. sans rangée « suite » (`avecSuite`) ;
  *  4. après l'encart plutôt qu'avant ;
@@ -133,11 +134,13 @@ export function placerLettreUnique(
   }
   const candidats = fins.map((index) => {
     const ratio = total > 0 ? cumuls[index] / total : index / sections.length;
-    const ecart = encarts.length === 0 ? 2 : Math.min(2, ...encarts.map((e) => Math.abs(index - e.apresIndex)));
+    // Re-recette du 12/12 (P1-3) : encart après sN, lettre après sN+1 = déjà une section complète entre les deux
+    // (la section N+1) ; seule la même fin de section est écartée.
+    const ecart = encarts.length === 0 ? 1 : Math.min(...encarts.map((e) => Math.abs(index - e.apresIndex)));
     return {
       index,
       cle: [
-        2 - ecart,
+        ecart >= 1 ? 0 : 1,
         ratio >= min && ratio <= max ? 0 : 1,
         avecSuite.has(index) ? 1 : 0,
         encarts.every((e) => index > e.apresIndex) ? 0 : 1,

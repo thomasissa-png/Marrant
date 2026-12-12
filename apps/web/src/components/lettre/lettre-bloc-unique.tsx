@@ -88,7 +88,9 @@ export function LettreBlocUnique({ slug, extrait }: { slug: string; extrait: Ext
       data-blog-lettre-position={POSITION}
       data-lettre-variante={LETTRE_BLOC_UNIQUE_VARIANTE}
       data-masque-abonne=""
-      className={cn("relative my-10", BLOC_APPEL)}
+      // Notes @design v2 (S1) : en succès, hauteur de l'état initial gardée (aucun saut, spec §4.5) et message
+      // centré verticalement, sans vide en bas.
+      className={cn("relative my-10", BLOC_APPEL, etat === "succes" && "flex flex-col justify-center")}
       style={etat === "succes" && hauteur ? { minHeight: hauteur } : undefined}
     >
       {/* Recette du 12/12 (P2-1) : « Regarde ta boîte mail » remplace tout le contenu du bloc, en une colonne et
