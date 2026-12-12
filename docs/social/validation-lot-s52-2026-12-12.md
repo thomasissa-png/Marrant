@@ -50,7 +50,7 @@ La critique proposait 17 changements. 8 sont retenus ci-dessus (X4 est réglé a
 ## 4. Constats de lot
 
 1. **Point fort.** Les chutes sont au niveau : C6, V6, V7, L3, X1 et C5 sont parmi les meilleures depuis le début. La faiblesse récurrente est ailleurs, dans les phrases d'explication : 4 des 8 corrections portent sur un mécanisme mal décrit ou un compte de mots faux. Grok relit ses cartes comme ses chutes, mot par mot.
-2. **« Je » hors guillemets** (constat F de S50, troisième semaine). Les 28 contenus sont écrits à la première personne hors guillemets, alors que G3 (critère protégé) réserve le « je » aux répliques. Ce n'est pas bloquant, comme en S50 et S51 : la décision revient à Thomas, qui est le seul à pouvoir changer G3.
+2. **« Je » hors guillemets** (constat F de S50, troisième semaine). Les 28 contenus sont écrits à la première personne hors guillemets, alors que G3 (critère protégé) réserve le « je » aux répliques. Ce n'est pas bloquant, comme en S50 et S51 : la décision revient à Thomas, qui est le seul à pouvoir changer G3. **Tranché par Thomas le 12/12 : « Ok pour le je »** (référentiel v4, section 4).
 3. **Variété.** 14 contenus sur 28 commencent par « Mon » ou « Ma », dont 5 carrousels sur 7. Le Père Noël revient deux fois (C1 et C3), la route et le GPS aussi (V3 et C6), et « ma mère en cuisine » deux fois (V5 et V7, mais pas à la suite). Rien ne viole la règle des Reels, mais il faut varier davantage en S01.
 4. **Relectures de Grok.** Les 9 tours de relecture de Grok donnaient 28 contenus sur 28 à 9/10 ; la critique à l'aveugle en trouve 8 sous la barre, dont 3 fautes objectives (deux comptes de mots, une contradiction). L'autorelecture reste donc trop généreuse d'environ un point.
 5. **Référentiel.** L'en-tête du lot cite le référentiel v1. Les v2 et v3 du 12/12 ne changent aucune règle de contenu (elles ne concernent que la sécurité et les commentaires), donc le lot n'en est pas affecté. À partir de maintenant, Grok travaille sur la v3.
@@ -82,7 +82,7 @@ Deux relecteurs indépendants (@reviewer = A, @copywriter = B), sans les notes d
 ## 6. Points ouverts du lot (arbitrage de la session)
 
 1. **Son** : le lit sonore maison est conservé, comme en S51 (création propre, aucune musique de tiers). Le relevé du type de compte de chaque réseau reste attendu au rapport du 18/12.
-2. **« Je » hors guillemets** : inchangé et non bloquant ; la question est posée à Thomas (§ 4.2).
+2. **« Je » hors guillemets** : autorisé par Thomas le 12/12 (§ 4.2, référentiel v4).
 3. **Fichiers vidéo** : la version crf 17 ou la version compressée, au choix, à condition qu'elles soient identiques au rendu validé (textes, durées, cartes).
 4. **Relectures n° 1 à 9** : cette validation ne les confirme pas (§ 4.4).
 5. **Tests de la revue S50**, à appliquer pendant la semaine. T1 : musique sur les carrousels, avec une capture en preuve dès le premier. T2 : profil TikTok (bio et 3 vidéos épinglées) à partir du 14/12. La règle de déclenchement Instagram s'applique aussi.
