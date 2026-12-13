@@ -129,11 +129,11 @@ Seconde exécution (DM69), heures UTC :
 - 09:42:29.080 : clic « Envoie-moi la lettre » ; 200 `{"ok":true}` en 769 ms. Aucun nouvel e-mail : le seul e-mail « déjà inscrit » (id `01a26ec8-420c-757a-a5af-4643abc2eaf3`, 09:42:27.729, `delivered`) vient de la première exécution ; la seconde réinscription est tombée dans le délai de renvoi de 60 s (comportement voulu).
 - 09:43:19.9 : ouverture du même lien de désinscription (lu dans l'API Resend) ; page « Arrêter la lettre ? ».
 - 09:43:22.998 : clic unique « Me désinscrire » ; **303 vers `/lettre?statut=desinscrit`** en 265 ms. Deuxième clic au total sur la route, déjà passée en UNSUBSCRIBED par la première exécution vers 09:42:51 : sans effet de plus (route idempotente).
-- 09:44:13 : réouverture GET de la page d'arrivée pour la capture : bandeau « C’est fait, tu ne recevras plus la lettre. », **aucun `h1` sur la page** (Anomalie 4 ci-dessous).
+- 09:44:13 : réouverture GET de la page d'arrivée pour la capture : bandeau « C’est fait, tu ne recevras plus la lettre. », **aucun `h1` sur la page** (Anomalie 5 ci-dessous).
 - Umami : 19 événements de test le 13/12, de 09:42:22 à 09:44:14 UTC (9 de la première exécution, 10 de la seconde). À retirer de toute lecture, bilan J+28 du 23/12 compris (@data-analyst).
 - Captures de la seconde exécution : `5-reinscription-session2.png`, `6-page-desinscrire-session2.png`, `7-desinscrit-session2.png`.
 - Aucune autre écriture : ni base, ni déploiement, ni Stripe, ni DNS ; aucune clé ni aucun jeton affiché ou commité.
 
-**Anomalie 4 (nouvelle, pour @fullstack, non bloquante).** `/lettre?statut=desinscrit` n'a pas de titre `h1` (le bandeau est un `role="status"`). Sans gravité pour l'abonné ; à regarder pour l'accessibilité et le référencement de la page.
+**Anomalie 5 (nouvelle, pour @fullstack, non bloquante).** `/lettre?statut=desinscrit` n'a pas de titre `h1` (le bandeau est un `role="status"`). Sans gravité pour l'abonné ; à regarder pour l'accessibilité et le référencement de la page.
 
 **Leçon.** Une tâche programmée existait en double, dans deux sessions. Avant toute tâche qui écrit en production, vérifier qu'elle n'existe que dans une seule session.
