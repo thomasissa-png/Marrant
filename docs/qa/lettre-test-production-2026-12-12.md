@@ -4,11 +4,12 @@ Go de Thomas pour UNE inscription de test en production, rien d'autre. Suite de 
 
 ## Verdict
 
-**Le parcours d'inscription marche de bout en bout en production.** Formulaire du milieu d'un article, POST `/api/newsletter` (200), e-mail de confirmation parti par Resend et remis (`delivered`), lien de l'e-mail valide, page du bouton, clic sur « Confirmer mon adresse » (303 vers `/lettre?statut=confirmee&mesure=1&emplacement=article`, « C’est bon, c’est confirmé. »), `lettre-confirmee` parti ET enregistré dans Umami. 11 événements Umami de test au total. Zéro erreur JS.
+**Le parcours de la lettre marche de bout en bout en production, de l'inscription à la désinscription.** Formulaire du milieu d'un article, POST `/api/newsletter` (200), e-mail de confirmation remis par Resend (`delivered`), lien, bouton « Confirmer mon adresse » (303 vers `/lettre?statut=confirmee&mesure=1&emplacement=article`), `lettre-confirmee` enregistré dans Umami ; puis le 13/12, réinscription (200, e-mail « Tu reçois déjà la lettre » remis avec le lien de désinscription), bouton « Me désinscrire » (303 vers `/lettre?statut=desinscrit`). Zéro erreur JS. **État final : UNSUBSCRIBED** (déduit des réponses du serveur, non lu en base faute d'accès, Anomalie 1).
 
-**Reste à faire : la désinscription, le 13/12 après 09:32 UTC** (voir « Suite prévue »). Je n'ai pas d'accès en lecture à la base de production (Anomalie 1), et le jeton de désinscription n'est dans aucun e-mail envoyé à ce stade : l'e-mail de confirmation ne contient que le lien de confirmation (`config/textes/lettre-s21.ts` l. 198-216). On passe donc par la voie normale du site : une adresse CONFIRMED qui se réinscrit reçoit l'e-mail « déjà inscrit » avec le lien de désinscription (`lib/lettre/inscription.ts` l. 150-155), mais seulement 24 h après le dernier e-mail (`LETTRE_DEJA_INSCRIT_HEURES`, `config/lettre.ts` l. 114).
-
-Déroulé en deux temps : d'abord le parcours jusqu'à la page du bouton (09:31 à 09:32), arrêt avant le clic faute de voie de désinscription, puis clic à 09:36 sur instruction de la session principale, une fois trouvée la voie « déjà inscrit ».
+Déroulé en trois temps :
+- 12/12 09:31-09:32 : inscription jusqu'à la page du bouton ; arrêt avant le clic, faute de voie de désinscription (le jeton de désinscription n'est dans aucun e-mail à ce stade : l'e-mail de confirmation ne contient que le lien de confirmation, `config/textes/lettre-s21.ts` l. 198-216).
+- 12/12 09:36 : clic de confirmation, sur instruction de la session principale, une fois trouvée la voie normale : une adresse CONFIRMED qui se réinscrit reçoit l'e-mail « déjà inscrit » avec le lien de désinscription (`lib/lettre/inscription.ts` l. 150-155), 24 h au plus tôt après le dernier e-mail (`LETTRE_DEJA_INSCRIT_HEURES`, `config/lettre.ts` l. 114).
+- 13/12 09:42 : réinscription, e-mail « déjà inscrit », désinscription.
 
 ## Adresse de test
 
@@ -39,15 +40,17 @@ Navigateur : Chrome 131 sans interface, 1280 x 900, agent utilisateur de Chrome 
 | 09:36:08.488 | Réponse du serveur | **303 vers `/lettre?statut=confirmee&mesure=1&emplacement=article`** : `confirmerLettre` a trouvé le jeton et l'adresse n'est pas dans la liste d'exclusion (sinon pas de `mesure=1`) | [LIVE] |
 | 09:36:08 | Page d'arrivée | « C’est bon, c’est confirmé. », lien vers la vanne du jour, aperçu du dernier numéro | capture 4 |
 | 09:36:09 | Mesure | **`lettre-confirmee` `{emplacement: article}`** parti, puis enregistré dans Umami (contrôle API vers 09:36:30) | [LIVE] |
-| 13/12 après 09:32 | Désinscription | **à faire**, voir « Suite prévue » | — |
+| 13/12 09:42 | Désinscription | **faite**, voir « Désinscription du 13/12 » | — |
 
 Statuts en base : **non lus** (pas d'accès). PENDING après l'inscription : l'e-mail de confirmation ne part qu'après la création de la ligne (`lib/lettre/inscription.ts` l. 121-145), et un e-mail de confirmation (et non « déjà inscrit ») prouve que l'adresse était nouvelle. CONFIRMED après le clic : la redirection `statut=confirmee` n'est produite qu'après la mise à jour PENDING → CONFIRMED sans erreur (`confirmerLettre`, l. 196-207 ; une erreur aurait donné `statut=erreur`). [STATIQUE + déduction des réponses LIVE]
 
-Captures relues : `docs/captures/lettre-test-prod-2026-12-12/1-formulaire-rempli.png`, `2-succes.png`, `3-page-confirmer.png`, `4-confirmee.png`. Rien de tronqué ni de chevauché. Détails sans gravité : le bloc garde sa hauteur après envoi (vide d'environ 100 px sous les liens) ; sur `/lettre?statut=confirmee`, le bouton d'en-tête « Tout ouvrir · 1,99 €/mois » n'apparaît pas (présent sur `/lettre/confirmer`) : cause non recherchée (hors mission), à regarder par @fullstack si ce n'est pas voulu.
+Captures relues : `docs/captures/lettre-test-prod-2026-12-12/1-formulaire-rempli.png`, `2-succes.png`, `3-page-confirmer.png`, `4-confirmee.png`, `5-reinscription-rempli.png`, `6-reinscription-succes.png`, `7-desinscrit.png`. Rien de tronqué ni de chevauché. Détails sans gravité : le bloc garde sa hauteur après envoi (vide d'environ 100 px sous les liens) ; sur `/lettre?statut=confirmee`, le bouton d'en-tête « Tout ouvrir · 1,99 €/mois » n'apparaît pas (présent sur `/lettre/confirmer`) : cause non recherchée (hors mission), à regarder par @fullstack si ce n'est pas voulu.
 
 ## Événements Umami de test (à retirer de la lecture des chiffres)
 
-**11 événements, le 12/12/2026 de 09:31:47 à 09:36:09 UTC**, 3 visites (sessions `65faacd9…`, `26b4c36a…`, `06b04055…`), pays US, navigateur chrome, appareil laptop. Les 13/12 s'y ajouteront ceux de la désinscription (voir « Suite prévue »).
+**Total à retirer : 27 événements**, tous pays US, navigateur chrome, appareil laptop : 11 le 12/12 (ci-dessous) et 16 le 13/12 (plus bas).
+
+**12/12/2026, 11 événements de 09:31:47 à 09:36:09 UTC**, 3 visites (sessions `65faacd9…`, `26b4c36a…`, `06b04055…`).
 
 | Heure UTC | Événement | Données |
 |---|---|---|
@@ -65,22 +68,43 @@ Captures relues : `docs/captures/lettre-test-prod-2026-12-12/1-formulaire-rempli
 
 **Attention pour @data-analyst** : ce `lettre-envoi` / `blog-lettre-envoi` est le premier compté depuis un article et ce `lettre-confirmee` le premier du site depuis au moins le 09/11 (API Umami, 09/11 → 12/12 09:35 UTC : `lettre-envoi` 2 dont celui-ci et celui du quiz, `lettre-focus` 1 = celui-ci, `lettre-confirmee` 0 avant le test). Ce n'est PAS une inscription réelle : les retirer de toute lecture (bilan J+28 du 23/12 compris).
 
-## État au 12/12 09:36 UTC (provisoire)
+**13/12/2026, 16 événements de 09:42:22 à 09:42:51 UTC** (API Umami relue à 09:43), tous sur `/blog/meilleures-blagues-droles-2026` sauf les 2 derniers :
 
-- Adresse `delivered+lettre-test-20261212@resend.dev` : **CONFIRMED** (déduit de la redirection, non lu en base). Elle est dans la liste d'envoi de la lettre du mois (`lib/lettre/envoi.ts` l. 492), mais aucun envoi n'est prévu avant le 07/01/2027 (décembre parti le 03/12). Comme c'est une adresse de test Resend, un envoi par erreur n'aurait aucun effet sur la réputation ; il fausserait seulement le compte des destinataires.
-- Écritures en production faites par le parcours lui-même : 1 ligne `NewsletterSubscriber` (créée PENDING, passée CONFIRMED), 2 lignes du limiteur (`lettre-ip`, `lettre-email`, expirent seules), 1 e-mail Resend vers une adresse de test. Rien d'autre : pas de déploiement, Stripe, DNS, ni écriture directe en base. Aucun serveur local lancé.
+| Heure UTC | Événements | Sessions |
+|---|---|---|
+| 09:42:22 à 09:42:27 | page vue, `blog-scroll`, `lettre-vu`, `blog-lettre-vu`, `lettre-focus`, `lettre-envoi`, `blog-lettre-envoi` (7, ceux de mon navigateur, tous acceptés en 200) | `ea2af330…` |
+| 09:42:24 à 09:42:29 | les mêmes 7 en double, 1 à 2 s plus tard (page vue, `lettre-vu`, `blog-scroll`, `blog-lettre-vu`, `lettre-focus`, `lettre-envoi`, `blog-lettre-envoi`) | 6 sessions différentes : `368ff6a8…`, `57aa8410…`, `fab9d91c…`, `15e97f04…`, `f46c99a7…`, `24e6e21e…` |
+| 09:42:49, 09:42:51 | 2 pages vues : `/lettre/desinscrire`, `/lettre?statut=desinscrit` | `78672a57…` |
 
-## Suite prévue (13/12/2026, après 09:32 UTC)
+Les 7 doublons : mon navigateur n'a envoyé chaque événement qu'une fois. Origine non établie : soit une autre session a lancé la même réinscription au même moment (son POST serait alors tombé dans le délai de 60 s, `trop-tot` : 200 sans e-mail, ce qui colle avec un seul e-mail chez Resend), soit un double relais de mes requêtes par le proxy de sortie (adresses IP différentes, donc sessions différentes). À éclaircir par la session principale. Dans les deux cas, ce sont des événements de test à retirer. Ne pas retirer la session `5659de68…` (FR, 09:41, `jeu-de-mots-drole`) : visiteur réel.
 
-Le premier e-mail est parti à 09:31:53 UTC le 12/12 : la réinscription n'enverra « déjà inscrit » qu'après **09:31:53 UTC le 13/12** (avant, le serveur répond 200 mais n'envoie rien, issue `plafond`). Prendre une marge : pas avant 09:35 UTC.
+Sur le 13/12 également : `lettre-envoi` et `blog-lettre-envoi` comptés 2 fois chacun, `lettre-focus` 2 fois : aucun n'est réel.
 
-1. Réinscription par le formulaire (même article, bloc du milieu, même adresse, case cochée) : attendu 200 `{"ok":true}`. Événements de test attendus : page vue, `lettre-vu`, `blog-lettre-vu`, `lettre-focus`, `lettre-envoi`, `blog-lettre-envoi` (et `blog-scroll`), à noter avec l'heure.
-2. Lecture via l'API Resend de l'e-mail « Tu reçois déjà la lettre » vers l'adresse de test : `last_event`, lien `…/lettre/desinscrire?token=…` dans le texte, en-têtes `List-Unsubscribe` présents.
-3. Ouverture du lien : page « Arrêter la lettre ? », bouton « Me désinscrire ».
-4. Clic : attendu 303 vers `/lettre?statut=desinscrit`, page « C’est fait, tu ne recevras plus la lettre. ».
-5. Contrôle : ne pas utiliser le bouton « Me désinscrire » une deuxième fois (inutile, la route est idempotente). Statut UNSUBSCRIBED déduit de la redirection ; lecture en base seulement si un accès à la vraie base de production est fourni (Anomalie 1).
+## Désinscription du 13/12/2026 (heures UTC)
 
-Si la réinscription répond autre chose que 200, ou si aucun e-mail « déjà inscrit » n'apparaît chez Resend dans les 5 minutes : s'arrêter, ne rien bricoler, documenter ; l'adresse reste CONFIRMED et devra être désinscrite avant le 07/01/2027.
+Contrôle préalable [LIVE, API Resend en lecture, 09:41] : aucun envoi vers l'adresse de test depuis le 12/12 09:31:53 (journal complet jusqu'au 14/11, 47 e-mails). Personne n'avait fait la réinscription : je l'ai faite.
+
+| Heure | Étape | Résultat | Preuve |
+|---|---|---|---|
+| 09:42:20 | Ouverture de `/blog/meilleures-blagues-droles-2026` | HTTP 200, 2 blocs lettre | [LIVE] |
+| 09:42:26.938 | Réinscription par le bloc du milieu (même adresse, case cochée) | POST `/api/newsletter` | capture 5 |
+| 09:42:27.679 | Réponse du serveur | **HTTP 200 `{"ok":true}` en 690 ms** (même réponse qu'une inscription neuve : anti-fuite conforme), écran « Regarde ta boîte mail. » | capture 6 |
+| 09:42:27.729 | E-mail « déjà inscrit » chez Resend | id `01a26ec8-420c-757a-a5af-4643abc2eaf3`, objet « Tu reçois déjà la lettre », **`delivered`**, texte conforme au code, lien `https://deviens-marrant.fr/lettre/desinscrire?token=<jeton>` en pied | [LIVE, API Resend en lecture] |
+| 09:42:48 | Ouverture du lien | `/lettre/desinscrire`, bouton « Me désinscrire » présent | [LIVE] |
+| 09:42:50.675 | **Clic « Me désinscrire »** | POST `/api/newsletter/unsubscribe/<jeton>` | [LIVE] |
+| 09:42:51.143 | Réponse du serveur | **303 vers `/lettre?statut=desinscrit`** | [LIVE] |
+| 09:42:51 | Page d'arrivée | « C’est fait, tu ne recevras plus la lettre. », lien « Mauvais bouton ? Te réinscrire » | capture 7 |
+| 09:43:09 | Contrôle Resend | aucun autre envoi vers l'adresse de test après 09:42:27 | [LIVE] |
+
+0 erreur JS sur les deux étapes. Le jeton de désinscription n'est pas transmis à Umami (page vue `/lettre/desinscrire` sans paramètre).
+
+**Non vérifiable par l'API Resend** : les en-têtes `List-Unsubscribe` / `List-Unsubscribe-Post` de l'e-mail « déjà inscrit » (l'API ne renvoie pas les en-têtes). Ils sont posés par le code (`enTetesDesinscription`, `lib/lettre/inscription.ts` l. 80-85) [STATIQUE].
+
+## État final
+
+- Adresse `delivered+lettre-test-20261212@resend.dev` : **UNSUBSCRIBED** (déduit, non lu en base) : la redirection `statut=desinscrit` n'est produite que si `desinscrireLettre` a trouvé le jeton et écrit le statut sans erreur (sinon `statut=invalide` ou `statut=erreur`, `app/api/newsletter/unsubscribe/[token]/route.ts`). Elle ne recevra plus rien : l'envoi ne vise que les CONFIRMED (`lib/lettre/envoi.ts` l. 492). L'empreinte d'IP est effacée ; adresse, dates et version du consentement restent 3 ans (trace légale L4), puis effacement par l'entretien quotidien. [STATIQUE + déduction des réponses LIVE]
+- Écritures en production, toutes faites par le parcours du site : 1 ligne `NewsletterSubscriber` (PENDING le 12/12 09:31, CONFIRMED le 12/12 09:36, `confirmationSentAt` mis à jour le 13/12 09:42, UNSUBSCRIBED le 13/12 09:42), lignes du limiteur (`lettre-ip`, `lettre-email`, 2 par POST, expirent seules), 2 e-mails Resend vers l'adresse de test. Aucune écriture directe en base, pas de déploiement, Stripe ni DNS. Aucun serveur local lancé.
+- Lecture en base pour confirmer : possible dès qu'un accès à la vraie base de production est fourni (Anomalie 1) : `SELECT status, "unsubscribedAt", "ipAddress" IS NULL FROM "NewsletterSubscriber" WHERE email = 'delivered+lettre-test-20261212@resend.dev'`, attendu `UNSUBSCRIBED`, 13/12 09:42, `true`.
 
 ## Anomalies
 
@@ -91,5 +115,7 @@ Si la réinscription répond autre chose que 200, ou si aucun e-mail « déjà i
    - Le runbook (`docs/infra/lancement-s26-runbook.md` l. 15) dit le contraire (« `NEON_DATABASE_URL` = même hôte que l'Hyperdrive ») : tout script « lecture seule » lancé avec cette variable (`tableau-abonnes.ts`, exporteurs, contrôles d'infra) lit aujourd'hui une autre base, sans erreur visible si les tables portent le même nom. À corriger dans la configuration de la session (Thomas), puis à revérifier par comparaison d'hôte avec l'Hyperdrive.
    - Seules des lectures ont touché cette base (une requête d'essai, la liste des tables, deux requêtes en échec sur la table absente).
 2. **Aucun jeton de désinscription dans l'e-mail de confirmation.** Normal (rien n'est envoyé avant confirmation), mais un test de bout en bout en production impose soit une lecture de la base, soit le détour de 24 h par « déjà inscrit ». Pas un défaut.
-3. Le bouton d'en-tête « Tout ouvrir · 1,99 €/mois » est absent de `/lettre?statut=confirmee` (capture 4). Non vérifié s'il est voulu.
-4. Mineur : 0 erreur JS ; POST d'inscription en 729 ms, confirmation en 371 ms.
+3. **Doublons Umami du 13/12** (voir « Événements Umami de test ») : 7 événements reçus en double sous 6 sessions différentes ; origine non établie.
+4. **En-têtes `List-Unsubscribe` non vérifiables par l'API Resend** (elle ne les renvoie pas). Code [STATIQUE] seulement ; vérifiable sur un vrai e-mail reçu (Gmail, « Afficher l'original »).
+5. Le bouton d'en-tête « Tout ouvrir · 1,99 €/mois » est absent de `/lettre?statut=confirmee` (capture 4). Non vérifié s'il est voulu.
+6. Mineur : 0 erreur JS ; POST d'inscription en 729 ms, confirmation en 371 ms, réinscription en 690 ms, désinscription en 468 ms.
