@@ -12,14 +12,16 @@ Règle : toute tâche programmée Marrant a son texte ici, copié mot pour mot. 
 
 **Reprise du 17/12/2026 (nouvelle session, `session_012KNW64tDxSVUngyHumDhyC`, titre « DM2 »).** Les 4 tâches ci-dessous recréées à l'identique (nom, horaire, texte de ce fichier) sur cette session. Constat : depuis cette session, les ids DM69 de la passation (`trig_01GDzVusuTvZtXbr16UAZujS`, `trig_01W33pAiYnxvBnhfDaCmtakH`, `trig_012sELrQNM9rU7niQVxQe68X`, `trig_01KtFXWZwHizxH3TdJ6Ryhu5`, `trig_011w574BEPU3vLpncjeee6z9`) et la session DM69 elle-même répondent « introuvable » : impossible de les voir ou de les supprimer d'ici (à vérifier par Thomas dans l'application). `list_triggers` montrait en revanche les 4 copies du 10/12 rattachées à `session_012KNW65m1eswDNoskXtLJuJ` (« DM1 ») : revue `trig_01Xt33qPFUfGUSL3jyVUiFGr`, J+28 `trig_01Ji1rE1WjwiTunxa663vnan` et janvier `trig_01WeQbXLEpbQJM2cDDjxioH6` supprimées le 17/12 ; carnet du 15 `trig_01GsNieWmE7d5LhZxHF12Ryg` **toujours active** (suppression refusée par le mode automatique, en attente de l'accord de Thomas ; prochain déclenchement 15/01/2027, à supprimer avant).
 
-| Nom | Horaire | Id (session DM2) |
+**Reprise du 17/12/2026 au soir (session « DM3 », `session_012KNW63iLriku3pKJ91RQuC`, environnement « I1 » vérifié : `env_01UvXv6bs32qwop7hJwFXXa2`, `UMAMI_API_KEY` et `BING_WEBMASTER_API_KEY` présentes, `/api/health` en 200).** Les 4 tâches recréées à l'identique (nom, horaire, texte de ce fichier) sur DM3. Supprimées ensuite : les 4 copies DM2 (`trig_016Uujc2dzAsoNeZeymDisjU`, `trig_01CUXPzUcLuAr2Q7QtqXio7M`, `trig_01KU2EWAPh42kSq3VzJwVrtB`, `trig_01JdVrqPhWsZNstivhAcoZFk`) et la copie DM1 du carnet du 15 (`trig_01GsNieWmE7d5LhZxHF12Ryg`). Ids DM69 et `trig_011w574BEPU3vLpncjeee6z9` : « introuvable » depuis DM3 aussi (déjà supprimés ou hors de portée). `list_triggers` après nettoyage : une seule copie active par tâche Marrant, toutes sur DM3 ; seule autre trace Marrant, « fin du test de la lettre » (`trig_01PbkD1kS4e1hLqYLARDNpS8`), close (déclenchée le 13/12, désactivée).
+
+| Nom | Horaire | Id (session DM3) |
 |---|---|---|
-| Marrant, revue du samedi (blog, SEO, réseaux) | `CRON_TZ=Europe/Paris 5 15 * * 6` | `trig_016Uujc2dzAsoNeZeymDisjU` |
-| Marrant : carnet du mois suivant (le 15) | `CRON_TZ=Europe/Paris 43 9 15 * *` | `trig_01CUXPzUcLuAr2Q7QtqXio7M` |
-| Marrant J+28 : bilan SEO et lettre | une fois, 23/12/2026 09:10 Paris | `trig_01KU2EWAPh42kSq3VzJwVrtB` |
-| Marrant : carnet de janvier visible en ligne (01/01) | une fois, 01/01/2027 10:13 Paris | `trig_01JdVrqPhWsZNstivhAcoZFk` |
-| Marrant : fin du test de la lettre (désinscription) | faite le 13/12/2026 (déclenchée, close) | `trig_01Vica2fWbSnKobaDZY5MT63` |
-| Marrant contrôle des fichiers corrigés du lot S52 | désactivée le 12/12 (contrôle fait), invisible depuis DM2 | `trig_011w574BEPU3vLpncjeee6z9` |
+| Marrant, revue du samedi (blog, SEO, réseaux) | `CRON_TZ=Europe/Paris 5 15 * * 6` | `trig_01DJSVYSsLmgrBW4vc5Fc9xa` |
+| Marrant : carnet du mois suivant (le 15) | `CRON_TZ=Europe/Paris 43 9 15 * *` | `trig_01QuEjQDmYjRSvf7FxqPWV8s` |
+| Marrant J+28 : bilan SEO et lettre | une fois, 23/12/2026 09:10 Paris | `trig_01JxKxZvo5oQNgMQQMqgYAv3` |
+| Marrant : carnet de janvier visible en ligne (01/01) | une fois, 01/01/2027 10:13 Paris | `trig_011rzNF1KDqhVBBeJtZtuCWo` |
+| Marrant : fin du test de la lettre (désinscription) | faite le 13/12/2026 (déclenchée, close) | `trig_01Vica2fWbSnKobaDZY5MT63` (copie DM1 close : `trig_01PbkD1kS4e1hLqYLARDNpS8`) |
+| Marrant contrôle des fichiers corrigés du lot S52 | désactivée le 12/12 (contrôle fait), invisible depuis DM2 et DM3 | `trig_011w574BEPU3vLpncjeee6z9` |
 
 Ids DM69 du 12/12 (session `session_012PS7SqH24Ww5mFtptrmQ25`, close) : revue `trig_01GDzVusuTvZtXbr16UAZujS`, carnet du 15 `trig_01W33pAiYnxvBnhfDaCmtakH`, J+28 `trig_012sELrQNM9rU7niQVxQe68X`, janvier `trig_01KtFXWZwHizxH3TdJ6Ryhu5`.
 
@@ -91,3 +93,5 @@ Rien en ligne sur le site, ni base, ni Stripe, ni DNS sans go explicite de Thoma
 ```text
 Fin du test d'inscription à la lettre (go de Thomas du 09/12 pour ce test seulement). Relis docs/qa/lettre-test-production-2026-12-12.md. Avec @qa : réinscrire l'adresse de test delivered+lettre-test-20261212@resend.dev par le formulaire d'un article (plus de 24 h depuis le 12/12 09:31:53 UTC), lire l'e-mail « déjà inscrit » via l'API Resend (lecture), suivre le lien de désinscription et cliquer « Me désinscrire », vérifier la page de résultat. Aucune autre écriture, rien d'autre en production. Noter l'heure des événements Umami de test. Compléter le fichier QA, commit et push, CI vérifiée, une ligne de résultat à Thomas.
 ```
+
+Ids DM2 du 17/12 (session `session_012KNW64tDxSVUngyHumDhyC`, close, environnement Default), supprimés le 17/12 au soir par DM3 : revue `trig_016Uujc2dzAsoNeZeymDisjU`, carnet du 15 `trig_01CUXPzUcLuAr2Q7QtqXio7M`, J+28 `trig_01KU2EWAPh42kSq3VzJwVrtB`, janvier `trig_01JdVrqPhWsZNstivhAcoZFk`.
