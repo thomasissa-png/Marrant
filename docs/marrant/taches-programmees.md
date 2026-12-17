@@ -8,14 +8,18 @@ Règle : toute tâche programmée Marrant a son texte ici, copié mot pour mot. 
 
 **Passation du 17/12/2026 (clôture de la session « DM69 », demande de Thomas).** Les 4 tâches actives ci-dessous restent rattachées à DM69 (`session_012PS7SqH24Ww5mFtptrmQ25`), qui est close : elles ne sont PAS désactivées, pour qu'aucune échéance ne tombe dans le vide si la nouvelle session tarde. La nouvelle session doit, en premier : (1) recréer à l'identique sur elle-même revue du samedi, carnet du 15, J+28 du 23/12 et carnet de janvier du 01/01 (texte de ce fichier) ; (2) supprimer ensuite les 4 copies DM69 par leur id (sinon chaque tâche tourne deux fois, comme le test de la lettre le 13/12) ; (3) mettre à jour ce tableau (session, ids) dans le même commit. Fin du test de la lettre (13/12) : déclenchée et faite. Contrôle du 15/12 : fait (mémo de `project-context.md`). Aucun double Marrant visible dans `list_triggers` le 17/12.
 
-| Nom | Horaire | Id |
+**Reprise du 17/12/2026 (nouvelle session, `session_012KNW64tDxSVUngyHumDhyC`, titre « DM2 »).** Les 4 tâches ci-dessous recréées à l'identique (nom, horaire, texte de ce fichier) sur cette session. Constat : depuis cette session, les ids DM69 de la passation (`trig_01GDzVusuTvZtXbr16UAZujS`, `trig_01W33pAiYnxvBnhfDaCmtakH`, `trig_012sELrQNM9rU7niQVxQe68X`, `trig_01KtFXWZwHizxH3TdJ6Ryhu5`, `trig_011w574BEPU3vLpncjeee6z9`) et la session DM69 elle-même répondent « introuvable » : impossible de les voir ou de les supprimer d'ici (à vérifier par Thomas dans l'application). `list_triggers` montrait en revanche les 4 copies du 10/12 rattachées à `session_012KNW65m1eswDNoskXtLJuJ` (« DM1 ») : revue `trig_01Xt33qPFUfGUSL3jyVUiFGr`, J+28 `trig_01Ji1rE1WjwiTunxa663vnan` et janvier `trig_01WeQbXLEpbQJM2cDDjxioH6` supprimées le 17/12 ; carnet du 15 `trig_01GsNieWmE7d5LhZxHF12Ryg` **toujours active** (suppression refusée par le mode automatique, en attente de l'accord de Thomas ; prochain déclenchement 15/01/2027, à supprimer avant).
+
+| Nom | Horaire | Id (session DM2) |
 |---|---|---|
-| Marrant, revue du samedi (blog, SEO, réseaux) | `CRON_TZ=Europe/Paris 5 15 * * 6` | `trig_01GDzVusuTvZtXbr16UAZujS` |
-| Marrant : carnet du mois suivant (le 15) | `CRON_TZ=Europe/Paris 43 9 15 * *` | `trig_01W33pAiYnxvBnhfDaCmtakH` |
-| Marrant J+28 : bilan SEO et lettre | une fois, 23/12/2026 09:10 Paris | `trig_012sELrQNM9rU7niQVxQe68X` |
-| Marrant : carnet de janvier visible en ligne (01/01) | une fois, 01/01/2027 10:13 Paris | `trig_01KtFXWZwHizxH3TdJ6Ryhu5` |
+| Marrant, revue du samedi (blog, SEO, réseaux) | `CRON_TZ=Europe/Paris 5 15 * * 6` | `trig_016Uujc2dzAsoNeZeymDisjU` |
+| Marrant : carnet du mois suivant (le 15) | `CRON_TZ=Europe/Paris 43 9 15 * *` | `trig_01CUXPzUcLuAr2Q7QtqXio7M` |
+| Marrant J+28 : bilan SEO et lettre | une fois, 23/12/2026 09:10 Paris | `trig_01KU2EWAPh42kSq3VzJwVrtB` |
+| Marrant : carnet de janvier visible en ligne (01/01) | une fois, 01/01/2027 10:13 Paris | `trig_01JdVrqPhWsZNstivhAcoZFk` |
 | Marrant : fin du test de la lettre (désinscription) | faite le 13/12/2026 (déclenchée, close) | `trig_01Vica2fWbSnKobaDZY5MT63` |
-| Marrant contrôle des fichiers corrigés du lot S52 (lot validé le 12/12 à la demande de Thomas ; la tâche ne contrôle plus que les fichiers -v2, voir `docs/social/validation-lot-s52-2026-12-12.md`) | désactivée le 12/12 (contrôle fait le 12/12, § 7 de la validation) | `trig_011w574BEPU3vLpncjeee6z9` |
+| Marrant contrôle des fichiers corrigés du lot S52 | désactivée le 12/12 (contrôle fait), invisible depuis DM2 | `trig_011w574BEPU3vLpncjeee6z9` |
+
+Ids DM69 du 12/12 (session `session_012PS7SqH24Ww5mFtptrmQ25`, close) : revue `trig_01GDzVusuTvZtXbr16UAZujS`, carnet du 15 `trig_01W33pAiYnxvBnhfDaCmtakH`, J+28 `trig_012sELrQNM9rU7niQVxQe68X`, janvier `trig_01KtFXWZwHizxH3TdJ6Ryhu5`.
 
 Restes trouvés le 12/12 sur d'autres sessions, hors liste ci-dessus : « Marrant : suites du bilan J+14 (samedi 14 h) » (`trig_018pwEeH7JyQ4mfssRFS87Li`, 12/12 14:00 Paris, ancienne session ; travail déjà fait le matin ; supprimée le 12/12 vers 12:20 UTC avec l'accord de Thomas, avant son déclenchement) ; « Marrant préparation mensuelle » (`trig_018HPZGK61DEf2bSnKTBXE8D`, le 20 à 08:45 Paris, session neuve, ancienne branche) : supprimée le 12/12 sur décision de Thomas.
 
