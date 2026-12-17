@@ -6,13 +6,15 @@ Règle : toute tâche programmée Marrant a son texte ici, copié mot pour mot. 
 
 État au 12/12/2026 (session « DM69 » reprise, `session_012PS7SqH24Ww5mFtptrmQ25`) : le 12/12, `list_triggers` montrait les tâches Marrant rattachées à l'ancienne session `session_012PS7SmPwAm6PYcDjujpv8y` (ids différents de ceux du 10/12, celle du 13/12 absente). Recréées à l'identique, texte de ce fichier, sur la session courante ; anciennes copies supprimées.
 
+**Passation du 17/12/2026 (clôture de la session « DM69 », demande de Thomas).** Les 4 tâches actives ci-dessous restent rattachées à DM69 (`session_012PS7SqH24Ww5mFtptrmQ25`), qui est close : elles ne sont PAS désactivées, pour qu'aucune échéance ne tombe dans le vide si la nouvelle session tarde. La nouvelle session doit, en premier : (1) recréer à l'identique sur elle-même revue du samedi, carnet du 15, J+28 du 23/12 et carnet de janvier du 01/01 (texte de ce fichier) ; (2) supprimer ensuite les 4 copies DM69 par leur id (sinon chaque tâche tourne deux fois, comme le test de la lettre le 13/12) ; (3) mettre à jour ce tableau (session, ids) dans le même commit. Fin du test de la lettre (13/12) : déclenchée et faite. Contrôle du 15/12 : fait (mémo de `project-context.md`). Aucun double Marrant visible dans `list_triggers` le 17/12.
+
 | Nom | Horaire | Id |
 |---|---|---|
 | Marrant, revue du samedi (blog, SEO, réseaux) | `CRON_TZ=Europe/Paris 5 15 * * 6` | `trig_01GDzVusuTvZtXbr16UAZujS` |
 | Marrant : carnet du mois suivant (le 15) | `CRON_TZ=Europe/Paris 43 9 15 * *` | `trig_01W33pAiYnxvBnhfDaCmtakH` |
 | Marrant J+28 : bilan SEO et lettre | une fois, 23/12/2026 09:10 Paris | `trig_012sELrQNM9rU7niQVxQe68X` |
 | Marrant : carnet de janvier visible en ligne (01/01) | une fois, 01/01/2027 10:13 Paris | `trig_01KtFXWZwHizxH3TdJ6Ryhu5` |
-| Marrant : fin du test de la lettre (désinscription) | une fois, 13/12/2026 10:40 Paris | `trig_01Vica2fWbSnKobaDZY5MT63` |
+| Marrant : fin du test de la lettre (désinscription) | faite le 13/12/2026 (déclenchée, close) | `trig_01Vica2fWbSnKobaDZY5MT63` |
 | Marrant contrôle des fichiers corrigés du lot S52 (lot validé le 12/12 à la demande de Thomas ; la tâche ne contrôle plus que les fichiers -v2, voir `docs/social/validation-lot-s52-2026-12-12.md`) | désactivée le 12/12 (contrôle fait le 12/12, § 7 de la validation) | `trig_011w574BEPU3vLpncjeee6z9` |
 
 Restes trouvés le 12/12 sur d'autres sessions, hors liste ci-dessus : « Marrant : suites du bilan J+14 (samedi 14 h) » (`trig_018pwEeH7JyQ4mfssRFS87Li`, 12/12 14:00 Paris, ancienne session ; travail déjà fait le matin ; supprimée le 12/12 vers 12:20 UTC avec l'accord de Thomas, avant son déclenchement) ; « Marrant préparation mensuelle » (`trig_018HPZGK61DEf2bSnKTBXE8D`, le 20 à 08:45 Paris, session neuve, ancienne branche) : supprimée le 12/12 sur décision de Thomas.
