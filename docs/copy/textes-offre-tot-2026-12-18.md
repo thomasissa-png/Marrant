@@ -43,3 +43,16 @@ Comptes faits à la main, espaces et apostrophes typographiques compris (aucun o
 ## Handoff -> session principale
 - Fichier : `docs/copy/textes-offre-tot-2026-12-18.md`. Objections traitées : « c'est quoi le carnet » (étiquette), « qu'est-ce que j'ouvre » (formule alignée sur BLOC_FIN.phrase).
 - Point d'attention : textes de citation-drole fondés sur le titre seul (H2 non lisibles sur la capture).
+
+## Textes finaux après deux relectures à l'aveugle (18/12, session principale)
+
+Relecture 1 : `docs/reviews/relecture-aveugle-offre-tot-2026-12-18.md` ; relecture 2, autre instance, sans lire la 1 : `docs/reviews/relecture-aveugle-2-offre-tot-2026-12-18.md`. Les deux relecteurs retiennent les mêmes textes. Comptes vérifiés par script (Python `len`).
+
+| Élément | Article ou mois | Texte final | Car. |
+|---|---|---|---|
+| Accroche | exercices-developper-humour | Tout ouvrir et t’entraîner à faire rire pour de vrai | 52 |
+| Accroche | citation-drole | Tout ouvrir et t’entraîner à trouver tes propres répliques | 58 |
+| Aperçu | décembre 2026 (2026-12-01) | Sur le trottoir, un ami pas vu depuis des mois te serre l’épaule en repartant : « On se voit avant les fêtes, hein ? » Tu réponds quoi ? | 136 |
+
+Écartés : « … développer ton humour » (répète le titre), « … sortir / ressortir la bonne citation » (promet des citations, l'offre contient des répliques et des exercices), aperçu sans « en repartant » (perd le comique de la promesse vague).
+Apostrophe : typographique (’) dans tout le bloc, comme le corps et les H2 des articles en production ; les étalons validés de Thomas sont recopiés avec ’ à l'identique sinon.
