@@ -60,3 +60,50 @@ Aucune migration, aucune variable, aucune écriture en base : le retour arrière
 - Le bloc lit le carnet du mois en cours : à partir du 01/01, l'aperçu de janvier remplacera celui de décembre (fiche offerte `2027-01`, champ `apercu` déjà relu dans le JSON). Pages ISR : bascule à la revalidation suivante.
 - L'envoi a aussi rempli le cache incrémental R2 (`marrant-next-cache`) pour ce build : clés propres au build, sans effet sur la version servie.
 - Export de build conservé hors dépôt : `/root/preversion-offre-tot/` (journaux `build.log`, `upload.log`) ; à supprimer après bascule ou abandon.
+
+## Préversion 2 (18/12/2026, 08:38-08:46 UTC) : accroche en 18/28 sous 400 px
+
+@infrastructure. **Préversion seulement : 0 % du trafic, rien basculé.** Remplace la préversion 1 pour la bascule ; la bascule exige le go explicite de Thomas.
+
+| | |
+|---|---|
+| Préversion | `https://6c9d0821-marrant.thomas-issa.workers.dev` |
+| Version envoyée | `6c9d0821-bf44-4cd6-a065-8b0ddfe7f9e5` (build `46f5bb26` = HEAD de la branche au moment du build) |
+| En ligne (N-1) | `4c05ef7c-4ca5-4072-9f2d-31f0246f9caa` (build `789cde20`), inchangée |
+| Avant et après envoi | `wrangler deployments status` : `4c05ef7c…` à 100 % |
+
+- Diff `apps/` de `3eac2f13` (préversion 1) à `46f5bb26` : 2 fichiers, `components/blog/offre-tot.tsx` (1 ligne : `max-[399px]:text-lg` sur l'accroche) et son test. `git status` du dépôt propre avant et après.
+- Procédure identique à la préversion 1 : `git archive 46f5bb26` vers `/root/preversion-offre-tot-2/export`, `node_modules` par `cp -al` (seuls liens symboliques : `.bin`, relatifs), `.prisma` en copie réelle ; `npm run build:cf` sous `env -i` (mêmes 5 variables de build, base factice) : **BUILD OK**, 172 pages ; 0 secret de la session dans `.open-next` (6 valeurs cherchées) ; `npx opennextjs-cloudflare upload` sous `env -i` : exit 0.
+- Non fait (interdit) : `wrangler versions deploy`, `wrangler deploy`, `opennextjs-cloudflare deploy`, routes, DNS, variables, secrets, base, Stripe.
+
+### Contrôles (GET uniquement)
+
+| Page | Préversion 2 | Bloc offre-tot | Classe `max-[399px]:text-lg` | Production |
+|---|---|---|---|---|
+| `/api/health` | 200, `ok`, base `up`, `content.carnet` `ok` | | | 200, `ok`, base `up` |
+| `/blog/repondre-moqueries-avec-humour` | 200 | 1 (remplace `cta-milieu`) | sur le `<p>` de l'accroche | 200, 0 bloc |
+| `/blog/exercices-developper-humour` | 200 | 1 (remplace `cta-milieu`) | sur le `<p>` de l'accroche | 200, 0 bloc |
+| `/blog/citation-drole` | 200 | 1 (remplace `cta-milieu`) | sur le `<p>` de l'accroche | 200, 0 bloc |
+| `/blog/meilleures-blagues-droles-2026` | 200 | 0 (`cta-milieu` gardé) | absente | 200, 0 bloc |
+| `/blog/phrases-droles-conversations` | 200 | 0 (`cta-milieu` gardé) | absente | 200, 0 bloc |
+
+- Texte visible identique à la préversion 1 sur les 5 articles (0 ligne de différence) : seule la classe change. 0 tiret cadratin sur les 10 pages.
+
+### Bascule (NON exécutée : uniquement sur go explicite de Thomas)
+
+```bash
+cd /home/user/Marrant/apps/web && npx wrangler versions deploy 6c9d0821-bf44-4cd6-a065-8b0ddfe7f9e5@100% -y --message "s28 offre placee tot 3 articles 46f5bb26"
+```
+Puis `npx wrangler deployments status` (attendu : `6c9d0821…` à 100 %) et les mêmes contrôles sur `https://deviens-marrant.fr`, à consigner dans `REPLIT_ACTIONS.md`. La commande de bascule de la préversion 1 (`d6a33e1b…`) est caduque.
+
+### Retour arrière vers N-1
+
+```bash
+cd /home/user/Marrant/apps/web && npx wrangler rollback 4c05ef7c-4ca5-4072-9f2d-31f0246f9caa
+```
+Aucune migration, aucune variable, aucune écriture en base.
+
+### Copies de build
+
+- Supprimée : `/root/preversion-offre-tot/` (préversion 1, plus utile ; la version `d6a33e1b…` reste sur Cloudflare à 0 %, sans effet).
+- Gardée jusqu'à la bascule ou l'abandon : `/root/preversion-offre-tot-2/` (export, `build.log`, `upload.log`).
