@@ -3,6 +3,7 @@
  * /abonnement et dans les articles depuis le 01/12). Le fichier embarqué est la copie exacte de la
  * version validée à l'aveugle (`docs/copy/carnet-2026-12/fiches-v8.json`, 30 fiches à 10/10), passe
  * le schéma, et le garde-fou du contenu mensuel (`contenu-mensuel.ts`) repasse à `ok`.
+ * 18/12 : v9 = v8 + le seul champ `apercu` de la fiche offerte (offre placée tôt, fiches-v9-changements.md).
  */
 import crypto from "crypto";
 import fs from "fs";
@@ -11,7 +12,7 @@ import { CARNET_ACCROCHE_MAX, getCarnetExtrait, getCurrentCarnet, parseCarnets }
 import { diagnostiquer } from "@/lib/contenu-mensuel";
 
 const DATA = path.join(__dirname, "..", "..", "data", "carnet");
-const SOURCE = path.join(__dirname, "..", "..", "..", "..", "..", "docs", "copy", "carnet-2026-12", "fiches-v8.json");
+const SOURCE = path.join(__dirname, "..", "..", "..", "..", "..", "docs", "copy", "carnet-2026-12", "fiches-v9.json");
 
 const lire = (fichier: string): unknown => JSON.parse(fs.readFileSync(path.join(DATA, fichier), "utf8"));
 const sha256 = (f: string) => crypto.createHash("sha256").update(fs.readFileSync(f)).digest("hex");
@@ -21,9 +22,9 @@ const decembre = carnets.find((c) => c.mois === "2026-12")!;
 const moisPresents = carnets.map((c) => c.mois);
 
 describe("fichier 2026-12.json", () => {
-  it("octets identiques à la version validée (docs/copy/carnet-2026-12/fiches-v8.json)", () => {
+  it("octets identiques à la version validée (docs/copy/carnet-2026-12/fiches-v9.json)", () => {
     expect(sha256(path.join(DATA, "2026-12.json"))).toBe(sha256(SOURCE));
-    expect(sha256(path.join(DATA, "2026-12.json"))).toBe("b5cc36c9e70d717204ea037cdee11cb824e93d315ea44ba722e7c07058b138ca");
+    expect(sha256(path.join(DATA, "2026-12.json"))).toBe("6c82cbb89fa8cfb7cd772eefe39bb5882b955f9416a392d0e3d4072937f46e73");
   });
 
   it("passe le schéma : 30 fiches, une seule offerte (2026-12-01), accroches présentes et courtes", () => {

@@ -30,6 +30,10 @@ declare global {
 /** Longueur maximale de l'`accroche` d'une fiche (encart des articles, s21). */
 export const CARNET_ACCROCHE_MAX = 110;
 
+/** Offre placée tôt (18/12, spec offre-tot v3 §2) : longueur maximale et fin imposée de l'`apercu`. */
+export const CARNET_APERCU_MAX = 140;
+export const CARNET_APERCU_FIN = "Tu réponds quoi ?";
+
 const ficheSchema = z.object({
   id: z.string().min(1),
   titre: z.string().min(1),
@@ -51,6 +55,12 @@ const ficheSchema = z.object({
    * « {contexte}. {détail} » ; l'encart y ajoute « , et on te lance : « {onTeDit} » ».
    */
   accroche: z.string().min(1).max(CARNET_ACCROCHE_MAX).optional(),
+  /**
+   * 18/12 (offre placée tôt, spec v3 §2) : aperçu RÉDIGÉ de la fiche offerte, terminé sur
+   * « Tu réponds quoi ? », 140 caractères au plus (test Jest). Jamais coupé à l'affichage. Pas de
+   * limite dans le schéma : un aperçu non conforme écarte l'offre (`getCarnetApercu`), pas le carnet.
+   */
+  apercu: z.string().min(1).optional(),
 });
 
 const carnetSchema = z
@@ -266,4 +276,24 @@ export function getCarnetDemo(carnets?: Carnet[], now: Date = new Date()): Carne
   if (!extrait || !accroche) return null;
   const { id, titre, onTeDit } = extrait.fiche;
   return { mois: extrait.mois, fiche: { id, titre, accroche, onTeDit }, totalFiches: extrait.totalFiches };
+}
+
+/** Offre placée tôt (18/12) : fiche offerte du mois et son aperçu rédigé. */
+export interface CarnetApercu {
+  mois: string;
+  ficheId: string;
+  apercu: string;
+}
+
+/**
+ * Aperçu de la fiche offerte du mois en cours (offre placée tôt, spec v3 §2). Null si le carnet du
+ * mois n'est pas déposé, si la fiche offerte n'a pas d'`apercu`, ou s'il est non conforme (trop
+ * long, pas terminé par « Tu réponds quoi ? ») : l'article garde alors l'encart `DemoVanne`.
+ */
+export function getCarnetApercu(carnets?: Carnet[], now: Date = new Date()): CarnetApercu | null {
+  const extrait = getCarnetExtrait(carnets, now);
+  const apercu = extrait?.fiche.apercu?.trim();
+  if (!extrait || !apercu) return null;
+  if (apercu.length > CARNET_APERCU_MAX || !apercu.endsWith(CARNET_APERCU_FIN)) return null;
+  return { mois: extrait.mois, ficheId: extrait.fiche.id, apercu };
 }

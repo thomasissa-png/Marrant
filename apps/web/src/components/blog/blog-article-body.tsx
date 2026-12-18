@@ -1,6 +1,7 @@
 import { Fragment } from "react";
 import { headingId, renderMarkdownSections } from "@/components/ui/markdown-renderer";
 import { DemoVanne } from "@/components/blog/demo-vanne";
+import { OffreTot, offreTotPour } from "@/components/blog/offre-tot";
 import { SuiteThemeLigne } from "@/components/blog/suite-theme-ligne";
 import { LettreBlocUnique } from "@/components/lettre/lettre-bloc-unique";
 import { LettreInscription } from "@/components/lettre/lettre-inscription";
@@ -8,7 +9,7 @@ import { BLOC_APPEL } from "@/components/layout/gabarit";
 import { LETTRE_ARTICLE } from "@/config/textes/cta-articles-accueil";
 import { suiteTheme } from "@/config/suite-theme";
 import { computeEncartPlacements, placerLettreEnPremier, placerLettreUnique, visibleTextLength } from "@/lib/blog-encarts";
-import { getCarnetDemo } from "@/lib/carnet";
+import { getCarnetApercu, getCarnetDemo } from "@/lib/carnet";
 import { extraitDernierNumero } from "@/lib/lettre/extrait";
 import { cn } from "@/lib/utils";
 
@@ -44,6 +45,9 @@ export function BlogArticleBody({
   const sections = renderMarkdownSections(content, { shareJokes });
   // Fiche offerte du mois (ISR 1 h : le changement de mois suit à l'heure près).
   const demo = getCarnetDemo();
+  // 18/12 (offre placée tôt, config/textes/offre-tot) : sur 3 articles, l'encart du milieu porte l'offre
+  // à 1,99 €, au même emplacement. Accroche ou aperçu manquant : l'encart actuel reste.
+  const offreTot = offreTotPour(slug, getCarnetApercu());
   const poids = sections.map((s) => ({ heading: s.heading, weight: visibleTextLength(s.html) }));
   const encarts = computeEncartPlacements(slug, category, poids);
   // Chantier 1 (12/12, config/suite-theme) : rangée « suite du thème » par section, ajoutée au rendu (Markdown,
@@ -87,7 +91,8 @@ export function BlogArticleBody({
                 className={cn("my-10", BLOC_APPEL)}
               />
             )}
-            {encart && demo && <DemoVanne demo={demo} position={encart.position} parcours={encart.parcours} />}
+            {encart && offreTot && <OffreTot {...offreTot} parcours={encart.parcours} />}
+            {encart && !offreTot && demo && <DemoVanne demo={demo} position={encart.position} parcours={encart.parcours} />}
           </Fragment>
         );
       })}
