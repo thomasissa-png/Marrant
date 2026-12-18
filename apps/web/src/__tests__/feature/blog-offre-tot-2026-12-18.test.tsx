@@ -151,6 +151,11 @@ describe.each(OFFRE_TOT_SLUGS.map((slug) => [slug]))("%s : l'encart du milieu po
       APERCU_JANVIER,
       "Voir la réplique et l’exercice",
     ]);
+    // Notation @design du 18/12 : accroche en 18/28 sous 400 px (2 lignes à 360 px), 20/28 au-dessus.
+    const accroche = [...bloc.querySelectorAll("p")][1];
+    expect(accroche.className).toContain("text-xl");
+    expect(accroche.className).toContain("max-[399px]:text-lg");
+    expect(accroche.className).toContain("leading-7");
 
     const bouton = bloc.querySelector<HTMLAnchorElement>('[data-blog-cta="abonnement"]')!;
     expect(bouton.getAttribute("href")).toBe(`/abonnement?src=blog-offre-tot-${slug}`);

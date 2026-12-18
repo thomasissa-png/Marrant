@@ -80,7 +80,7 @@ export function OffreTot({ slug, accroche, apercu, parcours }: OffreTotProps) {
         <p id={etiquetteId} className="text-sm leading-5 font-medium text-text-secondary">
           {frTypo(OFFRE_TOT.etiquette)}
         </p>
-        <p className="mt-2 text-xl leading-7 font-semibold text-text-primary">{frTypo(accroche)}</p>
+        <p className="mt-2 text-xl max-[399px]:text-lg leading-7 font-semibold text-text-primary">{frTypo(accroche)}</p>
         <div className="mt-4">
           <Link
             href={buildAbonnementUrl(null, "monthly", `blog-offre-tot-${slug}`)}
