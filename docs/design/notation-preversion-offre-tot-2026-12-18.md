@@ -45,3 +45,47 @@ Verdict : **9 / 10**. Passe à 10 / 10 (« prêt pour la bascule côté design �
 
 ## Handoff -> session principale puis @fullstack
 - Fichier : `docs/design/notation-preversion-offre-tot-2026-12-18.md`. Aucune mise en ligne sans le go de Thomas, par @infrastructure, consignée dans `REPLIT_ACTIONS.md`.
+
+---
+
+## 5. Préversion 2 (18/12/2026)
+
+Auteur : @design. Base : correction `text-xl max-[399px]:text-lg` (commit 46f5bb26), captures `docs/design/captures-preversion2-offre-tot-2026-12-18/<slug>-<360|390>.png`, captures 768 et 1280 de la préversion 1 (classe sans effet au-dessus de 400 px), mesures Playwright et recette @qa fournies. Les captures 768 et 1280 sont valables par construction (seule la taille de police change sous 400 px), les mesures de la préversion 2 sont reprises telles que transmises.
+
+### 5.1 Notes par critère
+
+| Critère | Préversion 1 | Préversion 2 | Preuve |
+|---|---|---|---|
+| Emplacement | 10 | 10 | Haut du bloc à 25-33 % de l'article, dans la fenêtre 24-33 % |
+| Hiérarchie visuelle | 10 | 10 | Accroche 18 px reste au-dessus du bouton 16 px et de l'aperçu 14 px ; bouton plein dominant |
+| Distinction des autres encadrés | 10 | 10 | Bord violet 2 px, aucune barre latérale ; écart de 64 px avec l'encadré CLEF mesuré à 360, 390 et 1280 px |
+| Lisibilité 360 / 390 | 8 | 10 | Accroche sur 2 lignes en 18 px à 360 et 390 px sur les 3 articles (l'orpheline de RM-360 disparaît) ; bloc de 400 px à 360, 380 px à 390 ; aucun défilement horizontal |
+| Cible tactile et accessibilité | 9 | 10 | Bouton 48 px ; focus clavier visible (anneau #A78BFA 2 px), tabulation bouton puis lien, constaté par @qa |
+| Cohérence design system | 10 | 10 | 18/28 est la taille `text-lg` de l'échelle, aucune valeur hors système, correction d'une seule ligne |
+| Cohabitation avec l'en-tête | 9 | 10 | `src` de l'en-tête = `header` (`header.tsx`), distincte de `blog-offre-tot-<slug>` |
+| **Globale** | **9 / 10** | **10 / 10** | Aucune correction restante |
+
+### 5.2 Preuves
+
+- [x] Accroche sur 2 lignes maxi à 360 et 390 px, 3 articles (mesure Playwright, captures préversion 2).
+- [x] Écart avec l'encadré CLEF sur repondre-moqueries : 64 px mesuré sur la préversion à 360, 390 et 1280 px (au-dessus des 48 px exigés).
+- [x] Haut du bloc dans 24-33 % : 25-33 % mesuré sur la préversion 2.
+- [x] Aucun défilement horizontal (mesure Playwright aux deux largeurs).
+- [x] Focus clavier visible, tabulation bouton puis lien (@qa, `docs/qa/recette-preversion-offre-tot-2026-12-18.md`).
+- [x] Abonné masqué : test Jest 16/16, statique. Preuve par test et non par capture, jugée suffisante : la condition de rendu est binaire, sans variante visuelle abonnée à contrôler.
+- [x] Diff de corps d'article nul : diff git mesuré, aucun fichier d'article touché ; texte visible identique à la production (@qa, @infrastructure).
+- [x] `src` de l'en-tête distincte de celles du bloc.
+- [x] Texte du bloc inchangé, aucun tiret cadratin.
+
+Relecture des 6 captures (ouvertes une à une avec Read, 720 px de large pour 360, 780 px pour 390) :
+- Accroche : 2 lignes sur les 6. RM-360 « Tout ouvrir et t'entraîner à / répondre quand on te chambre » (plus de ligne orpheline), RM-390 « … à répondre / quand on te chambre », EX-360 « … à faire / rire pour de vrai », EX-390 « … à faire rire / pour de vrai », CD-360 « … à / trouver tes propres répliques », CD-390 « … à trouver / tes propres répliques ». Aucune coupe.
+- Hiérarchie : étiquette « Le carnet du mois », accroche en blanc gras, bouton violet plein sur une ligne (« Tout ouvrir · 1,99 €/mois »), réassurance sur 2 lignes centrées, filet, aperçu en gris, lien souligné violet. Même ordre sur les 6 ; le bouton est l'élément dominant.
+- Aperçu : terminé sur « Tu réponds quoi ? », non coupé ; 4 lignes à 360, 3 à 390. Détail mineur à 360 : le « Tu » reste en bout de ligne 3 avant « réponds quoi ? » (lecture correcte, pas d'orpheline d'un mot ni de coupe), non bloquant.
+- Marges : mêmes marges intérieures et mêmes marges extérieures sur les 6, cadre violet 2 px complet, bord à bord régulier, aucun débordement ni défilement horizontal visible. Le bloc est suivi d'un espace net avant le H2 ou le paragraphe (RM, EX, CD).
+- Rien de tronqué : en-tête « Tout ouvrir » visible avec le bloc, aucune capture ne coupe le contenu du cadre.
+
+Aucune correction : la réserve est levée, la note reste 10/10.
+
+### 5.3 Verdict
+
+**10/10 : prêt pour la bascule côté design.** Aucune correction restante. Mise en ligne seulement sur le go de Thomas, par @infrastructure, consignée dans `REPLIT_ACTIONS.md`.
