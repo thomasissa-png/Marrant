@@ -20,6 +20,7 @@ Règle : toute tâche programmée Marrant a son texte ici, copié mot pour mot. 
 | Marrant : carnet du mois suivant (le 15) | `CRON_TZ=Europe/Paris 43 9 15 * *` | `trig_01QuEjQDmYjRSvf7FxqPWV8s` |
 | Marrant J+28 : bilan SEO et lettre | une fois, 23/12/2026 09:10 Paris | `trig_01JxKxZvo5oQNgMQQMqgYAv3` |
 | Marrant : carnet de janvier visible en ligne (01/01) | une fois, 01/01/2027 10:13 Paris | `trig_011rzNF1KDqhVBBeJtZtuCWo` |
+| Marrant : revue humour et validation du lot S01 (24/12) | une fois, 24/12/2026 09:47 Paris (créée le 19/12, revue S51) | `trig_01QCk1VZvfx9zhFawM4U9rfE` |
 | Marrant : fin du test de la lettre (désinscription) | faite le 13/12/2026 (déclenchée, close) | `trig_01Vica2fWbSnKobaDZY5MT63` (copie DM1 close : `trig_01PbkD1kS4e1hLqYLARDNpS8`) |
 | Marrant contrôle des fichiers corrigés du lot S52 | désactivée le 12/12 (contrôle fait), invisible depuis DM2 et DM3 | `trig_011w574BEPU3vLpncjeee6z9` |
 
