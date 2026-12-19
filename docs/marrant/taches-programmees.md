@@ -23,7 +23,7 @@ Règle : toute tâche programmée Marrant a son texte ici, copié mot pour mot. 
 | Marrant : fin du test de la lettre (désinscription) | faite le 13/12/2026 (déclenchée, close) | `trig_01Vica2fWbSnKobaDZY5MT63` (copie DM1 close : `trig_01PbkD1kS4e1hLqYLARDNpS8`) |
 | Marrant contrôle des fichiers corrigés du lot S52 | désactivée le 12/12 (contrôle fait), invisible depuis DM2 et DM3 | `trig_011w574BEPU3vLpncjeee6z9` |
 
-Ids DM69 du 12/12 (session `session_012PS7SqH24Ww5mFtptrmQ25`, close) : revue `trig_01GDzVusuTvZtXbr16UAZujS`, carnet du 15 `trig_01W33pAiYnxvBnhfDaCmtakH`, J+28 `trig_012sELrQNM9rU7niQVxQe68X`, janvier `trig_01KtFXWZwHizxH3TdJ6Ryhu5`.
+Ids DM69 du 12/12 (session `session_012PS7SqH24Ww5mFtptrmQ25`, close) : revue `trig_01GDzVusuTvZtXbr16UAZujS`, carnet du 15 `trig_01W33pAiYnxvBnhfDaCmtakH`, J+28 `trig_012sELrQNM9rU7niQVxQe68X`, janvier `trig_01KtFXWZwHizxH3TdJ6Ryhu5`. **Toujours actives le 19/12 vues depuis DM69** (invisibles depuis DM2 et DM3) : la revue du samedi s'y est déclenchée le 19/12 à 15:05 en même temps que celle de DM3. Revue non faite dans DM69 (DM3 la fait) ; les 4 copies DM69 **désactivées** le 19/12 à 15:07 Paris (`enabled=false`, réversible), plus aucun double.
 
 Restes trouvés le 12/12 sur d'autres sessions, hors liste ci-dessus : « Marrant : suites du bilan J+14 (samedi 14 h) » (`trig_018pwEeH7JyQ4mfssRFS87Li`, 12/12 14:00 Paris, ancienne session ; travail déjà fait le matin ; supprimée le 12/12 vers 12:20 UTC avec l'accord de Thomas, avant son déclenchement) ; « Marrant préparation mensuelle » (`trig_018HPZGK61DEf2bSnKTBXE8D`, le 20 à 08:45 Paris, session neuve, ancienne branche) : supprimée le 12/12 sur décision de Thomas.
 
