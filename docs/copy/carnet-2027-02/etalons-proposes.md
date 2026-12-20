@@ -1,6 +1,6 @@
 # Carnet de février 2027 : étalons proposés à Thomas (P0 s8), 17/12/2026
 
-Statut : EN ATTENTE DE LA RÉPONSE DE THOMAS. Aucun brief au copywriter avant sa réponse (consigne du 17/12).
+Statut : VALIDÉS PAR THOMAS le 20/12/2026 (« ok pour les étalons février »). Production lancée le 20/12.
 
 Méthode reprise du carnet de janvier (`docs/copy/carnet-2027-01/`) : la barre est faite de répliques déjà validées, pas de répliques neuves. Pour janvier, la barre était les 3 étalons de décembre (validés par Thomas le 07/12, `docs/founder-preferences.md`) plus les carnets d'octobre à décembre. Proposition pour février : les mêmes 3, plus les 2 répliques de janvier que les critiques A et B ont notées « = » toutes les deux, à l'aveugle (`selection.md`, lot 1).
 
