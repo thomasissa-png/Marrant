@@ -41,7 +41,7 @@ Rapport du vendredi 25/12 : fichier neuf rapport-grok-2026-S52.md dans Social/, 
 Thomas : « si on peut publier tous les jours, c'est quand même mieux, parce que c'est la régularité qui fait la croissance ». Fichier neuf déposé dans le Drive `Social/` : `referentiel-exigences-v6.md`. À envoyer après le message ci-dessus ; il en remplace les points 1 et 2.
 
 ```
-Complément à la revue S51, décision de Thomas ce soir : on publie tous les jours, sur chaque réseau, parce que la régularité fait la croissance. Ça remplace les points 1 et 2 de mon message précédent. Lis referentiel-exigences-v6.md (section 11, points 1 et 7), qui remplace la v5.
+Complément à la revue S51, décision de Thomas du 19/12 au soir : on publie tous les jours, sur chaque réseau, parce que la régularité fait la croissance. Ça remplace les points 1 et 2 de mon message précédent. Lis referentiel-exigences-v6.md (section 11, points 1 et 7), qui remplace la v5.
 
 Principe : chaque créneau publie la meilleure version retenue par la revue humour à l'aveugle. Plusieurs sont des réécritures : texte exact ci-dessous. Fichier refait pas prêt à l'heure : tu publies la version d'origine du même créneau, sauf si je l'ai marquée « logique cassée ».
 
