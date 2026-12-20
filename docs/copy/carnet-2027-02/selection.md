@@ -127,3 +127,14 @@ Retenue : **F-09 n°10** (« Ils sont en vacances, mais pas leurs « pourquoi »
 Retenues : **F-01 n°12** (« Je mets mon salaire. Ça fait des années qu'on essaie de le deviner à la machine à café. »), **F-12 n°1** (« J'en vois une, énorme : à gauche, on se disputera dans un salon blanc. À droite, dans un blanc cassé. », limite selon le départage, à surveiller en relecture), **F-21 n°9** (« Quarante euros, c'est le prix de ma flemme. À ce tarif, elle est compétitive. »), **F-26 n°2** (« Qu'est-ce qu'il m'a fait, le sac ? J'ai besoin d'un motif. »). Écartées : F-01 n°9, F-12 n°8, F-15 n°9, F-24 n°4, F-26 n°4, F-27 n°10.
 
 **Total au 20/12 : 26 situations sur 30 retenues.** Vague 6 : F-13, F-15, F-24, F-27.
+
+## Vague 6 (F-13, F-15, F-24, F-27), croisée le 20/12/2026
+
+| Situation | Critique A « = » | Critique B « = » | Décision |
+|---|---|---|---|
+| F-13 fleuriste, la veille de la Saint-Valentin | 10 | 10 | **Retenue : 10** (« Donnez-m'en dix qui ne savent pas encore qu'elles vont valoir huit. »). A et B : thème proche de F-14 (Saint-Valentin le lendemain) ; la réplique porte sur le prix des roses, pas sur le partenaire, ce qui limite le doublon. Fiche neutre (« ton ou ta partenaire »). Prix 5 vers 8 euros jugé plausible par A. |
+| F-15 cagnotte du mariage | 9 | 5, 9 | **Retenue : 9** (« Je donnerai ce que je veux. Dis-moi seulement si c'est un repas assis, ça change mon envie. »). B : troisième situation d'argent entre proches du carnet, sans copie. |
+| F-24 frigo du bureau | 1, 6 | 5, 6, 7 | **Retenue : 6** (« Le pot sans nom du fond est là depuis avant moi. Je propose de le titulariser. »). |
+| F-27 vocal trop long | 6 | 6, 8 | **Retenue : 6** (« Si c'était urgent, tu aurais écrit. Si c'était grave, tu aurais appelé. J'en ai conclu que c'était long. »). A et B : décor proche de 2026-12-07 et 2027-01-23 (l'ami et son téléphone) ; la réplique y échappe. À regarder en relecture. |
+
+**Total au 20/12 : 30 situations sur 30 retenues.** Suite : mettre à jour `situations.md` (décors réécrits), puis fiches complètes et relectures à l'aveugle.
