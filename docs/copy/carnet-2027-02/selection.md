@@ -26,3 +26,72 @@ Points relevés par A à reprendre dans les vagues : quasi-copies (F-08 n°4, F-
 Retenues au départage : **F-06 n°7** (« Écrivons-le. Comme ça, le 14 au soir, l'un de nous aura un document. ») et **F-08 n°12** (« Matin et soir, d'accord. Et le midi, elle fait ce qu'elle veut, comme d'habitude. »). Écartées : F-02 n°11, F-05 n°1, F-08 n°6, F-09 n°4, F-10 n°6.
 
 **État du lot 1 : 4 situations retenues** (F-02 n°1, F-06 n°7, F-07 n°2, F-08 n°12). **À refaire : F-01, F-03, F-04** (vague 1 en cours, nouveau décor et nouvelle phrase reçue) **et F-05, F-09, F-10** (vague 2 : nouvelles candidates sur la même phrase reçue, ou phrase reçue à changer si elle n'offre pas de mot à détourner, cas de F-10).
+
+## Lot 3 (F-21 à F-30), croisé le 20/12/2026
+
+| Situation | Critique A « = » | Critique B « = » | Décision |
+|---|---|---|---|
+| F-21 footing | 7 | aucune | Départage : 7. B : thème sport et résolution déjà pris (2026-11-08, 2026-11-22, janvier). |
+| F-22 écharpe de la mère | aucune | 7, 12 | Départage : 7, 12. A : décor qui recopie 2026-12-25 (la mère tend un vêtement au départ) : décor à réécrire, phrase reçue gardée. |
+| F-23 dentiste | aucune | aucune | **Vague 2 bis** : autre phrase du dentiste (les pistes actuelles sont des blagues de dentiste connues). |
+| F-24 visioconférence | aucune | 10 | Départage : 10. A : situation incohérente (le chef figé est celui qui parle) : décor à corriger (un autre participant dit la phrase). |
+| F-25 réveil | 1, 2 | 2 | **Retenue : 2** (« Si ça me dérangeait, je te le dirais. À 6 h 31. »). |
+| F-26 rugby | aucune | 1, 12 | **Vague 2 bis.** A : aucun entraîneur ne dit de fermer les yeux, la phrase reçue porte la chute. Les deux « = » de B en dépendent. |
+| F-27 Carême | aucune | 7 | Départage : 7 (verset vérifié par A : Matthieu 6, 16-18 ; dates : Cendres le 10/02/2027, Pâques le 28/03/2027). A : recoupe 2026-11-03 (arrêter le sucre). |
+| F-28 loyer | aucune | 1 | Départage : 1. |
+| F-29 retard au pointage | 11 | 11 | **Retenue : 11** (« Demain, neuf heures huit. Tu verras la différence à l'œil nu. »). Décor à changer (retard du matin déjà en 2026-11-18 et 2026-11-19) ; la réplique n'en dépend pas. |
+| F-30 coiffeur | 11 | 2, 7 | Départage : 2, 7, 11 (une seule retenue). |
+
+Bilan lot 3 : 2 retenues d'office (F-25, F-29), 9 candidates au départage (7 situations), F-23 et F-26 à refaire. Doublons à écarter : F-25 n°12 et F-28 n°12 (même réplique, proches de 2026-10-15) ; fromage récurrent (F-21 n°11, F-28 n°11, après la raclette de 2026-11-07).
+
+### Départage du lot 3 (@social, à l'aveugle, `departage-lot3.md`)
+
+Retenues : **F-22 n°12** (« Tu as vu la météo ? Moi, j'ai vu ton regard sur mon cou. C'est bien plus précis. », décor à réécrire), **F-28 n°1** (« Je te l'ai envoyé par la pensée. Dis-moi si tu l'as reçu. »), **F-30 n°7** (« Vous ne connaissez pas mon prénom, mais vous connaissez l'arrière de ma tête. Alors oui, comme d'habitude. »). Écartées : F-21 n°7, F-22 n°7, F-24 n°10, F-27 n°7, F-30 n°2 et n°11.
+
+**État du lot 3 : 5 situations retenues** (F-22, F-25, F-28, F-29, F-30). **À refaire en vague 3 : F-21, F-23, F-24, F-26, F-27.** Décors à réécrire sans toucher la réplique : F-22, F-29.
+
+**Total au 20/12 : 9 situations sur 30 retenues** (F-02, F-06, F-07, F-08, F-22, F-25, F-28, F-29, F-30). En relecture : lot 2 (F-11 à F-20) et vague 1 (F-01, F-03, F-04). En écriture : vague 2 (F-05, F-09, F-10).
+
+## Lot 2 (F-11 à F-20) et vague 1 (F-01, F-03, F-04), croisés le 20/12/2026
+
+| Situation | Critique A « = » | Critique B « = » | Décision |
+|---|---|---|---|
+| F-11 en copie | 8 | 8 | **Retenue : 8** (« Je préfère. L'original, c'est celui à qui on donne du travail. »). |
+| F-12 coiffeur du partenaire | aucune | 5 | **Vague 4** : la phrase « Dis-moi franchement… » recopie 2026-12-26 (A). |
+| F-13 sac à dix centimes | aucune | 1, 2 | **Vague 4** : situation mal posée (B : la caissière qui tient un cadeau emballé, phrase peu détournable). |
+| F-14 surprise | 1 | 3, 10 | Départage : 1, 3, 10. Décor à corriger : le 14/02/2027 est un dimanche (pas « au retour du travail »). |
+| F-15 Saint-Valentin commerciale | aucune | 2 | Départage : 2. |
+| F-16 changements d'organisation | aucune | 2 | Départage : 2. |
+| F-17 pression des pneus | 4 | 9 | Départage : 4, 9. |
+| F-18 petite planche | aucune | 4, 10 | Départage : 4, 10. |
+| F-19 verglas | aucune | 1 | Départage : 1. |
+| F-20 papiers des impôts | 5 | 5 | **Retenue : 5** (« J'ai retrouvé la facture de la perceuse. La perceuse, non. On ne peut pas tout retrouver. »). Décor à retoucher : pas de rappel fiscal en février (déclaration en avril) ; la réplique n'en dépend pas. |
+| F-01 notes de frais (vague 1) | aucune | 3, 6 | **Vague 4, sujet à changer** : 2e passage, la phrase reçue ne tient pas (« février n'a que 28 jours, donc… »), pour A et B. |
+| F-03 quiz du bar (vague 1) | 1 | 1, 2 | **Retenue : 1** (« Je suis cultivé comme mon balcon : trois pots, dont deux morts. »). Décor : « On n'est que trois pour le quiz… ». |
+| F-04 soldes (vague 1) | 3 | 3 | **Retenue : 3** (« À deux, on aurait économisé six cents euros. Je n'aurais pas pu me le permettre. »). Décor : les soldes d'hiver 2027 finissent le mardi 2 février (economie.gouv.fr) ; « mardi, dernier jour des soldes » ou retirer le jour. |
+
+Bilan : 4 retenues d'office (F-03, F-04, F-11, F-20), 10 candidates au départage (6 situations), F-01, F-12, F-13 en vague 4. Doublon de mécanique à surveiller : F-01 n°8 et F-20 n°5 (tickets gardés, objet perdu).
+
+**Total au 20/12 : 13 situations sur 30 retenues** (F-02, F-03, F-04, F-06, F-07, F-08, F-11, F-20, F-22, F-25, F-28, F-29, F-30).
+
+## Vague 2 (F-05, F-09, F-10), croisée le 20/12/2026
+
+| Situation | Critique A « = » | Critique B « = » | Décision |
+|---|---|---|---|
+| F-05 la bise | 4 | 4 | **Retenue : 4** (« Contagieux ? Prête-m'en un peu. Il y a des bises que j'évite depuis des années. »). B : « = » de justesse, risque de déjà-entendu ; la bise est aussi le thème de l'étalon 2 (décembre), réplique différente. |
+| F-09 enfants en vacances | 4 | 10 | Départage : 4, 10. |
+| F-10 une heure de jour gagnée | 6 | 4 | Départage : 4 (sans « Tu as de ces nouvelles », on vouvoie l'inconnu), 6. Fait vérifié par A (environ 1 h 35 gagnée à Paris entre Noël et le 10/02). Décor : retirer le sac de courses (rappelle 2026-12-16). |
+
+**Total au 20/12 : 14 situations sur 30 retenues.**
+
+### Départage du lot 2 (@social, à l'aveugle, `departage-lot2.md`)
+
+Retenues : **F-14 n°3** (« Je l'ai sentie dès le palier. Laisse-moi quarante secondes pour fabriquer l'air étonné. », décor à corriger : dimanche), **F-17 n°4** (« Je les ai pressés au pouce, comme tes melons. Ils ont l'air bons. »), **F-18 n°10** (« Petite, d'accord. Je la fais très près du sol. »). Écartées : F-14 n°1 et n°10, F-15 n°2, F-16 n°2 (quasi-copie de 2026-11-17), F-17 n°9, F-18 n°4, F-19 n°1.
+
+**Total au 20/12 : 17 situations sur 30 retenues.** À refaire : F-15, F-16, F-19 (vague 5) ; en écriture : F-01, F-12, F-13 (vague 4), F-21, F-23, F-24, F-26, F-27 (vague 3) ; au départage : F-09, F-10.
+
+### Départage de la vague 2 (@social, à l'aveugle, `departage-vague2.md`)
+
+Retenue : **F-09 n°10** (« Ils sont en vacances, mais pas leurs « pourquoi ». J'ai préparé trois « parce que », il m'en faudrait cinquante. »). Écartées : F-09 n°4 (« peux / veux » déjà entendu), F-10 n°4 et n°6 (plus jolies que drôles). F-10 repart en vague 5 (3e passage).
+
+**Total au 20/12 : 18 situations sur 30 retenues.**
