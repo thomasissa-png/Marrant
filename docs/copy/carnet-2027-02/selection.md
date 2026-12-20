@@ -95,3 +95,35 @@ Retenues : **F-14 n°3** (« Je l'ai sentie dès le palier. Laisse-moi quarante 
 Retenue : **F-09 n°10** (« Ils sont en vacances, mais pas leurs « pourquoi ». J'ai préparé trois « parce que », il m'en faudrait cinquante. »). Écartées : F-09 n°4 (« peux / veux » déjà entendu), F-10 n°4 et n°6 (plus jolies que drôles). F-10 repart en vague 5 (3e passage).
 
 **Total au 20/12 : 18 situations sur 30 retenues.**
+
+## Vague 3 (F-21, F-23, F-24, F-26, F-27), croisée le 20/12/2026
+
+| Situation | Critique A « = » | Critique B « = » | Décision |
+|---|---|---|---|
+| F-21 assurance | 9 | aucune | Départage : 9. B : phrase sans mot à détourner. |
+| F-23 dentiste | 2 | 2 | **Retenue : 2** (« Vous pouvez dater l'usure ? Je voudrais savoir si c'est l'arrivée de mon manager ou la réorganisation. »). Décor : le dentiste retire le miroir avant que tu répondes. |
+| F-24 visio | 4 | aucune | Départage : 4 (forme proposée par A : « Moi, c'est surtout moi que je vois »). A : décor proche de 2026-11-20. |
+| F-26 rugby | 2, 4 | 5 | Départage : 2, 4. La n°5 (« mettre le chef en copie ») est écartée : « en copie » est le mot de F-11, déjà retenue. Décor : tutoiement de l'entraîneur. |
+| F-27 Carême | 10 | aucune | Départage : 10. Décor : brunch à 11 h. B : sujet religieux sensible. |
+
+**Total au 20/12 : 19 situations sur 30 retenues.**
+
+## Vagues 4 (F-01, F-12, F-13) et 5 (F-10, F-15, F-16, F-19), croisées le 20/12/2026
+
+| Situation | Critique A « = » | Critique B « = » | Décision |
+|---|---|---|---|
+| F-01 mot de passe expiré | aucune | 9, 12 | Départage : 9, 12. A : phrase qui ramène aux blagues connues de mot de passe. |
+| F-12 deux blancs | aucune | 1, 8 | Départage : 1, 8. |
+| F-13 avocat à point | aucune | aucune | **Vague 6** (3e passage) : nouveau décor et nouvelle phrase. A : le « demain » du 13/02 est la Saint-Valentin, jamais exploité. |
+| F-10 clair à six heures | 12 | 12 | **Retenue : 12** (« On y voit si clair que je peux vous annoncer une chose : le feu est vert depuis un moment. »). A et B : situation proche de 2026-10-01 (inconnu, remarque météo), la réplique y échappe par le lieu. |
+| F-15 pyjama et pizza | aucune | 9 | Départage : 9. A : préciser si celui qui répond est seul ou en couple. |
+| F-16 réorganisation | 8 | 1, 7, 8 | **Retenue : 8** (« Aucun risque. Depuis la dernière, il ne me reste plus personne à qui le répéter. »). |
+| F-19 verglas, la femme tombée trois fois | 2 | 2 | **Retenue : 2** (« Trois fois au même endroit ? Si oui, je l'évite. Si non, je rentre. »). La réplique porte sur celui qui répond, pas sur la femme blessée. |
+
+**Total au 20/12 : 22 situations sur 30 retenues.** Au départage : F-01, F-12, F-15, F-21, F-24, F-26, F-27. À refaire : F-13.
+
+### Départage des vagues 3 à 5 (@social, à l'aveugle, `departage-vagues3-5.md`)
+
+Retenues : **F-01 n°12** (« Je mets mon salaire. Ça fait des années qu'on essaie de le deviner à la machine à café. »), **F-12 n°1** (« J'en vois une, énorme : à gauche, on se disputera dans un salon blanc. À droite, dans un blanc cassé. », limite selon le départage, à surveiller en relecture), **F-21 n°9** (« Quarante euros, c'est le prix de ma flemme. À ce tarif, elle est compétitive. »), **F-26 n°2** (« Qu'est-ce qu'il m'a fait, le sac ? J'ai besoin d'un motif. »). Écartées : F-01 n°9, F-12 n°8, F-15 n°9, F-24 n°4, F-26 n°4, F-27 n°10.
+
+**Total au 20/12 : 26 situations sur 30 retenues.** Vague 6 : F-13, F-15, F-24, F-27.

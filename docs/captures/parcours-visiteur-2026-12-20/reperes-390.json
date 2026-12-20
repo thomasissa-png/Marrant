@@ -1,0 +1,603 @@
+{
+ "meilleures-blagues": {
+  "url": "/blog/meilleures-blagues-droles-2026",
+  "hauteurPx": 15780,
+  "ecrans": 18.7,
+  "marks": [
+   {
+    "lab": "H1",
+    "txt": "50 blagues drôles à ressortir en 2026",
+    "pct": 1
+   },
+   {
+    "lab": "H2",
+    "txt": "Quelles blagues sortir en soirée ? (celles qui marchent à partir de 22",
+    "pct": 8
+   },
+   {
+    "lab": "H2",
+    "txt": "Quelles blagues au bureau ? (le lundi matin est un sport de combat)",
+    "pct": 23
+   },
+   {
+    "lab": "H2",
+    "txt": "Comment faire rire en date ? (détendre un moment gênant)",
+    "pct": 34
+   },
+   {
+    "lab": "H2",
+    "txt": "Les vannes en famille (niveau expert)",
+    "pct": 42
+   },
+   {
+    "lab": "H2",
+    "txt": "Les vannes entre potes (le labo d’essai)",
+    "pct": 48
+   },
+   {
+    "lab": "H2",
+    "txt": "Les vannes WhatsApp / réseaux",
+    "pct": 56
+   },
+   {
+    "lab": "H2",
+    "txt": "Les pépites inclassables",
+    "pct": 61
+   },
+   {
+    "lab": "H2",
+    "txt": "Comment bien raconter une blague drôle ?",
+    "pct": 69
+   },
+   {
+    "lab": "H2",
+    "txt": "À lire ensuite",
+    "pct": 84
+   },
+   {
+    "lab": "H2",
+    "txt": "Questions fréquentes",
+    "pct": 87
+   },
+   {
+    "lab": "CTA",
+    "txt": "SITUATION OFFERTE CE MOIS-⁠CI Sur le trottoir, un ami que tu n’as pas",
+    "pct": 32
+   },
+   {
+    "lab": "CTA",
+    "txt": "La vanne dans ta bouche, pas dans ton téléphone Premium ouvre le cata",
+    "pct": 80
+   },
+   {
+    "lab": "FORM",
+    "txt": "Une situation, trois répliques, chaque mois Gratuite, par e-⁠mail, av",
+    "pct": 20
+   },
+   {
+    "lab": "FORM",
+    "txt": "Site web Ton adresse e-mail Oui, je veux recevoir la lettre de Deviens",
+    "pct": 21
+   },
+   {
+    "lab": "FORM",
+    "txt": "Une situation, trois répliques, chaque mois Gratuite, par e-⁠mail, av",
+    "pct": 77
+   },
+   {
+    "lab": "FORM",
+    "txt": "Site web Ton adresse e-mail Oui, je veux recevoir la lettre de Deviens",
+    "pct": 78
+   },
+   {
+    "lab": "ABO",
+    "txt": "Tout ouvrir",
+    "pct": 0
+   },
+   {
+    "lab": "ABO",
+    "txt": "Tout ouvrir · 1,99 €/mois",
+    "pct": 81
+   },
+   {
+    "lab": "ABO",
+    "txt": "Nos offres",
+    "pct": 97
+   },
+   {
+    "lab": "CARNET",
+    "txt": "Carnet",
+    "pct": 0
+   },
+   {
+    "lab": "CARNET",
+    "txt": "Voir la réplique",
+    "pct": 34
+   }
+  ]
+ },
+ "phrases-droles": {
+  "url": "/blog/phrases-droles-conversations",
+  "hauteurPx": 14562,
+  "ecrans": 17.3,
+  "marks": [
+   {
+    "lab": "H1",
+    "txt": "Phrases drôles : 30 répliques à ressortir au bon moment",
+    "pct": 2
+   },
+   {
+    "lab": "H2",
+    "txt": "Phrases drôles pour la machine à café (le stand-up du bureau)",
+    "pct": 7
+   },
+   {
+    "lab": "H2",
+    "txt": "Phrases drôles pour les soirées",
+    "pct": 20
+   },
+   {
+    "lab": "H2",
+    "txt": "Phrases drôles pour un date",
+    "pct": 34
+   },
+   {
+    "lab": "H2",
+    "txt": "Phrases drôles pour se reconstruire socialement",
+    "pct": 43
+   },
+   {
+    "lab": "H2",
+    "txt": "Phrases drôles par WhatsApp et SMS",
+    "pct": 50
+   },
+   {
+    "lab": "H2",
+    "txt": "Phrases drôles pour les réunions",
+    "pct": 57
+   },
+   {
+    "lab": "H2",
+    "txt": "L’art de la phrase drôle : pourquoi certaines marchent",
+    "pct": 62
+   },
+   {
+    "lab": "H2",
+    "txt": "Mémorise 5, pas 30",
+    "pct": 69
+   },
+   {
+    "lab": "H2",
+    "txt": "À lire ensuite",
+    "pct": 82
+   },
+   {
+    "lab": "H2",
+    "txt": "Questions fréquentes",
+    "pct": 85
+   },
+   {
+    "lab": "CTA",
+    "txt": "SITUATION OFFERTE CE MOIS-⁠CI Sur le trottoir, un ami que tu n’as pas",
+    "pct": 31
+   },
+   {
+    "lab": "CTA",
+    "txt": "Ces techniques, rode-⁠les avant la prochaine pique Premium ouvre le c",
+    "pct": 77
+   },
+   {
+    "lab": "FORM",
+    "txt": "Une situation, trois répliques, chaque mois Gratuite, par e-⁠mail, av",
+    "pct": 17
+   },
+   {
+    "lab": "FORM",
+    "txt": "Site web Ton adresse e-mail Oui, je veux recevoir la lettre de Deviens",
+    "pct": 18
+   },
+   {
+    "lab": "FORM",
+    "txt": "Une situation, trois répliques, chaque mois Gratuite, par e-⁠mail, av",
+    "pct": 73
+   },
+   {
+    "lab": "FORM",
+    "txt": "Site web Ton adresse e-mail Oui, je veux recevoir la lettre de Deviens",
+    "pct": 74
+   },
+   {
+    "lab": "ABO",
+    "txt": "Tout ouvrir",
+    "pct": 0
+   },
+   {
+    "lab": "ABO",
+    "txt": "Tout ouvrir · 1,99 €/mois",
+    "pct": 78
+   },
+   {
+    "lab": "ABO",
+    "txt": "Nos offres",
+    "pct": 96
+   },
+   {
+    "lab": "CARNET",
+    "txt": "Carnet",
+    "pct": 0
+   },
+   {
+    "lab": "CARNET",
+    "txt": "Voir la réplique",
+    "pct": 33
+   }
+  ]
+ },
+ "exercices": {
+  "url": "/blog/exercices-developper-humour",
+  "hauteurPx": 9765,
+  "ecrans": 11.6,
+  "marks": [
+   {
+    "lab": "H1",
+    "txt": "10 exercices pour développer ton humour",
+    "pct": 2
+   },
+   {
+    "lab": "H2",
+    "txt": "Niveau débutant (5 min/jour)",
+    "pct": 9
+   },
+   {
+    "lab": "H2",
+    "txt": "Niveau intermédiaire (10 min/jour)",
+    "pct": 28
+   },
+   {
+    "lab": "H2",
+    "txt": "Niveau avancé (15-20 min/jour)",
+    "pct": 49
+   },
+   {
+    "lab": "H2",
+    "txt": "Le plan de progression",
+    "pct": 59
+   },
+   {
+    "lab": "H2",
+    "txt": "À lire ensuite",
+    "pct": 71
+   },
+   {
+    "lab": "H2",
+    "txt": "Questions fréquentes",
+    "pct": 80
+   },
+   {
+    "lab": "CTA",
+    "txt": "Le carnet du mois Tout ouvrir et t’entraîner à faire rire pour de vra",
+    "pct": 24
+   },
+   {
+    "lab": "CTA",
+    "txt": "Ces techniques, rode-⁠les avant la prochaine pique Premium ouvre le c",
+    "pct": 65
+   },
+   {
+    "lab": "FORM",
+    "txt": "Une situation, trois répliques, chaque mois Gratuite, par e-⁠mail, av",
+    "pct": 76
+   },
+   {
+    "lab": "FORM",
+    "txt": "Site web Ton adresse e-mail Oui, je veux recevoir la lettre de Deviens",
+    "pct": 76
+   },
+   {
+    "lab": "ABO",
+    "txt": "Tout ouvrir",
+    "pct": 0
+   },
+   {
+    "lab": "ABO",
+    "txt": "Tout ouvrir · 1,99 €/mois",
+    "pct": 25
+   },
+   {
+    "lab": "ABO",
+    "txt": "Tout ouvrir · 1,99 €/mois",
+    "pct": 66
+   },
+   {
+    "lab": "ABO",
+    "txt": "Nos offres",
+    "pct": 95
+   },
+   {
+    "lab": "CARNET",
+    "txt": "Carnet",
+    "pct": 1
+   },
+   {
+    "lab": "CARNET",
+    "txt": "Voir la réplique et l’exercice",
+    "pct": 27
+   }
+  ]
+ },
+ "accueil": {
+  "url": "/",
+  "hauteurPx": 8336,
+  "ecrans": 9.9,
+  "marks": [
+   {
+    "lab": "H1",
+    "txt": "Tu parles et personne rit. On va arranger ça.",
+    "pct": 2
+   },
+   {
+    "lab": "H2",
+    "txt": "Ton contenu du jour",
+    "pct": 9
+   },
+   {
+    "lab": "H2",
+    "txt": "Trois outils pour arrêter de rire par politesse",
+    "pct": 20
+   },
+   {
+    "lab": "H2",
+    "txt": "Tu te reconnais ?",
+    "pct": 37
+   },
+   {
+    "lab": "H2",
+    "txt": "Derniers articles",
+    "pct": 51
+   },
+   {
+    "lab": "H2",
+    "txt": "Et si ton « j’aurais dû dire » devenait un « j’ai dit » ?",
+    "pct": 55
+   },
+   {
+    "lab": "H2",
+    "txt": "Questions fréquentes",
+    "pct": 61
+   },
+   {
+    "lab": "H2",
+    "txt": "Une situation, trois répliques, chaque mois",
+    "pct": 68
+   },
+   {
+    "lab": "H2",
+    "txt": "Prochainement",
+    "pct": 71
+   },
+   {
+    "lab": "ABO",
+    "txt": "Tout ouvrir",
+    "pct": 0
+   },
+   {
+    "lab": "ABO",
+    "txt": "Tout ouvrir · 1,99 €/mois",
+    "pct": 58
+   },
+   {
+    "lab": "ABO",
+    "txt": "Nos offres",
+    "pct": 94
+   },
+   {
+    "lab": "CARNET",
+    "txt": "Carnet",
+    "pct": 1
+   }
+  ]
+ },
+ "vannes": {
+  "url": "/vannes",
+  "hauteurPx": 6179,
+  "ecrans": 7.3,
+  "marks": [
+   {
+    "lab": "H1",
+    "txt": "Vannes drôles à ressortir ce soir, pas trois jours plus tard",
+    "pct": 2
+   },
+   {
+    "lab": "H2",
+    "txt": "Encore des vannes à ressortir",
+    "pct": 55
+   },
+   {
+    "lab": "H2",
+    "txt": "Questions fréquentes",
+    "pct": 60
+   },
+   {
+    "lab": "H2",
+    "txt": "Pourquoi ces vannes sont différentes",
+    "pct": 65
+   },
+   {
+    "lab": "H2",
+    "txt": "La suite, si tu as pris goût",
+    "pct": 75
+   },
+   {
+    "lab": "ABO",
+    "txt": "Tout ouvrir",
+    "pct": 0
+   },
+   {
+    "lab": "ABO",
+    "txt": "Ouvrir la suite des vannes · 1,99 €/mois",
+    "pct": 56
+   },
+   {
+    "lab": "ABO",
+    "txt": "Nos offres",
+    "pct": 92
+   },
+   {
+    "lab": "CARNET",
+    "txt": "Carnet",
+    "pct": 1
+   }
+  ]
+ },
+ "theme-soirees": {
+  "url": "/vannes/theme/soirees",
+  "hauteurPx": 2683,
+  "ecrans": 3.2,
+  "marks": [
+   {
+    "lab": "H1",
+    "txt": "Blagues de soirée à sortir entre potes",
+    "pct": 7
+   },
+   {
+    "lab": "ABO",
+    "txt": "Tout ouvrir",
+    "pct": 0
+   },
+   {
+    "lab": "ABO",
+    "txt": "Nos offres",
+    "pct": 80
+   },
+   {
+    "lab": "CARNET",
+    "txt": "Carnet",
+    "pct": 2
+   }
+  ]
+ },
+ "fiche-vanne": {
+  "url": "/vannes/mon-prof-a-cru-que-mon-devoir-etait-ecrit-par-une-ia-cs14jkafa2",
+  "hauteurPx": 2846,
+  "ecrans": 3.4,
+  "marks": [
+   {
+    "lab": "H1",
+    "txt": "Mon prof a cru que mon devoir était écrit par une IA.",
+    "pct": 7
+   },
+   {
+    "lab": "H2",
+    "txt": "Pourquoi ça marche : L’excuse qui blesse",
+    "pct": 21
+   },
+   {
+    "lab": "H2",
+    "txt": "Comment la ressortir",
+    "pct": 30
+   },
+   {
+    "lab": "H2",
+    "txt": "Demain, c’est peut-⁠être la tienne qu’on répète",
+    "pct": 36
+   },
+   {
+    "lab": "H2",
+    "txt": "Dans la même catégorie",
+    "pct": 47
+   },
+   {
+    "lab": "ABO",
+    "txt": "Tout ouvrir",
+    "pct": 0
+   },
+   {
+    "lab": "ABO",
+    "txt": "Écrire la mienne · 1,99 €/mois",
+    "pct": 39
+   },
+   {
+    "lab": "ABO",
+    "txt": "Nos offres",
+    "pct": 82
+   },
+   {
+    "lab": "CARNET",
+    "txt": "Carnet",
+    "pct": 2
+   }
+  ]
+ },
+ "abonnement": {
+  "url": "/abonnement",
+  "hauteurPx": 3563,
+  "ecrans": 4.2,
+  "marks": [
+   {
+    "lab": "H1",
+    "txt": "Premium ouvre tout Deviens Marrant",
+    "pct": 2
+   },
+   {
+    "lab": "H2",
+    "txt": "Offre Premium",
+    "pct": 7
+   },
+   {
+    "lab": "H2",
+    "txt": "Le carnet, en vrai",
+    "pct": 20
+   },
+   {
+    "lab": "H2",
+    "txt": "Gratuit et Premium, côte à côte",
+    "pct": 30
+   },
+   {
+    "lab": "H2",
+    "txt": "Pas encore sûr ?",
+    "pct": 46
+   },
+   {
+    "lab": "H2",
+    "txt": "Questions fréquentes",
+    "pct": 54
+   },
+   {
+    "lab": "ABO",
+    "txt": "Connexion",
+    "pct": 0
+   },
+   {
+    "lab": "ABO",
+    "txt": "S’abonner · 1,99 €/mois",
+    "pct": 14
+   },
+   {
+    "lab": "ABO",
+    "txt": "Connecte-toi",
+    "pct": 18
+   },
+   {
+    "lab": "ABO",
+    "txt": "Tester l’étape 1 de Répartie, gratuite",
+    "pct": 47
+   },
+   {
+    "lab": "ABO",
+    "txt": "S’abonner · 1,99 €/mois",
+    "pct": 50
+   },
+   {
+    "lab": "ABO",
+    "txt": "",
+    "pct": 22
+   },
+   {
+    "lab": "ABO",
+    "txt": "Nos offres",
+    "pct": 85
+   }
+  ]
+ }
+}
