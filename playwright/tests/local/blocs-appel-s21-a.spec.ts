@@ -48,9 +48,11 @@ test.describe("Blocs d'appel s21, partie A @s21", () => {
       await page.setViewportSize({ width: largeur, height: largeur < 400 ? 812 : 900 });
       await page.goto(ARTICLE);
 
-      // B1 : un seul encart, la démonstration.
-      const encarts = page.locator("[data-blog-body] [data-blog-cta-position]");
+      // B1 : un seul encart, la démonstration. 21/12/2026 : le lien d'entraînement de la liste soirée
+      // (config/lien-entrainement) est compté à part, une seule fois (même règle que blog-encarts-s20.test).
+      const encarts = page.locator("[data-blog-body] [data-blog-cta-position]:not([data-lien-entrainement])");
       await expect(encarts).toHaveCount(1);
+      await expect(page.locator("[data-blog-body] [data-lien-entrainement='liste-soiree']")).toHaveCount(1);
       const demo = page.locator("[data-demo-vanne='milieu']");
       await demo.scrollIntoViewIfNeeded();
       await expect(demo).toBeVisible();
