@@ -14,6 +14,18 @@ Règle : toute tâche programmée Marrant a son texte ici, copié mot pour mot. 
 
 **Reprise du 17/12/2026 au soir (session « DM3 », `session_012KNW63iLriku3pKJ91RQuC`, environnement « I1 » vérifié : `env_01UvXv6bs32qwop7hJwFXXa2`, `UMAMI_API_KEY` et `BING_WEBMASTER_API_KEY` présentes, `/api/health` en 200).** Les 4 tâches recréées à l'identique (nom, horaire, texte de ce fichier) sur DM3. Supprimées ensuite : les 4 copies DM2 (`trig_016Uujc2dzAsoNeZeymDisjU`, `trig_01CUXPzUcLuAr2Q7QtqXio7M`, `trig_01KU2EWAPh42kSq3VzJwVrtB`, `trig_01JdVrqPhWsZNstivhAcoZFk`) et la copie DM1 du carnet du 15 (`trig_01GsNieWmE7d5LhZxHF12Ryg`). Ids DM69 et `trig_011w574BEPU3vLpncjeee6z9` : « introuvable » depuis DM3 aussi (déjà supprimés ou hors de portée). `list_triggers` après nettoyage : une seule copie active par tâche Marrant, toutes sur DM3 ; seule autre trace Marrant, « fin du test de la lettre » (`trig_01PbkD1kS4e1hLqYLARDNpS8`), close (déclenchée le 13/12, désactivée).
 
+**Reprise du 21/12/2026 (session « DM4 », `session_01AYCqefS7AvsKVQ12xzZ225`, environnement « ICLOUD » `env_01Uz54ftjyHRThohGq4qjxnc` : réseau ouvert, `UMAMI_API_KEY`, `BING_WEBMASTER_API_KEY`, `STRIPE_SECRET_KEY`, `RESEND_API_KEY`, `NEON_DATABASE_URL` présentes (noms seulement), `/api/health` en 200, CI verte sur `92b8e305`).** `list_triggers` ne montrait aucune tâche Marrant ; les ids DM3 répondent « introuvable » et la session DM3 elle-même aussi (`list_events`) : impossible de les voir, de les désactiver ou de relire leur texte d'ici. Les 5 tâches recréées sur DM4 (nom, horaire, texte de ce fichier). **Le texte de la tâche « lot S01 » n'avait jamais été reporté ici** : réécrit le 21/12 à partir de la revue S51 (« Production suivante ») et du référentiel v6 § 11, désormais ci-dessous. **Risque de doublon** : si les copies DM3 sont encore actives (comme les copies DM69 le 19/12), chaque tâche tournera deux fois ; Thomas doit les désactiver dans l'application, ou depuis DM3 (ids du tableau DM3 ci-dessous).
+
+| Nom | Horaire | Id (session DM4) |
+|---|---|---|
+| Marrant, revue du samedi (blog, SEO, réseaux) | `CRON_TZ=Europe/Paris 5 15 * * 6` | `trig_01A72q6WNDkr5BzGe9uZ3U3n` |
+| Marrant : carnet du mois suivant (le 15) | `CRON_TZ=Europe/Paris 43 9 15 * *` | `trig_01EVyqx2hwuKzZX2v4se1tj6` |
+| Marrant J+28 : bilan SEO et lettre | une fois, 23/12/2026 09:10 Paris | `trig_013yAXFEPpN3fSBJ3UGutFZ2` |
+| Marrant : carnet de janvier visible en ligne (01/01) | une fois, 01/01/2027 10:13 Paris | `trig_01EYg7dbtUWkX8BHMBSAnwim` |
+| Marrant : revue humour et validation du lot S01 (24/12) | une fois, 24/12/2026 09:47 Paris | `trig_01DSMexXeM9dqwKrxgdL9Arb` |
+
+Tableau DM3 (17 au 20/12, `session_012KNW63iLriku3pKJ91RQuC`), copies à désactiver si encore actives :
+
 | Nom | Horaire | Id (session DM3) |
 |---|---|---|
 | Marrant, revue du samedi (blog, SEO, réseaux) | `CRON_TZ=Europe/Paris 5 15 * * 6` | `trig_01DJSVYSsLmgrBW4vc5Fc9xa` |
@@ -87,6 +99,21 @@ Contrôles en lecture seule sur https://deviens-marrant.fr :
 5. Si quelque chose cloche : diagnostic, correctif préparé et retour arrière prêt, mais rien en ligne sans go explicite de Thomas.
 6. Trace : ligne datée dans REPLIT_ACTIONS.md, commit et push, CI du commit vérifiée. Résumé court à Thomas.
 Rien en ligne sur le site, ni base, ni Stripe, ni DNS sans go explicite de Thomas. Tout serveur local sous env -i (jamais avec les clés de la session).
+```
+
+## Revue humour et validation du lot S01 (24/12)
+
+Texte réécrit le 21/12 (DM4) : l'original, créé le 19/12 sur DM3, n'avait pas été reporté ici.
+
+```text
+C'est le jeudi 24/12 9h47 : revue humour et validation du lot S01 (25 au 31/12) de Deviens Marrant, prévue par la revue S51 du 19/12 (docs/social/revues/2026-S51.md, « Production suivante »). Applique CLAUDE.md (Brief compris + Plan, délégation à @social et à deux juges à l'aveugle, anti-timeout). git pull de la branche de travail ; relis le mémo de project-context.md, docs/social/referentiel-exigences-v6.md (en entier, surtout § 11 « Revue humour avant publication »), le playbook le plus récent de docs/social/, docs/social/revue-humour-2026-12-19/synthese.md (méthode et étalons à 9), docs/copy/ton-alex.md et le dernier prompt Grok de docs/social/.
+0. CI GitHub du dernier commit de la branche verte, sinon cause trouvée et dite à Thomas.
+1. Lot : Drive 00. Me/02. Projets/02. Pro/Projets Web/Deviens Marrant/Social/lot-2026-S01/ (dépôt attendu de Grok le mercredi 23/12 à 20h, 2 versions par créneau). Lot absent ou incomplet : le noter, valider ce qui est là, dire à Thomas ce qui manque et rédiger la relance à copier pour Grok.
+2. Revue humour (§ 11) : deux juges indépendants à l'aveugle notent le rire réel seul ; tests éliminatoires « 3 secondes » (un inconnu comprend la chute du premier coup) et « logique » (la situation tient, sans trou ni contradiction) ; objectif 9/10 chez les deux, aucun sous 8 ; écriture de la chute (réplique ou geste d'un personnage, une seule chute, pas devinable sans sa dernière ligne) ; sujets de catalogue seulement avec un angle neuf ; technique en court (nom + 8 mots au plus, ne redit pas la chute). Pour chaque créneau, retenir la meilleure version qui passe les deux tests (décision de Thomas du 19/12 : publier tous les jours) ; un créneau ne reste vide que si toutes ses versions ont une logique cassée. Pas de nouveaux étalons (Thomas, 19/12) : se caler sur l'existant.
+3. Grille commune du référentiel v6 par @social (critique indépendante) ; réécritures proposées pour tout critère sous 9/10 ; statut par contenu : validé / à corriger / bloqué. Un contenu validé (9/10 ou plus sur chaque critère et barre du § 11) est diffusable par Grok sans go de Thomas (décision du 05/12). Vidéos jugées sur fichier.
+4. Trace dans docs/social/revue-humour-2026-12-24/ (synthèse, notes des deux juges) et une ligne dans docs/social/revues/2026-S51.md (production suivante : statut du lot S01) ; message de validation à copier pour Grok dans docs/social/prompt-grok-2026-S01-validation.md (créneau par créneau : version retenue, texte exact si réécrite, statut). Commit et push, CI du commit vérifiée.
+5. Résumé court à Thomas : lot reçu ou non, part du lot qui passe la barre, créneaux vides éventuels, message Grok à copier COLLÉ EN ENTIER, arbitrages réellement nécessaires.
+Rien en ligne sur le site, ni base, ni Stripe, ni DNS sans go explicite de Thomas. Tout serveur local sous env -i (jamais avec les clés de la session). Zéro tiret cadratin dans le client-facing.
 ```
 
 ## Fin du test de la lettre (désinscription), 13/12/2026 10:40 Paris
