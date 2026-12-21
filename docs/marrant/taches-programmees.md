@@ -23,6 +23,7 @@ Règle : toute tâche programmée Marrant a son texte ici, copié mot pour mot. 
 | Marrant J+28 : bilan SEO et lettre | une fois, 23/12/2026 09:10 Paris | `trig_013yAXFEPpN3fSBJ3UGutFZ2` |
 | Marrant : carnet de janvier visible en ligne (01/01) | une fois, 01/01/2027 10:13 Paris | `trig_01EYg7dbtUWkX8BHMBSAnwim` |
 | Marrant : revue humour et validation du lot S01 (24/12) | une fois, 24/12/2026 09:47 Paris | `trig_01DSMexXeM9dqwKrxgdL9Arb` |
+| Marrant : mise en ligne du lien d'entraînement (23/12) | une fois, 23/12/2026 11:37 Paris (créée le 21/12, rappel `send_later` ; texte dans le message de la tâche, résumé : CI verte, @infrastructure depuis la branche, N-1 `bddaeeea`) | `trig_013TJTuDdEzh8Hg1DMcV9Yc2` |
 
 Tableau DM3 (17 au 20/12, `session_012KNW63iLriku3pKJ91RQuC`), copies à désactiver si encore actives :
 
