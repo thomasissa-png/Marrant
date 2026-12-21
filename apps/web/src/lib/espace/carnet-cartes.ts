@@ -15,9 +15,10 @@ const jours = (mois: string, n: number): string[] => Array.from({ length: n }, (
 /**
  * Fiches du carnet relues. Porte G5 (13/11) : octobre (15 fiches) et novembre (30), 17 validées d'emblée
  * et 28 corrigées (`docs/copy/espace/g5-corrections-carnet.md`, diff réel `g5-diff-reel.md`). Décembre
- * (30, validé le 07/12, `docs/copy/carnet-2026-12/`) et janvier 2027 (30, v12 validée,
- * `docs/copy/carnet-2027-01/`). Chaque nouveau carnet validé s'ajoute ici le jour de son dépôt : sinon,
- * le mois venu, aucune de ses cartes n'entre dans la rafale et `carnetEnRetard` passe à vrai (garde-fou :
+ * (30, validé le 07/12, `docs/copy/carnet-2026-12/`), janvier 2027 (30, v12 validée,
+ * `docs/copy/carnet-2027-01/`) et février 2027 (30, v11 validée le 21/12, `docs/copy/carnet-2027-02/`).
+ * Chaque nouveau carnet validé s'ajoute ici le jour de son dépôt : sinon, le mois venu, aucune de ses
+ * cartes n'entre dans la rafale et `carnetEnRetard` passe à vrai (garde-fou :
  * `__tests__/espace/carnet-relues-s27.test.ts`).
  */
 export const FICHES_CARNET_RELUES: ReadonlySet<string> = new Set([
@@ -25,6 +26,7 @@ export const FICHES_CARNET_RELUES: ReadonlySet<string> = new Set([
   ...jours("2026-11", 30),
   ...jours("2026-12", 30),
   ...jours("2027-01", 30),
+  ...jours("2027-02", 30),
 ]);
 
 /** Cartes du carnet servies à la rafale : fiches publiées ET relues. */
