@@ -60,7 +60,9 @@ export type ParcoursEntreeSrc =
   | "glossaire-etape1"
   | "a-propos-etape1"
   // s21 (revue v3 m3) : sortie douce de /register vers l'étape 1 (plus comptée `abonnement`).
-  | "register-etape1";
+  | "register-etape1"
+  // 20/12/2026 : lien d'entraînement de meilleures-blagues (config/lien-entrainement.ts).
+  | "blog-blagues-entrainement";
 
 export function isParcoursSlug(value: unknown): value is ParcoursSlug {
   return typeof value === "string" && (PARCOURS_SLUGS as readonly string[]).includes(value);

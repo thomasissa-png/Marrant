@@ -8,6 +8,8 @@ export const PARCOURS_SRC = [
   "blog",
   // s20 : encart au fil du texte d'un article (audit conversion, lot 1).
   "blog-milieu",
+  // 20/12/2026 : lien d'entraînement au fil de meilleures-blagues (config/lien-entrainement.ts).
+  "blog-blagues-entrainement",
   "accueil",
   "header",
   "onboarding",

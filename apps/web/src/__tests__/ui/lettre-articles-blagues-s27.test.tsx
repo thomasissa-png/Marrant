@@ -116,7 +116,9 @@ function verifierArticleBlagues(container: HTMLElement, slug: string) {
   while (avant && (avant.hasAttribute("data-blog-suite") || (avant.children.length === 1 && avant.firstElementChild?.tagName === "HR"))) {
     avant = avant.previousElementSibling;
   }
-  expect(avant).toBe(sections[1]);
+  // 20/12/2026 : la 1re section H2 peut être coupée par le lien d'entraînement (suite : `data-blog-section-suite`).
+  const finSection1 = sections[2]?.hasAttribute("data-blog-section-suite") ? sections[2] : sections[1];
+  expect(avant).toBe(finSection1);
   const encart = corps.querySelector("[data-demo-vanne]");
   if (encart) expect(suit(milieu, encart)).toBe(true);
   // Fin : juste au-dessus du bloc payant, plus rien après les articles liés.

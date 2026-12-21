@@ -92,7 +92,10 @@ async function renderArticle(slug: string) {
 describe("article n°1 : un seul encart, la démonstration (s21, B1)", () => {
   it("après la section soirée, plus de milieu-2 ; bouton plein vers la fiche offerte du carnet", async () => {
     const { container } = await renderArticle("meilleures-blagues-droles-2026");
-    const encarts = [...container.querySelectorAll<HTMLElement>("[data-blog-body] [data-blog-cta-position]")];
+    // 20/12/2026 : le lien d'entraînement de la liste soirée (config/lien-entrainement) a son propre test.
+    const encarts = [
+      ...container.querySelectorAll<HTMLElement>("[data-blog-body] [data-blog-cta-position]:not([data-lien-entrainement])"),
+    ];
     expect(encarts.map((e) => [e.dataset.blogCtaPosition, e.dataset.blogCtaParcours, e.dataset.blogCtaFiche])).toEqual([
       ["milieu-1", "repartie", "2026-10-15"],
     ]);

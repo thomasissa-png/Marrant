@@ -2,10 +2,12 @@ import { Fragment } from "react";
 import { headingId, renderMarkdownSections } from "@/components/ui/markdown-renderer";
 import { DemoVanne } from "@/components/blog/demo-vanne";
 import { OffreTot, offreTotPour } from "@/components/blog/offre-tot";
+import { LienEntrainementEncart } from "@/components/blog/lien-entrainement-encart";
 import { SuiteThemeLigne } from "@/components/blog/suite-theme-ligne";
 import { LettreBlocUnique } from "@/components/lettre/lettre-bloc-unique";
 import { LettreInscription } from "@/components/lettre/lettre-inscription";
 import { BLOC_APPEL } from "@/components/layout/gabarit";
+import { couperPourLienEntrainement } from "@/config/lien-entrainement";
 import { LETTRE_ARTICLE } from "@/config/textes/cta-articles-accueil";
 import { suiteTheme } from "@/config/suite-theme";
 import { computeEncartPlacements, placerLettreEnPremier, placerLettreUnique, visibleTextLength } from "@/lib/blog-encarts";
@@ -70,14 +72,27 @@ export function BlogArticleBody({
         const suite = suites[index];
         // Rangée : avant le filet de fin de section (sinon elle se lirait comme l'intro de la suivante).
         const avantFilet = suite && section.html.endsWith(FILET_FIN) ? section.html.slice(0, -FILET_FIN.length) : section.html;
+        // 20/12 (config/lien-entrainement) : encart glissé dans la section, avant un paragraphe repère. La suite
+        // reste une `data-blog-section` et porte l'ancre du H2 (`data-blog-section-suite`, mesure linkZone).
+        const ancre = section.heading ? headingId(section.heading) : null;
+        const coupe = section.html ? couperPourLienEntrainement(slug, ancre, avantFilet) : null;
+        const classeSection = index === 0 ? "leading-relaxed [&>*:first-child]:mt-0" : "leading-relaxed";
         return (
           <Fragment key={index}>
-            {section.html && (
-              <div
-                data-blog-section
-                className={index === 0 ? "leading-relaxed [&>*:first-child]:mt-0" : "leading-relaxed"}
-                dangerouslySetInnerHTML={{ __html: avantFilet }}
-              />
+            {section.html && !coupe && (
+              <div data-blog-section className={classeSection} dangerouslySetInnerHTML={{ __html: avantFilet }} />
+            )}
+            {coupe && (
+              <>
+                <div data-blog-section className={classeSection} dangerouslySetInnerHTML={{ __html: coupe.avant }} />
+                <LienEntrainementEncart lien={coupe.lien} />
+                <div
+                  data-blog-section
+                  data-blog-section-suite={coupe.lien.ancre}
+                  className="leading-relaxed"
+                  dangerouslySetInnerHTML={{ __html: coupe.apres }}
+                />
+              </>
             )}
             {suite && <SuiteThemeLigne suite={suite} />}
             {suite && avantFilet !== section.html && <div dangerouslySetInnerHTML={{ __html: FILET_FIN }} />}

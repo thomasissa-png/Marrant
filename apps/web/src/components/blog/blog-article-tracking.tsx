@@ -150,6 +150,10 @@ export function linkZone(link: HTMLAnchorElement): { zone: string; section: stri
   let prev = block?.previousElementSibling ?? null;
   while (prev && prev.tagName !== "H2") prev = prev.previousElementSibling;
 
+  // 20/12 : suite d'une section coupée par un encart (config/lien-entrainement), H2 porté par la suite.
+  const ancreSuite = block?.parentElement?.dataset.blogSectionSuite;
+  if (!prev && ancreSuite) prev = document.getElementById(ancreSuite);
+
   const isAnchor = (link.getAttribute("href") ?? "").startsWith("#");
   if (isAnchor || !prev) return { zone: "sommaire", section: prev?.id ?? "intro" };
   return { zone: "section", section: prev.id };
