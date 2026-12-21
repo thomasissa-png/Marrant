@@ -5,4 +5,5 @@ Base : `fiches-v10.json`. `reponse`, `onTeDit`, ids, ordre, intro, `offerte` inc
 | Fiche | Champ | Avant | Après | Source |
 |---|---|---|---|---|
 | 2027-02-18 | `exercice` | Mets-toi à genoux, puis descends doucement jusqu'à quelques centimètres du sol. Dis « Petite, d'accord » depuis le bas, puis ajoute la suite d'une voix tranquille, le menton presque posé par terre. | Dis « Petite, d'accord » encore debout, puis descends doucement jusqu'à quelques centimètres du sol. Ajoute la suite d'une voix tranquille, le menton presque posé par terre. | `controle-v10-justesse.md` (seule fiche à 9) |
-| 2027-02-25 | `apercu` | Le soir, au lit, ton ou ta partenaire attrape son téléphone : « Je mets le réveil à 6 h 30, ça ne te dérange pas ? » Tu réponds quoi ? | Le soir, au lit, ton ou ta partenaire attrape son téléphone : « Je mets le réveil à 6 h 30, ça ne te dérange pas ? » Tu réponds quoi ? | `controle-v10-ia.md`, hors note : apostrophes typographiques comme les `apercu` de décembre et janvier |
+
+Remarque hors note de `controle-v10-ia.md` sur l'apostrophe droite de l'`apercu` de la fiche 25 : vérifiée, infondée (l'`apercu` ne contient aucune apostrophe). Aucun changement.
