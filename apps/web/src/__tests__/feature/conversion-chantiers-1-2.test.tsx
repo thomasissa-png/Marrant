@@ -326,6 +326,14 @@ describe("chantier 2 : extrait du dernier numéro envoyé", () => {
     expect(extraitDernierNumero(new Date("2026-10-01T10:00:00Z"))).toBeNull();
   });
 
+  it("numéro 3 : extrait seulement à partir de l'envoi du 07/01/2027 à 8 h (Paris)", () => {
+    expect(extraitDernierNumero(new Date("2027-01-07T06:59:00Z"))?.numero).toBe(2);
+    expect(extraitDernierNumero(new Date("2027-01-07T07:00:00Z"))?.numero).toBe(3);
+    expect(extraitDernierNumero(new Date("2027-01-07T07:00:00Z"))?.introduction).toBe(
+      "Dans le dernier numéro, quelqu'un te déroule ses résolutions du Nouvel An :",
+    );
+  });
+
   it("dernier numéro parti sans extrait validé, ou réplique absente du corps : pas d'extrait (jamais inventé)", () => {
     const stock = [
       { numero: 1, envoiPrevu: "2026-11-05T08:00:00+01:00", corps: "« Réplique un. »" },
@@ -343,7 +351,7 @@ describe("chantier 2 : extrait du dernier numéro envoyé", () => {
 
   it("les répliques figurent mot pour mot dans numeros.json", () => {
     for (const e of LETTRE_EXTRAITS) {
-      const date = e.numero === 1 ? "2026-11-20T10:00:00Z" : "2026-12-12T10:00:00Z";
+      const date = e.numero === 1 ? "2026-11-20T10:00:00Z" : e.numero === 2 ? "2026-12-12T10:00:00Z" : "2027-01-10T10:00:00Z";
       expect(extraitDernierNumero(new Date(date))).toEqual(e);
     }
   });

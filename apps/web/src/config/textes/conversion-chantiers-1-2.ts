@@ -50,7 +50,7 @@ export const LETTRE_LIGNE_SOUS_BOUTON = "Une lettre par mois, tu arrêtes quand 
  * Extrait du dernier numéro envoyé (textes §3.2) : introduction (T6) et réplique de « La joueuse » (T7),
  * copiée mot pour mot du `corps` approuvé (contrôle : `extraitDernierNumero` ne l'affiche que si la réplique
  * figure à l'identique dans le numéro). Une entrée par numéro, ajoutée seulement après relecture à l'aveugle
- * et go de Thomas : le numéro 3 (07/01/2027) n'est pas encore là, le bloc garde donc le numéro 2.
+ * et go de Thomas : le numéro 3 (07/01/2027) est ajouté le 23/12 ; le bloc montre le numéro 2 jusqu'à l'envoi du 3.
  * Numéro 1 : extrait de secours, introduction relue à l'aveugle le 12/12 (variante plus courte si le bloc
  * dépasse 400 px à 390 px : « Dans le dernier numéro, on te lance : « Alors, t'as perdu ta langue ? » »).
  */
@@ -64,5 +64,12 @@ export const LETTRE_EXTRAITS: readonly { numero: number; introduction: string; r
     numero: 2,
     introduction: "Dans le dernier numéro, un pull tricoté main, une réponse joueuse :",
     replique: "Tu as vu grand. Je vais grandir pour lui.",
+  },
+  {
+    // Numéro 3 (envoi le 07/01/2027) : introduction relue à l'aveugle le 23/12 (candidate B, seule GO,
+    // `docs/reviews/relecture-aveugle-extrait-lettre-n3-2026-12-23.md`), réplique « La joueuse » du numéro.
+    numero: 3,
+    introduction: "Dans le dernier numéro, quelqu'un te déroule ses résolutions du Nouvel An :",
+    replique: "Tu as prévu un créneau pour le jour où tu abandonnes ?",
   },
 ];
