@@ -35,5 +35,8 @@ Un seul changement par page et par fenêtre de 4 semaines. Pas d'A/B test (volum
 
 | Date | Étape | Statut |
 |---|---|---|
-| 07/12 | Plan adopté ; captures de l'existant faites (`docs/captures/conversion-existant-2026-12-07/`) ; chantier 0 commité `fc25b2bf`, relu à l'aveugle (GO avec réserves, 8/10, `docs/reviews/chantier0-mesures-review-2026-12-07.md`), diff mesuré : seules lignes de balisage = 3 `ref` et 1 `onFocus`, classes identiques | en attente du go de Thomas |
-| 09/12 | Relevé SEO J+14 (tâche programmée) : feu vert ou non pour toucher l'article « blagues » | à faire |
+| 07/12 | Plan adopté ; captures de l'existant faites (`docs/captures/conversion-existant-2026-12-07/`) ; chantier 0 commité `fc25b2bf`, relu à l'aveugle (GO avec réserves, 8/10, `docs/reviews/chantier0-mesures-review-2026-12-07.md`), diff mesuré : seules lignes de balisage = 3 `ref` et 1 `onFocus`, classes identiques | en ligne le 07/12 (`e87ea267`) |
+| 09/12 | Relevé SEO J+14 (tâche programmée) : feu vert ou non pour toucher l'article « blagues » | fait : feu vert conditionnel (`docs/marrant/bilan-j14-s27.md`) |
+| 12/12 | Chantier 1 (`phrases-droles-conversations`, `/vannes/theme/*`) et chantier 2 (bloc lettre unique, articles CATALOGUE) en ligne avec le lot SEO 2 (`4c05ef7c`, 13:32 UTC) ; test d'inscription en production OK de bout en bout (`docs/qa/lettre-test-production-2026-12-12.md`) | en ligne, mesure en cours |
+| 19/12 | Offre à 1,99 € placée tôt sur 3 articles (`6c9d0821`, 14:08 UTC) | en ligne, lectures 02/01 et 16/01 |
+| 23/12 | J+28 (`docs/marrant/releves-j28-s27.md`, `bilan-j28-s27.md`, `lettre-conversion-j28-s27.md`) : 0 inscription réelle à la lettre depuis le 26/11 (415 vues, Resend : 0 e-mail de confirmation hors tests) ; bloc du chantier 2 vu 16 fois seulement, seuil (≥ 4 sur ~160 vues) illisible au 09/01, à rebaser ; chantier 1 : 1 clic `suite-theme` (seuil ≥ 28) ; 2 abonnements (26/11, 13/12), origine non établie ; 0 résiliation. Chantier 1 sur `meilleures-blagues` après le 20/01 (lien d'entraînement en ligne le 23/12, choix de Thomas du 20/12) | lu ; prochaine lecture lettre 09/01 |
