@@ -104,3 +104,7 @@ Cadre : un seul changement par page et par fenêtre de 4 semaines ; rien sur le 
 - Fichier produit : `/home/user/Marrant/docs/marrant/lettre-conversion-j28-s27.md`
 - Décisions proposées : lettre figée jusqu'au 09/01 (sauf extrait du n°3 avant le 07/01), chantier 1 sur `meilleures-blagues` après le 20/01, rebasage du seuil chantier 2, lectures de `offre-tot` les 02/01 et 16/01, correction de l'URL Neon par Thomas
 - Points d'attention : 16 vues seulement pour `extrait-v2` ; bloc non testé en production (go de Thomas pour un second test) ; écart encart payant / sources `abonnement-vu` ; 0 vue du bloc lettre sur les articles d'entraînement
+
+## Complément du 23/12 (session) : second test en production
+
+Test du bloc unique `extrait-v2` en production le 23/12 (mobile 390 px, `/blog/voeux-drole-nouvelle-annee`, adresse de test Resend) : **PASS de l'inscription à la confirmation** (`docs/qa/lettre-test-production-2026-12-23.md`). La panne est donc exclue aussi pour le bloc du chantier 2 : le 0 inscription réelle vient de l'intérêt, pas d'un défaut. 12 événements Umami de test à retirer (23/12 08:59:51 à 09:00:40 UTC, 10 sessions) ; désinscription de l'adresse de test le 24/12 à partir de 09:01 UTC. Anomalie : `lettre-confirmee` ne porte pas `variante` (taux de confirmation par bloc non lisible).
