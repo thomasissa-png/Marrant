@@ -16,16 +16,19 @@ Règle : toute tâche programmée Marrant a son texte ici, copié mot pour mot. 
 
 **Reprise du 21/12/2026 (session « DM4 », `session_01AYCqefS7AvsKVQ12xzZ225`, environnement « ICLOUD » `env_01Uz54ftjyHRThohGq4qjxnc` : réseau ouvert, `UMAMI_API_KEY`, `BING_WEBMASTER_API_KEY`, `STRIPE_SECRET_KEY`, `RESEND_API_KEY`, `NEON_DATABASE_URL` présentes (noms seulement), `/api/health` en 200, CI verte sur `92b8e305`).** `list_triggers` ne montrait aucune tâche Marrant ; les ids DM3 répondent « introuvable » et la session DM3 elle-même aussi (`list_events`) : impossible de les voir, de les désactiver ou de relire leur texte d'ici. Les 5 tâches recréées sur DM4 (nom, horaire, texte de ce fichier). **Le texte de la tâche « lot S01 » n'avait jamais été reporté ici** : réécrit le 21/12 à partir de la revue S51 (« Production suivante ») et du référentiel v6 § 11, désormais ci-dessous. **Risque de doublon** : si les copies DM3 sont encore actives (comme les copies DM69 le 19/12), chaque tâche tournera deux fois ; Thomas doit les désactiver dans l'application, ou depuis DM3 (ids du tableau DM3 ci-dessous).
 
+**Passation du 23/12/2026 au soir (clôture de DM4, demande de Thomas : sortie d'Opus 5.6).** 7 tâches Marrant actives, toutes rattachées à DM4, à reprendre par la nouvelle session AVANT le 24/12 09:47 Paris selon `docs/marrant/passation-2026-12-23.md` § 1 (`get_trigger` de l'ancien id pour le texte exact, `create_trigger` identique sur la nouvelle session, `delete_trigger` de l'ancienne). Elles ne sont pas désactivées : si la nouvelle session tarde, elles tournent encore sur DM4.
+
 | Nom | Horaire | Id (session DM4) |
 |---|---|---|
 | Marrant, revue du samedi (blog, SEO, réseaux) | `CRON_TZ=Europe/Paris 5 15 * * 6` | `trig_01A72q6WNDkr5BzGe9uZ3U3n` |
 | Marrant : carnet du mois suivant (le 15) | `CRON_TZ=Europe/Paris 43 9 15 * *` | `trig_01EVyqx2hwuKzZX2v4se1tj6` |
-| Marrant J+28 : bilan SEO et lettre | une fois, 23/12/2026 09:10 Paris | `trig_013yAXFEPpN3fSBJ3UGutFZ2` |
+| Marrant J+28 : bilan SEO et lettre | une fois, 23/12/2026 09:10 Paris (FAITE le 23/12) | `trig_013yAXFEPpN3fSBJ3UGutFZ2` |
 | Marrant : carnet de janvier visible en ligne (01/01) | une fois, 01/01/2027 10:13 Paris | `trig_01EYg7dbtUWkX8BHMBSAnwim` |
 | Marrant : revue humour et validation du lot S01 (24/12) | une fois, 24/12/2026 09:47 Paris | `trig_01DSMexXeM9dqwKrxgdL9Arb` |
-| Marrant : mise en ligne du lien d'entraînement (23/12) | une fois, 23/12/2026 11:37 Paris (créée le 21/12, rappel `send_later` ; texte dans le message de la tâche, résumé : CI verte, @infrastructure depuis la branche, N-1 `bddaeeea`) | `trig_013TJTuDdEzh8Hg1DMcV9Yc2` |
+| Marrant : mise en ligne du lien d'entraînement (23/12) | une fois, 23/12/2026 11:37 Paris (créée le 21/12, rappel `send_later` ; texte dans le message de la tâche, résumé : CI verte, @infrastructure depuis la branche, N-1 `bddaeeea` ; FAITE le 23/12, version `8989c9c2`) | `trig_013TJTuDdEzh8Hg1DMcV9Yc2` |
 | Marrant : désinscrire l'adresse de test de la lettre (24/12) | une fois, 24/12/2026 10:05 Paris (créée le 23/12, rappel `send_later` ; @qa désinscrit `delivered+lettre-test-20261223@resend.dev` selon `docs/qa/lettre-test-production-2026-12-23.md`, avant l'envoi du 07/01) | `trig_012vp37AFRVZmXW3e3gx7Nki` |
 | Marrant : extrait du numéro 3 affiché (07/01) | une fois, 07/01/2027 08:23 Paris (créée le 23/12, rappel `send_later` ; GET du bloc lettre, Resend : numéro 3 parti, adresse de test non destinataire) | `trig_01FNXNAzxezCBhT8zx731M1q` |
+| Marrant : lecture du lien d'entraînement et SEO (20/01) | une fois, 20/01/2027 09:37 Paris (créée le 23/12 à la clôture de DM4 ; texte complet lisible par `get_trigger`, résumé : relevés à 28 j, verdict @seo et @data-analyst sur le lien d'entraînement, lot 2, action 4, extrait du numéro 4 avant le 04/02) | `trig_01CKvSEB5pxjnt79LnWwKXyT` |
 
 Tableau DM3 (17 au 20/12, `session_012KNW63iLriku3pKJ91RQuC`), copies à désactiver si encore actives :
 
@@ -126,3 +129,24 @@ Fin du test d'inscription à la lettre (go de Thomas du 09/12 pour ce test seule
 ```
 
 Ids DM2 du 17/12 (session `session_012KNW64tDxSVUngyHumDhyC`, close, environnement Default), supprimés le 17/12 au soir par DM3 : revue `trig_016Uujc2dzAsoNeZeymDisjU`, carnet du 15 `trig_01CUXPzUcLuAr2Q7QtqXio7M`, J+28 `trig_01KU2EWAPh42kSq3VzJwVrtB`, janvier `trig_01JdVrqPhWsZNstivhAcoZFk`.
+
+## Textes des tâches créées par DM4 le 23/12 (mot pour mot)
+
+### « Marrant : désinscrire l'adresse de test de la lettre » (une fois, 24/12/2026 10:05 Paris)
+
+> C'est le 24/12 10h05 Paris : désinscrire l'adresse de test `delivered+lettre-test-20261223@resend.dev` de la lettre de Deviens Marrant (go de Thomas du 23/12, « fais tout tout seul »). Brief compris + Plan d'abord. Déléguer à @qa (ANTI-TIMEOUT dans le prompt) la procédure pas à pas de `docs/qa/lettre-test-production-2026-12-23.md` : réinscription via /lettre, e-mail « Tu reçois déjà la lettre » remis (Resend en lecture), clic « Me désinscrire » (303 vers /lettre?statut=desinscrit), une seule exécution, heures UTC et événements Umami de test notés. Compléter le rapport QA, commit et push, CI vérifiée, une ligne à Thomas. Rien d'autre en production. L'adresse doit être désinscrite avant l'envoi du numéro 3 (07/01/2027 8 h).
+
+### « Marrant : extrait du numéro 3 affiché » (une fois, 07/01/2027 08:23 Paris)
+
+> C'est le 07/01/2027 8h23 Paris : vérifier en GET (lecture seule) que le bloc lettre de /blog/voeux-drole-nouvelle-annee (et d'un autre article CATALOGUE) affiche l'extrait du numéro 3 (« Dans le dernier numéro, quelqu'un te déroule ses résolutions du Nouvel An : » puis « Tu as prévu un créneau pour le jour où tu abandonnes ? ») et plus celui du numéro 2 ; si la page sert encore l'ancien extrait (ISR), revérifier 1 h après. Vérifier aussi dans Resend (GET) que le numéro 3 est parti et que l'adresse de test delivered+lettre-test-20261223@resend.dev ne l'a pas reçu. Brief compris + Plan d'abord ; noter le résultat dans REPLIT_ACTIONS.md (entrée extrait n°3), commit, push, CI, une ligne à Thomas. Rien en ligne.
+
+### « Marrant : lecture du lien d'entraînement et SEO (20/01) » (une fois, 20/01/2027 09:37 Paris)
+
+> C'est le 20/01/2027 9h37 : lecture à 4 semaines du lien d'entraînement de /blog/meilleures-blagues-droles-2026 (en ligne le 23/12/2026 10:48 UTC, version 8989c9c2) et point SEO de fin de fenêtre, prévus par docs/marrant/bilan-j28-s27.md (§ 5 et 7). Applique CLAUDE.md (Brief compris + Plan, délégation à @seo et @data-analyst, anti-timeout). git pull de la branche de travail ; relis le mémo de project-context.md, docs/marrant/bilan-j28-s27.md, docs/marrant/lettre-conversion-j28-s27.md, docs/marrant/releves-j28-s27.md (méthode) et l'entrée « DÉPLOYÉ (8989c9c2, 23/12) » de REPLIT_ACTIONS.md.
+> 0. CI GitHub du dernier commit de la branche verte, sinon cause trouvée et dite à Thomas.
+> 1. Relevés bruts en lecture seule, même méthode que le J+28, dans docs/marrant/releves-2027-01-20.md, commité : Search Console (compte de service du vault, téléchargé dans le scratchpad, jamais affiché ni commité ; fenêtres de 28 j avant/après le 23/12, semaines entières, pages témoins non retouchées), Bing, Umami (clics de l'encart data-lien-entrainement, src blog-blagues-entrainement vers /parcours/repartie, étape 1 commencée, passages vers /abonnement, abonnements), Stripe (lecture seule), base de production en lecture seule par MARRANT_DATABASE_URL (jamais NEON_DATABASE_URL ; pilote HTTPS @neondatabase/serverless hors dépôt, transaction readOnly, adresse jamais affichée ; si la variable est absente de la session, le dire et passer par une session de contrôle neuve).
+> 2. Verdict par @seo : meilleures-blagues contre sa référence (position 5,0, CTR 6,02 %, 7,1 % hors « blague humour noir 2026 » ; seuil de non-régression proposé : position ≤ 5,5 et CTR hors cette requête ≥ 6,0 %) ; lot 2 (comment-avoir-de-la-repartie : retour de l'ancien title si sa position est restée au-dessus de 15) ; action 4 (exercices-developper-humour) après la fin du test offre-tot du 16/01 ; décision sur le lot suivant.
+> 3. Verdict conversion par @data-analyst : le lien d'entraînement fait-il voir l'intérêt de l'entraînement puis payer (objectif de Thomas du 20/12) ; garder, retoucher ou retirer ; ensuite seulement, chantier 1 sur meilleures-blagues (reporté après le 20/01).
+> 4. Extrait du numéro 4 de la lettre (envoi le 04/02/2027) : s'il manque dans LETTRE_EXTRAITS (apps/web/src/config/textes/conversion-chantiers-1-2.ts), le faire écrire par @copywriter (réplique « La joueuse » du numéro 4, copiée mot pour mot de apps/web/src/data/lettre/numeros.json), relecture à l'aveugle par @reviewer, intégration avec test, contrôles, et mise en ligne avant le 04/02 sur go de Thomas (méthode du numéro 3 : docs/copy/extrait-lettre-n3-2026-12-23.md, REPLIT_ACTIONS.md).
+> 5. Bilan dans docs/marrant/bilan-2027-01-20.md, suivi du plan conversion à jour, commit et push, CI du commit vérifiée. Résumé court à Thomas : verdicts, décisions proposées.
+> Rien en ligne sur le site, ni base, ni Stripe, ni DNS sans go explicite de Thomas. Tout serveur local sous env -i (jamais avec les clés de la session).

@@ -10,15 +10,9 @@ Les tâches programmées (outils `list_triggers`, `create_trigger`, `delete_trig
 
 1. `list_triggers` (avec `include_completed: false`) : chercher les tâches dont le nom commence par « Marrant ».
 2. Pour chacune, si son `persistent_session_id` n'est pas la session courante (`get_session` sans argument donne l'id courant) : la recréer à l'identique (même nom, même horaire, même prompt) rattachée à la session courante (`create_trigger` sans `persistent_session_id` ni `create_new_session_on_fire`), puis supprimer l'ancienne (`delete_trigger`). Ne jamais laisser deux copies actives.
-3. Tâches attendues (au 10/12/2026, session « DM69 » ; rattachées à « DM3 » du 17 au 20/12, à « DM4 » depuis le 21/12, ids dans `taches-programmees.md`) : 5 tâches « Marrant » rattachées à la session. **Textes exacts et ids : `docs/marrant/taches-programmees.md`** (le 10/12, l'ancienne session avait disparu avec ses tâches et 4 prompts sur 5 n'existaient nulle part : ne plus jamais créer ou modifier une tâche sans reporter son texte dans ce fichier) :
-   - « Marrant, revue du samedi (blog, SEO, réseaux) » : `CRON_TZ=Europe/Paris 5 15 * * 6`, prompt = celui de la §4 ci-dessous.
-   - « Marrant : suites du bilan J+14 (samedi 14 h) » : une fois, le 12/12/2026 14h00 Paris (demande de Thomas du 09/12 : « fais tout ça samedi 14h ») : actions SEO 6 + 3, chantiers 1 + 2 du plan conversion, inscription de test à la lettre en production (go donné pour ce test seulement).
-   - « Marrant : carnet du mois suivant (le 15) » : `CRON_TZ=Europe/Paris 43 9 15 * *` (garde-fou demandé par Thomas le 07/12 : carnet du mois suivant validé et en ligne avant le 25).
-   - « Marrant J+28 : bilan SEO et lettre » : une fois, le 23/12/2026 09h10 Paris (bilan dans `docs/marrant/bilan-j28-s27.md`).
-   - « Marrant : carnet de janvier visible en ligne (01/01) » : une fois, le 01/01/2027 10h13 Paris.
-   - « Marrant préparation mensuelle » : disparue le 10/12 et **non recréée** (recommandation suivie par Thomas : préparation mensuelle et Buffer éteints depuis s27, carnet couvert par la tâche du 15).
-   Faites et closes (rien à recréer) : J+14 du 09/12 (`docs/marrant/bilan-j14-s27.md`), validation du lot S51 du 10/12 (`docs/social/validation-lot-s51-2026-12-10.md`).
-   Si une tâche attendue manque et que sa date n'est pas passée : la recréer depuis `docs/marrant/taches-programmees.md`. Si sa date est passée sans que son bilan existe dans le dépôt : faire le travail maintenant.
+3. Tâches attendues : **la liste à jour, avec ids et horaires, est dans la dernière passation (`docs/marrant/passation-AAAA-MM-JJ.md` la plus récente, § 1) et dans `docs/marrant/taches-programmees.md`** (au 23/12/2026 : 7 tâches rattachées à DM4 : lot S01 du 24/12, désinscription de l'adresse de test du 24/12, revue du samedi, carnet de janvier du 01/01, extrait n°3 du 07/01, carnet du 15, lecture du 20/01). Le texte exact d'une tâche se lit par `get_trigger <id>` tant qu'elle existe ; ne jamais créer ou modifier une tâche sans reporter son texte (ou son résumé et son id) dans `taches-programmees.md`.
+   Tâche toujours non recréée : « Marrant préparation mensuelle » (choix de Thomas, carnet couvert par la tâche du 15).
+   Si une tâche attendue manque et que sa date n'est pas passée : la recréer depuis `docs/marrant/taches-programmees.md`. Si sa date est passée sans que sa trace existe dans le dépôt : faire le travail maintenant.
 4. Pourquoi rattachée à une session et pas « nouvelle session à chaque fois » : l'organisation ne permet pas de donner le connecteur Google Drive à une tâche qui crée sa propre session ; or la revue lit et écrit dans le vault.
 
 ## 1 bis. Contrôles systématiques (exigence de Thomas du 07/12/2026 : « que ça n'arrive plus jamais »)
