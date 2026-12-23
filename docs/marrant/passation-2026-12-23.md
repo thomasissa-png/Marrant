@@ -13,6 +13,8 @@ Clôture demandée par Thomas (sortie d'Opus 5.6). Branche de travail : `claude/
 
 ## 1. Tâches programmées à reprendre (7 actives, toutes rattachées à DM4 `session_01AYCqefS7AvsKVQ12xzZ225`)
 
+**FAIT le 23/12 à 19:59 Paris par DM5** (`session_01AYCqee6QENuWpy4CTM9xon`) : 7 tâches reprises, copies DM4 supprimées. Ids à jour : `docs/marrant/taches-programmees.md` ; les ids ci-dessous n'existent plus.
+
 Méthode, pour chacune : `get_trigger <id>` (lit le prompt exact), `create_trigger` avec le même nom, le même horaire et le même prompt, rattachée à la session courante (sans `persistent_session_id` ni `create_new_session_on_fire`), puis `delete_trigger <ancien id>`. Jamais deux copies actives. Reporter les nouveaux ids dans `docs/marrant/taches-programmees.md` (tableau de la nouvelle session) et commiter.
 
 | Ordre | Nom | Horaire | Id DM4 |

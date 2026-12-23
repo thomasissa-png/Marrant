@@ -18,6 +18,20 @@ Règle : toute tâche programmée Marrant a son texte ici, copié mot pour mot. 
 
 **Passation du 23/12/2026 au soir (clôture de DM4, demande de Thomas : sortie d'Opus 5.6).** 7 tâches Marrant actives, toutes rattachées à DM4, à reprendre par la nouvelle session AVANT le 24/12 09:47 Paris selon `docs/marrant/passation-2026-12-23.md` § 1 (`get_trigger` de l'ancien id pour le texte exact, `create_trigger` identique sur la nouvelle session, `delete_trigger` de l'ancienne). Elles ne sont pas désactivées : si la nouvelle session tarde, elles tournent encore sur DM4.
 
+**Reprise du 23/12/2026 au soir (session « DM5 », `session_01AYCqee6QENuWpy4CTM9xon`, environnement « ICLOUD », `MARRANT_DATABASE_URL` visible).** Les 7 tâches de DM4 recréées à l'identique sur DM5 à 19:59 Paris (nom, horaire et texte comparés caractère par caractère : identiques), puis les 7 copies DM4 supprimées. Aucune échéance passée, rien à rattraper.
+
+| Nom | Horaire | Id (session DM5) |
+|---|---|---|
+| Marrant : revue humour et validation du lot S01 (24/12) | une fois, 24/12/2026 09:47 Paris | `trig_01L72gsSEV9FgCdT1zbSNv2u` |
+| Marrant : désinscrire l'adresse de test de la lettre | une fois, 24/12/2026 10:05 Paris | `trig_015sit9eD7DWKtnzwXRcru4d` |
+| Marrant, revue du samedi (blog, SEO, réseaux) | `CRON_TZ=Europe/Paris 5 15 * * 6` | `trig_017pt3JvmcprbK9ScFYuFVZR` |
+| Marrant : carnet de janvier visible en ligne (01/01) | une fois, 01/01/2027 10:13 Paris | `trig_01PNx7x77TXDhNtACMqLruqM` |
+| Marrant : extrait du numéro 3 affiché | une fois, 07/01/2027 08:23 Paris | `trig_01LEb3fb1fHZzJj6QYMzv3vo` |
+| Marrant : carnet du mois suivant (le 15) | `CRON_TZ=Europe/Paris 43 9 15 * *` | `trig_012dkaGiHrny4TYftBrT19AV` |
+| Marrant : lecture du lien d'entraînement et SEO (20/01) | une fois, 20/01/2027 09:37 Paris | `trig_01YRTCZMcXFWfGdp7sTtb2zC` |
+
+Tableau DM4 (21 au 23/12, `session_01AYCqefS7AvsKVQ12xzZ225`, close), copies supprimées le 23/12 au soir par DM5 :
+
 | Nom | Horaire | Id (session DM4) |
 |---|---|---|
 | Marrant, revue du samedi (blog, SEO, réseaux) | `CRON_TZ=Europe/Paris 5 15 * * 6` | `trig_01A72q6WNDkr5BzGe9uZ3U3n` |
