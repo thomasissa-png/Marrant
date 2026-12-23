@@ -577,3 +577,11 @@ Note : `GetPageStats` renvoie des lignes hebdomadaires depuis le 17/04 ; la colo
 
 ## Base (Neon)
 **Non lue.** `NEON_DATABASE_URL` de l'environnement pointe toujours sur une base Neon d'un autre projet (`ep-calm-recipe…`, la production Marrant est `ep-icy-moon…`), et `REPLIT_DATABASE_URL` sur une troisième (`ep-round-wildflower…`). Aucune des deux n'a été ouverte. `CancellationFeedback` et les inscriptions à la lettre ne sont donc pas relus en base ; à la place : Resend (0 e-mail de confirmation) et Stripe (0 demande de résiliation, donc l'écran de motif n'a eu aucune occasion de servir).
+
+## Complément du 23/12 (soir) : base de production lue (lecture seule)
+Thomas a ajouté la variable `MARRANT_DATABASE_URL` à l'environnement le 23/12 (hôte `ep-icy-moon-…`, base `neondb` : la production, confirmée par la présence de l'adresse de test du jour). Lue par une session de contrôle neuve (une variable n'est vue que par les sessions ouvertes après son ajout), pilote HTTPS de Neon (le port 5432 est fermé depuis les conteneurs), une seule transaction `READ ONLY`, adresse jamais affichée, aucune adresse relevée :
+- Tables : `NewsletterIssue`, `NewsletterSubscriber`, `NewsletterSend`, `CancellationFeedback`.
+- `NewsletterSubscriber` : **2 lignes au total**, toutes deux des adresses de test (`resend.dev`) : 1 `UNSUBSCRIBED` (test du 12/12), 1 `CONFIRMED` (test du 23/12, à désinscrire le 24/12). **0 inscription réelle depuis le 26/11**, et aucune inscription réelle conservée dans la table à ce jour.
+- `CancellationFeedback` : 0 ligne.
+- Lecture du code (`apps/web/src/lib/lettre/envoi.ts`) : la lettre du mois part à trois publics, les abonnés Premium (canal hebdo), les inscrits du formulaire (`NewsletterSubscriber`) et les titulaires d'un compte (`destinatairesCompte`, hors oppositions). Les 19 e-mails du 03/12 viennent donc des comptes et des Premium, pas du formulaire.
+
