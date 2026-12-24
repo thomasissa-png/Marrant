@@ -6,7 +6,9 @@ Go de Thomas (23/12) pour UNE inscription de test en production sur le nouveau b
 
 **PASS. Le bloc unique marche de bout en bout en production, en mobile 390 px, de l'inscription à la confirmation.** Un seul bloc lettre sans case sur `/blog/voeux-drole-nouvelle-annee`, POST `/api/newsletter` (200 `{"ok":true}`, corps avec `formule: "ligne"`), écran « Regarde ta boîte mail. » à hauteur strictement identique (371,6 px avant et après), e-mail « Une dernière étape pour recevoir la lettre » remis par Resend (`delivered`), lien, bouton « Confirmer mon adresse » (303 vers `/lettre?statut=confirmee&mesure=1&emplacement=article`), 12 événements Umami partis et 12 enregistrés (aucun doublon), `variante: extrait-v2` stockée sur `lettre-vu` et `lettre-envoi`. **Zéro erreur JS.**
 
-**État actuel de l'adresse de test : CONFIRMED** (déduit de la redirection `statut=confirmee`, non lu en base). La désinscription reste à faire : **possible à partir du 24/12/2026 09:01 UTC (10:01 heure de Paris)**, procédure plus bas. Tant qu'elle n'est pas faite, l'adresse compte comme une abonnée confirmée.
+**État final de l'adresse de test (24/12/2026 09:10:20 UTC) : désinscrite** (déduit de la redirection 303 vers `/lettre?statut=desinscrit` et du bandeau « C’est fait, tu ne recevras plus la lettre. », non lu en base). Elle ne recevra pas la lettre de janvier. Détail dans « Désinscription : résultat (24/12) » plus bas.
+
+Avant le 24/12 : CONFIRMED depuis le 23/12 09:00:39 UTC.
 
 ## Adresse de test
 
@@ -82,9 +84,46 @@ Pas à pas :
 
 Si rien n'est fait avant le 07/01/2027 à 8 h Paris, la lettre de janvier part aussi vers l'adresse de test (sans dommage, mais compte comme un envoi).
 
+## Désinscription : résultat (24/12/2026, PASS)
+
+Go de Thomas du 23/12, une seule exécution [LIVE]. `date -u` : 09:08:48 (après 09:01). Aucun processus Chromium avant chaque lancement, un seul lancement de chaque script (`etape1.cjs`, `etape2.cjs`, dossier temporaire de la session). Chromium de Playwright sans interface (`chromium.launch()` sans option, sans trace), 390 x 844, `isMobile`, tactile, Chrome 131 Android, nouveau contexte (aucune clé `dm-lettre` en stockage local), aucune requête interceptée. Clés Resend et Umami : GET seulement. Aucun serveur local, aucun accès base, aucun autre formulaire.
+
+| Heure UTC | Étape | Résultat | Preuve |
+|---|---|---|---|
+| 09:09:05 | Lecture Resend avant | 20 derniers envois : vers l'adresse de test, seulement l'e-mail du 23/12 09:00:03 | [LIVE, API Resend en lecture] |
+| 09:09:33.419 | Ouverture de `/lettre` | HTTP 200, formulaire `lettre-page-formulaire` (emplacement `page`, case de consentement cochée) | [LIVE] |
+| 09:09:34.232 | Toucher « Envoie-moi la lettre » | POST `/api/newsletter`, corps `{"email":"delivered+lettre-test-20261223@resend.dev","consent":true,"emplacement":"page","site-web":""}` | [LIVE] |
+| 09:09:36.709 | Réponse du serveur | **HTTP 200 `{"ok":true}`** en 2,5 s ; écran « Regarde ta boîte mail. » (même texte qu'une vraie inscription, pas d'énumération) | [LIVE] |
+| 09:09:36.760 | E-mail créé chez Resend | id `01a2a750-2303-7779-bfc4-a0b89cc4371b`, de `noreply@deviens-marrant.fr`, réponse à `contact@deviens-marrant.fr`, objet « Tu reçois déjà la lettre », **`delivered`** (lu à 09:09:53 et 09:11:14) | [LIVE, API Resend en lecture] |
+| 09:09:53 | Contenu de l'e-mail | texte seul ; pied « Se désinscrire : `https://deviens-marrant.fr/lettre/desinscrire?token=JqSjCZ…` » (jeton tronqué ici, non conservé) | [LIVE, API Resend en lecture] |
+| 09:10:19.783 | Ouverture du lien | HTTP 200, H1 « Arrêter la lettre ? », 1 seul bouton « Me désinscrire », visible | [LIVE] |
+| 09:10:19.830 | **Un seul toucher « Me désinscrire »** | POST `/api/newsletter/unsubscribe/JqSjCZ…` à 09:10:19.903 | [LIVE] |
+| 09:10:20.522 | Réponse du serveur | **303, `Location: https://deviens-marrant.fr/lettre?statut=desinscrit`** en 0,6 s | [LIVE] |
+| 09:10:21.903 | Page d'arrivée | bandeau **« C’est fait, tu ne recevras plus la lettre. »**, « Mauvais bouton ? Te réinscrire », aperçu du dernier numéro ; capture relue, rien de tronqué | [LIVE] |
+| 09:11:10 | Contrôle Umami | 6 événements de test enregistrés, autant que partis (tableau ci-dessous) | [LIVE, API Umami en lecture] |
+| 09:11:14 | Contrôle Resend | aucun autre envoi depuis 09:09:36.760 | [LIVE, API Resend en lecture] |
+
+Zéro erreur JS sur les deux étapes (aucun `pageerror`, aucune erreur console, aucune requête en échec). La page vue de `/lettre/desinscrire` est enregistrée **sans le jeton**.
+
+### Événements Umami de test du 24/12 (à retirer de la lecture des chiffres)
+
+**24/12/2026, 6 événements de 09:09:31 à 09:10:21 UTC**, tous US, chrome, mobile, **6 sessions** (même cause que l'Anomalie 1). Les 6 événements FR de 09:05 à 09:07 sur `/blog/exercices-developper-humour` sont d'un vrai visiteur, pas du test.
+
+| Heure UTC | Événement | Données | Session |
+|---|---|---|---|
+| 09:09:31 | page vue | `/lettre` | `a2a7926a…` |
+| 09:09:31 | `lettre-vu` | emplacement `page` | `d8496d61…` (même identifiant qu'un événement du 23/12) |
+| 09:09:33 | `lettre-focus` | emplacement `page` | `9d04f66e…` |
+| 09:09:34 | `lettre-envoi` | emplacement `page` (**pas de `variante`** : la variante `extrait-v2` n'est pas touchée) | `e70bcfba…` |
+| 09:10:17 | page vue | `/lettre/desinscrire` | `ad57a495…` |
+| 09:10:21 | page vue | `/lettre?statut=desinscrit` | `5a351fe3…` |
+
+**Pour @data-analyst** : ce `lettre-envoi` `page` du 24/12 09:09:34 n'est pas une inscription réelle (c'est une réinscription d'adresse déjà confirmée, qui n'a produit qu'un e-mail « déjà inscrit »). Retirer aussi 6 sessions et 3 pages vues du trafic.
+
 ## État et écritures en production
 
 - 1 ligne `NewsletterSubscriber` créée par le parcours du site (PENDING 23/12 09:00, CONFIRMED 09:00:39, preuve `lettre-mensuelle-v4-ligne` attendue d'après le code, non lue en base), lignes du limiteur (expirent seules), 1 e-mail Resend vers l'adresse de test. Aucune écriture directe en base, aucun compte, aucun paiement, aucun autre formulaire, pas de déploiement, Stripe ni DNS. [LIVE pour les réponses, STATIQUE + déduction pour la base]
+- 24/12 : par le parcours du site uniquement, 1 réinscription (ligne existante, envoi « déjà inscrit », lignes du limiteur) et 1 désinscription de la même ligne (09:10:20), 1 e-mail Resend vers l'adresse de test. Aucune autre écriture. Attendu en base (non lu) : statut désinscrit pour `delivered+lettre-test-20261223@resend.dev`.
 - Lecture en base possible avec un accès à la vraie base (voir Anomalie 1 du 12/12) : `SELECT status, "consentText", "confirmedAt", source FROM "NewsletterSubscriber" WHERE email = 'delivered+lettre-test-20261223@resend.dev'`, attendu `CONFIRMED`, `consentText` commençant par `lettre-mensuelle-v4-ligne : `, 23/12 09:00:39.
 
 ## Anomalies

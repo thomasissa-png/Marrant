@@ -22,8 +22,8 @@ Règle : toute tâche programmée Marrant a son texte ici, copié mot pour mot. 
 
 | Nom | Horaire | Id (session DM5) |
 |---|---|---|
-| Marrant : revue humour et validation du lot S01 (24/12) | une fois, 24/12/2026 09:47 Paris | `trig_01L72gsSEV9FgCdT1zbSNv2u` |
-| Marrant : désinscrire l'adresse de test de la lettre | une fois, 24/12/2026 10:05 Paris | `trig_015sit9eD7DWKtnzwXRcru4d` |
+| Marrant : revue humour et validation du lot S01 (24/12) | une fois, 24/12/2026 09:47 Paris, faite le 24/12 | `trig_01L72gsSEV9FgCdT1zbSNv2u` |
+| Marrant : désinscrire l'adresse de test de la lettre | une fois, 24/12/2026 10:05 Paris, faite le 24/12 (désinscrite à 09:10 UTC) | `trig_015sit9eD7DWKtnzwXRcru4d` |
 | Marrant, revue du samedi (blog, SEO, réseaux) | `CRON_TZ=Europe/Paris 5 15 * * 6` | `trig_017pt3JvmcprbK9ScFYuFVZR` |
 | Marrant : carnet de janvier visible en ligne (01/01) | une fois, 01/01/2027 10:13 Paris | `trig_01PNx7x77TXDhNtACMqLruqM` |
 | Marrant : extrait du numéro 3 affiché | une fois, 07/01/2027 08:23 Paris | `trig_01LEb3fb1fHZzJj6QYMzv3vo` |
