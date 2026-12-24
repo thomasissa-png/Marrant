@@ -1,0 +1,151 @@
+# Le pouvoir de l'humour dans la gestion de classe
+
+16 h 25. Tu es au milieu d'une phrase quand un sac se ferme au fond de la salle. Puis un deuxième. En dix secondes, toute la classe est prête à évacuer, manteau compris.
+
+Tu peux crier « Je n'ai pas dit qu'on rangeait ! ». Tu l'as déjà crié hier. Ou tu peux regarder les sacs, puis la classe, et dire très calmement :
+
+**« Vos sacs sont prêts, ils peuvent y aller. Vous, vous restez. »**
+
+Ils rient, les trousses ressortent, tu finis ta phrase. Tu n'as pas haussé le ton et personne n'a perdu la face.
+
+Ce genre de réplique se fabrique. Voici comment, quoi faire quand l'élève insiste, et quand il vaut mieux te taire.
+
+## D'abord, choisis ta cible
+
+Un élève arrive en retard. La porte grince, tout le monde se retourne. Tu as deux blagues sous la main.
+
+**« Tiens, un revenant ! »** Toute la classe rit, sauf lui.
+
+**« Installe-toi, tu n'as raté que les pubs. »** Toute la classe rit, lui aussi, et il s'assoit.
+
+Dans la première, on rit de l'élève. Dans la seconde, on rit de ton cours, et ton cours s'en remettra. Tout l'article tient là-dessus : tu ris de la situation, d'un objet ou de toi, jamais d'un élève. Avant de parler, demande-toi qui ne va pas rire. Si c'est lui, garde-la pour toi.
+
+Et s'il arrive en retard tous les mardis, ça se règle à deux, après le cours, sans blague.
+
+## Trois façons de trouver la réplique
+
+### 1. Prends la phrase au mot
+
+L'élève lance une question pour gagner du temps. Réponds-y, très sérieusement.
+
+- « Vous avez quel âge ? »
+- **« En début d'heure ou maintenant ? »**
+
+- « On peut faire cours dehors ? »
+- **« On a déjà du mal dedans. »**
+
+- « On peut regarder un film ? »
+- **« Bien sûr. Il me faut juste un câble HDMI et un miracle. »**
+
+### 2. Va plus loin que lui
+
+Il s'attend à ce que tu te défendes. Donne-lui raison, et même un peu trop.
+
+- « Vous étiez pas là hier, c'était trop bien. »
+- **« Moi aussi, j'ai trouvé ça très bien. »**
+
+Tu annonces l'exercice trois, et la classe soupire d'un seul bloc :
+
+- **« Gardez-en un peu, vous n'avez pas vu la question quatre. »**
+
+Tu te retournes, un élève est en train de t'imiter. Il se fige. Toi, en connaisseur :
+
+- **« Pas mal. Il manque la fatigue. »**
+
+### 3. Accuse l'objet
+
+Une salle de classe est pleine de coupables qui ne se vexeront jamais.
+
+Le vidéoprojecteur s'éteint en plein cours :
+
+- **« Il a vu la suite, il a préféré partir. »**
+
+On te réclame les copies, encore :
+
+- **« J'espérais qu'elles se corrigeraient toutes seules, elles n'ont fait aucun effort. »**
+
+Là, le reproche est juste. Donne une vraie date juste après, écris-la au tableau, et tiens-la.
+
+« Vous êtes de mauvaise humeur ? » Accuse ton visage :
+
+- **« Non, ça va. C'est lui qui n'a pas été prévenu. »**
+
+Et si tu es vraiment à cran, dis-le simplement : « Je suis fatigué, ça n'a rien à voir avec vous. » Ils comprennent très bien.
+
+## Et s'il insiste ?
+
+Il va insister. C'est là que beaucoup de blagues se gâtent : on en fait une deuxième, puis une troisième, et le cours devient un match. Alors une seule. À la relance, tu réponds sérieusement. Si ça continue, vous en parlez à deux. Et chaque réponse finit par la consigne.
+
+**La provocation pure :**
+
+- « C'est nul, votre cours. »
+- **« Toi, tu l'as une fois. Moi, quatre fois aujourd'hui. Exercice trois. »**
+- « Non mais sérieux, c'est nul. »
+- **« J'ai entendu. On en parle à la fin de l'heure, tous les deux. Exercice trois. »**
+
+Et tu en parles pour de bon, porte ouverte. Il a parfois une vraie critique. Il a parfois juste passé une sale journée.
+
+**La provocation qui cache une question :**
+
+- « Avec ChatGPT, on n'a plus besoin de vous. »
+- **« Oui, mais lui, tu peux l'éteindre. »**
+- « Non mais ça sert à quoi d'apprendre, alors ? »
+- **« À voir quand il se trompe. Et il se trompe avec beaucoup d'assurance. Question deux. »**
+
+« Ça sert à quoi ? » reviendra à chaque chapitre. Prépare ta réponse avant eux : une phrase, un exemple de la vraie vie.
+
+## Laisse-les être drôles aussi
+
+Un élève sort une excellente blague en plein cours, sans méchanceté. Le réflexe, c'est de froncer les sourcils pour cacher qu'on a envie de rire. Ris. Puis :
+
+- **« Elle est bonne, je te la pique. Exercice trois. »**
+
+Il a eu son public, tu as récupéré ta classe. Un élève qui peut te faire rire a moins besoin de te faire craquer.
+
+Même chose quand on te corrige au tableau :
+
+- **« Notez la date : un adulte vient de reconnaître une erreur. »**
+
+Une limite : exagère, mais ne te rabaisse pas. Ton écriture, ta fatigue, ton combat contre la photocopieuse, vas-y. « De toute façon, je suis nul », jamais, même pour rire. On te le resservira en mars.
+
+## Garder la main
+
+Brouhaha général. Tu poses ton feutre, tu t'assois au bord du bureau et tu attends. Au premier creux, à voix basse :
+
+- **« Prenez votre temps. Je suis là jusqu'à la retraite. »**
+
+Ça sourit au premier rang, ça se tait au deuxième, et le fond finit par se demander ce qui se passe. Enchaîne tout de suite, sans sourire cette fois :
+
+- **« On pose les stylos et on écoute. »**
+
+C'est ce passage de l'un à l'autre qui fait ton autorité : ils voient que tu décides du moment où on rit. Pour la sécurité, une consigne que tu as déjà répétée ou un manque de respect, commence directement par le ton sérieux.
+
+## Quand se taire
+
+**L'ironie sur un élève.** « Brillant, vraiment », à celui qui vient de se tromper : la classe rit, et lui ne lèvera plus la main.
+
+**Le surnom.** Même affectueux. Il ne peut pas le refuser sans passer pour susceptible.
+
+**Le rire de tous contre un seul.** Même si la blague ne vient pas de toi, coupe net : **« On ne rit pas de quelqu'un ici. On reprend. »** Puis va voir l'élève à part, et préviens la vie scolaire si ça se répète.
+
+**Ce qui est grave.** Insulte, menace, propos discriminatoire, harcèlement, élève qui va mal : aucune blague, rien devant la classe, et la vie scolaire ou la direction prévenue le jour même.
+
+**Le second degré en 6e.** Certains te croiront sur parole. Reste sur les objets et sur l'absurde.
+
+Et si une phrase a blessé, tu le verras : un regard qui se baisse, un rire en retard. Va t'excuser auprès de l'élève. Si la classe a entendu, dis-le aussi devant elle, sans le nommer : **« Tout à l'heure, ma remarque était déplacée. Je m'en excuse. »**
+
+> **À retenir**
+> - Ris de la situation, d'un objet ou de toi. Jamais d'un élève.
+> - Pour trouver : prends la phrase au mot, va plus loin, accuse l'objet.
+> - Une seule blague. À la relance, réponse sérieuse. Ensuite, à deux.
+> - Le dernier mot est toujours la consigne.
+
+## Demain, une seule
+
+Tu connais déjà la phrase que tes élèves te sortiront demain, au mot près. Prends deux minutes ce soir, choisis une des trois façons, et note ta réponse sur un post-it.
+
+Au pire, elle tombe à plat. Dans ce cas, ne l'explique pas : **« Je la garde pour l'an prochain. Page quarante. »**
+
+---
+
+Alex Durand n'est pas prof : il s'intéresse à ce qui fait rire, à ce qui blesse, et à la façon dont la répartie s'apprend. Il anime Deviens Marrant, un site consacré à l'humour et à la répartie dans les conversations de tous les jours : [deviens-marrant.fr](https://deviens-marrant.fr/)
