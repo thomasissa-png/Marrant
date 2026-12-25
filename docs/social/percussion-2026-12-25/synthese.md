@@ -1,3 +1,5 @@
+> **REFUSÉ PAR THOMAS LE 25/12/2026 : pas le niveau stand-up. Ne pas publier, ne pas transmettre à Grok, ne pas reprendre comme modèle.**
+
 # Percussion de tous les formats : deux tours à l'aveugle, 25/12/2026
 
 Demande de Thomas (25/12) : tous les formats doivent être aussi percutants que l'article Prof Dom v7.

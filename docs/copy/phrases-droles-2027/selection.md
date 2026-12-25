@@ -1,3 +1,5 @@
+> **REFUSÉ PAR THOMAS LE 25/12/2026 : pas le niveau stand-up. Ne pas publier, ne pas transmettre à Grok, ne pas reprendre comme modèle.**
+
 # Les 33 répliques retenues (25/12/2026)
 
 Note = moyenne de rire des juges à l'aveugle (3 à 6 par réplique). Texte intouchable. « actuelle » = déjà dans l'article.

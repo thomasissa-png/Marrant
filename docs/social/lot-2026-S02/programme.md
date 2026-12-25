@@ -1,3 +1,5 @@
+> **REFUSÉ PAR THOMAS LE 25/12/2026 : pas le niveau stand-up. Ne pas publier, ne pas transmettre à Grok, ne pas reprendre comme modèle.**
+
 # Lot S02 (ven. 1er au jeu. 7 janvier 2027) : dix vannes, 28 créneaux
 
 Notes : moyenne de rire de tous les juges à l'aveugle qui ont vu la vanne (3 à 9 juges). Narrateur unique : un homme marié, des enfants.

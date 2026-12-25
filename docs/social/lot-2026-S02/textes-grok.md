@@ -1,3 +1,5 @@
+> **REFUSÉ PAR THOMAS LE 25/12/2026 : pas le niveau stand-up. Ne pas publier, ne pas transmettre à Grok, ne pas reprendre comme modèle.**
+
 # Textes S02 pour Grok (ven. 1er au jeu. 7 janvier 2027)
 
 Dix vannes déclinées sur 28 créneaux, 4 par jour ; textes à reprendre au caractère près, tu ne choisis rien et tu n'écris rien.

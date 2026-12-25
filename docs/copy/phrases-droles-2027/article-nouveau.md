@@ -1,3 +1,5 @@
+> **REFUSÉ PAR THOMAS LE 25/12/2026 : pas le niveau stand-up. Ne pas publier, ne pas transmettre à Grok, ne pas reprendre comme modèle.**
+
 Tu connais ce moment où quelqu'un sort la phrase drôle parfaite, pile au bon moment, et toute la table explose ? Toi, tu trouves la bonne réplique sous la douche, trois heures plus tard.
 
 Les gens drôles ne sont pas tous des génies de l'improvisation. La plupart ont juste **un stock de phrases rodées**. Regarde Paul Mirabel : derrière son naturel de scène, il y a de la préparation que personne ne voit.
