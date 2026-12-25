@@ -20,11 +20,11 @@ X1, X 12h30 :
 Technique : l'autodérision, on avoue son doute avec aplomb.
 
 V1, Reel 15h05 et TikTok 18h (S02-V1.mp4) :
-Écran 1 : Ma fille a dit à Mamie : « Papa dit que ton rôti est une punition. »
-Écran 2 : Mamie m'a resservi sans un mot.
-Écran 3 : Puis : « Mange. C'est le principe. »
-Carte : La technique / L'aveu assumé / Mamie confirme au lieu de nier.
-Légende : Le dimanche chez Mamie a ses règles. #humour #famille #repas
+Écran 1 : Karim jure qu'il ne ment jamais à sa mère.
+Écran 2 : Au téléphone : « Je suis chez moi, maman. »
+Écran 3 : Le barman : « Même chose, Karim ? »
+Carte : La technique / Le démenti / Un témoin parle au mauvais moment.
+Légende : Les mères savent toujours, de toute façon. #humour #famille #soiree
 
 C1, Instagram image 19h30 (S02-C1-slide1.png et S02-C1-slide2.png) :
 Slide 1 :
@@ -131,17 +131,17 @@ Légende : À garder sous la main pour les réunions. #humour #confiance #quotid
 ## MAR. 5 JANVIER
 
 L5, LinkedIn 8h15 :
-Sandrine n'a jamais souhaité la bonne année à personne.
-Le 4 janvier, mail à toute l'équipe : « Bonne année. Valable pour les six dernières. »
+Mon voisin me rend ma tondeuse sans le moteur :
+« Tu verras, elle est beaucoup plus légère. »
 
-La technique : le calcul absurde, un seul vœu solde six années.
+La technique : la mauvaise foi, la casse est vendue comme un progrès.
 
 X5, X 12h30 :
-Ma fille a dit à Mamie : « Papa dit que ton rôti est une punition. »
-Mamie m'a resservi sans un mot.
-Puis : « Mange. C'est le principe. »
+Karim jure qu'il ne ment jamais à sa mère.
+Au téléphone : « Je suis chez moi, maman. »
+Le barman : « Même chose, Karim ? »
 
-Technique : l'aveu assumé, Mamie confirme au lieu de nier.
+Technique : le démenti, un témoin parle au mauvais moment.
 
 V5, Reel 15h05 et TikTok 18h (S02-V5.mp4) :
 Écran 1 : Ma sœur présente son nouveau copain à Mamie.
@@ -182,10 +182,10 @@ Légende : Prêter un livre, c'est toujours un pari. #humour #amis #livre
 
 C6, Instagram image 19h30 (S02-C6-slide1.png et S02-C6-slide2.png) :
 Slide 1 :
-Sandrine n'a jamais souhaité la bonne année à personne.
-Le 4 janvier, mail à toute l'équipe : « Bonne année. Valable pour les six dernières. »
-Slide 2 : La technique / Le calcul absurde / Un seul vœu solde six années.
-Légende : Les bonnes résolutions arrivent parfois en retard. #humour #bureau #bonneannee
+Mon voisin me rend ma tondeuse sans le moteur :
+« Tu verras, elle est beaucoup plus légère. »
+Slide 2 : La technique / La mauvaise foi / La casse est vendue comme un progrès.
+Légende : Prêter à son voisin, c'est tout un engagement. #humour #voisins #jardin
 
 ## JEU. 7 JANVIER
 
@@ -196,10 +196,10 @@ L7, LinkedIn 8h15 :
 La technique : l'autodérision, on avoue son doute avec aplomb.
 
 X7, X 12h30 :
-Sandrine n'a jamais souhaité la bonne année à personne.
-Le 4 janvier, mail à toute l'équipe : « Bonne année. Valable pour les six dernières. »
+Mon voisin me rend ma tondeuse sans le moteur :
+« Tu verras, elle est beaucoup plus légère. »
 
-Technique : le calcul absurde, un seul vœu solde six années.
+Technique : la mauvaise foi, la casse est vendue comme un progrès.
 
 V7, Reel 15h05 et TikTok 18h (S02-V7.mp4) :
 Écran 1 : Je suis en froid avec Sylvie de la compta depuis 2017.

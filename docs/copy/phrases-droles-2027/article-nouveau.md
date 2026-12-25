@@ -13,7 +13,7 @@ Envie d'un catalogue plus large ? [Nos vannes sont classées par catégorie](/va
 La machine à café, c'est l'open mic du monde professionnel. Ton public est captif (il attend son expresso), l'ambiance est détendue, et la barre est basse, ce qui veut dire qu'une phrase drôle bien placée te fait passer pour le Fary du 3e étage.
 
 **1. « Tiens, déjà là ? » (il est 9 h 20)**
-**« Mon badge dit 8 h 58. Il est très loyal. »**
+**« Mon badge dit 8 h 58. Il ment très bien. »**
 → *Lance-la en continuant à marcher, l'air de rien, sans t'arrêter pour négocier.*
 
 **2. « Il est bon, ce café ? »**
@@ -29,8 +29,8 @@ La machine à café, c'est l'open mic du monde professionnel. Ton public est cap
 → *Dis-la d'une voix légère, comme une organisation bien pensée, sans t'attarder sur le début.*
 
 **5. « Alors, ce week-end ? »**
-**« Samedi, très bien. Dimanche à 17 h, j'ai commencé à avoir peur de cette question. »**
-→ *Prends ton temps sur le samedi, puis laisse un petit blanc avant d'attaquer le dimanche.*
+**« Super. J'ai passé samedi à faire semblant d'avoir des projets. »**
+→ *Dis « Super » avec entrain, puis baisse d'un ton pour la suite.*
 
 **6. « Tu as vu mon mail ? »**
 **« Il est dans mon dossier "Quand je serai courageux". »**
@@ -89,10 +89,10 @@ Blanche Gardin a prouvé qu'on peut être cash, drôle et séduisant en même te
 → *Réponds sans hésiter, d'un ton détendu, comme une preuve de maturité.*
 
 **16. Un silence s'installe**
-**« Je trouve ça reposant. Dans dix secondes, je serai obligé d'inventer un hobby. »**
-→ *Laisse le silence durer deux secondes, puis lance-la doucement, presque pour toi-même.*
+**« Je relis la carte. Elle a plus de conversation que moi. »**
+→ *Garde la carte en main, laisse passer deux secondes, puis lève les yeux.*
 
-**17. « Tu cherches quoi, ici ? »**
+**17. « Tu cherches quoi, sur cette appli ? » (pendant le premier rendez-vous)**
 **« Un deuxième rendez-vous. Le premier est encore en cours. »**
 → *Dis-la avec un sourire en coin, sur le ton de la confidence.*
 
@@ -101,8 +101,8 @@ Blanche Gardin a prouvé qu'on peut être cash, drôle et séduisant en même te
 → *Marque une seconde de pause après « très bien », juste le temps que l'autre y croie.*
 
 **19. « C'est quoi, ton pire défaut ? »**
-**« Je compte les rires. Tu en es à deux. »**
-→ *Penche-toi un peu vers l'autre et dis-la avec un grand sérieux, comme un secret.*
+**« Les prénoms. Je t'appelle "toi" depuis vingt minutes. »**
+→ *Prends l'air de réfléchir, puis avoue-le sérieusement. Et retiens le prénom pour de vrai.*
 
 Pour transformer ces phrases en vraie répartie, [l'art de la répartie s'apprend](/blog/comment-avoir-de-la-repartie) : on t'explique la mécanique derrière les gens qui ont « toujours le bon mot ».
 
@@ -113,7 +113,7 @@ Pour transformer ces phrases en vraie répartie, [l'art de la répartie s'appren
 Panayotis Pascot a montré que la vulnérabilité pouvait être une force comique. Quand tu reprends ta vie sociale après un passage à vide (rupture, déménagement, perte de confiance), l'humour permet de revenir sans en faire une affaire d'État. Pas besoin de faire le clown, juste de montrer que t'as du recul.
 
 **20. « On ne te voit plus ! »**
-**« Je sais. J'ai fait installer un judas. »**
+**« Je sais. Je regarde par le judas et j'attends que vous partiez. »**
 → *Dis-la le sourire aux lèvres, sans te justifier ensuite : laisse l'autre rire d'abord.*
 
 **21. « Alors, tu as rencontré quelqu'un ? »**
@@ -160,9 +160,9 @@ Le format texte a ses propres règles. Imagine Waly Dia privé de sa voix : à l
 **« J'ai tout suivi, sauf le sujet. »**
 → *Dis-la avec aplomb, en hochant la tête, comme si tu rendais un compte rendu.*
 
-**29. « Bon, on se refait un point demain ? »**
-**« Oui. J'amène mon carnet. Il est encore sous plastique. »**
-→ *Réponds d'un ton appliqué, comme un bon élève, sans lever les yeux de ton écran.*
+**29. « On se refait un point ? »**
+**« Avec plaisir. Je n'ai rien fait depuis le dernier, donc court. »**
+→ *Réponds d'un ton très professionnel, et garde-la pour une équipe qui te connaît bien.*
 
 **30. « Quelqu'un a une idée ? »**
 **« Oui. Mais si je la dis, c'est moi qui la fais. »**
