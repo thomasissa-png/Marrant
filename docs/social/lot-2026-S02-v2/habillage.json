@@ -1,0 +1,152 @@
+{
+ "ROBERT": {
+  "technique": "l'ironie de situation",
+  "explication": "une confusion d'identité qui change tout",
+  "ecrans": [
+   "Pour mon entretien, j'ai emprunté le costume de mon père.",
+   "Son nom est cousu sur la manche. Le recruteur m'a appelé Robert toute l'heure.",
+   "Robert commence en septembre."
+  ],
+  "legende": "Un costume emprunté, un entretien, un malentendu.",
+  "hashtags": [
+   "#humour",
+   "#entretien",
+   "#emploi"
+  ]
+ },
+ "PSY": {
+  "technique": "l'ironie de situation",
+  "explication": "la vérification contredit le conseil",
+  "ecrans": [
+   "Mon psy m'a dit que je devais",
+   "arrêter de me comparer aux autres.",
+   "J'ai vérifié, les autres n'ont pas ce problème."
+  ],
+  "legende": "Une séance utile, à sa façon.",
+  "hashtags": [
+   "#humour",
+   "#psy",
+   "#quotidien"
+  ]
+ },
+ "SALAIRES": {
+  "technique": "le détail qui trahit",
+  "explication": "un geste qui en dit long",
+  "ecrans": [
+   "Avec un collègue,",
+   "on a enfin comparé nos salaires.",
+   "Il a payé le café. Sans un mot."
+  ],
+  "legende": "Parler d'argent au travail reste un sport de combat.",
+  "hashtags": [
+   "#humour",
+   "#bureau",
+   "#salaire"
+  ]
+ },
+ "DISCOURS": {
+  "technique": "l'euphémisme",
+  "explication": "un mot poli couvre un aveu",
+  "ecrans": [
+   "J'ai demandé à l'IA d'écrire mon discours pour le mariage de mon frère.",
+   "Elle m'a posé cinq questions sur lui.",
+   "J'ai su répondre à deux. Le discours est très pudique."
+  ],
+  "legende": "Écrire un discours de mariage, version moderne.",
+  "hashtags": [
+   "#humour",
+   "#mariage",
+   "#ia"
+  ]
+ },
+ "TUTEUR": {
+  "technique": "le détail qui trahit",
+  "explication": "un compliment en dit trop long",
+  "ecrans": [
+   "Mon tuteur a lu mon rapport de stage.",
+   "Il m'a dit « les remerciements sont très bien ».",
+   "Ils sont en page 2. Le rapport commence page 3."
+  ],
+  "legende": "Le rapport de stage, cet exercice si personnel.",
+  "hashtags": [
+   "#humour",
+   "#stage",
+   "#etudiant"
+  ]
+ },
+ "CONSOLE": {
+  "technique": "le détail qui trahit",
+  "explication": "un enfant parle un peu trop",
+  "ecrans": [
+   "Mon frère m'a emprunté ma console il y a dix ans.",
+   "Son fils vient de me dire",
+   "que c'était la leur."
+  ],
+  "legende": "Prêter un objet à sa famille, un grand classique.",
+  "hashtags": [
+   "#humour",
+   "#famille",
+   "#jeuxvideo"
+  ]
+ },
+ "VISIO": {
+  "technique": "le sous-entendu",
+  "explication": "la politesse qui cache un doute",
+  "ecrans": [
+   "Ma voisine m'a dit qu'elle m'entendait parler seul toute la journée à travers le mur.",
+   "J'ai répondu que j'étais en visio.",
+   "Elle m'a demandé si on me répondait, parfois."
+  ],
+  "legende": "Travailler de chez soi a ses effets secondaires.",
+  "hashtags": [
+   "#humour",
+   "#teletravail",
+   "#voisin"
+  ]
+ },
+ "APPART": {
+  "technique": "l'exagération",
+  "explication": "un petit compliment pris très au sérieux",
+  "ecrans": [
+   "Mon père a vu mon appart.",
+   "Il a dit « c'est pas mal ».",
+   "Je lui ai demandé de me le mettre par écrit."
+  ],
+  "legende": "Les compliments de papa se méritent.",
+  "hashtags": [
+   "#humour",
+   "#parents",
+   "#appart"
+  ]
+ },
+ "ENTRETIEN": {
+  "technique": "l'anticlimax",
+  "explication": "la préparation face à une question banale",
+  "ecrans": [
+   "J'ai préparé mon entretien pendant trois jours.",
+   "Première question : « Vous avez trouvé facilement ? »",
+   "J'avais rien préparé pour ça. J'ai dit « plus ou moins ». Il a noté."
+  ],
+  "legende": "Trois jours de préparation, et pourtant.",
+  "hashtags": [
+   "#humour",
+   "#entretien",
+   "#rh"
+  ]
+ },
+ "MANUSCRIT": {
+  "technique": "l'autodérision",
+  "explication": "un éloge qui ne rassure pas",
+  "ecrans": [
+   "J'ai demandé à l'IA un avis honnête sur mon manuscrit.",
+   "Elle a répondu « passionnant ».",
+   "C'est le mot de ma mère. Je cherche quelqu'un qui me déteste."
+  ],
+  "legende": "Chercher un avis honnête à l'ère de l'IA.",
+  "hashtags": [
+   "#humour",
+   "#ecriture",
+   "#ia"
+  ]
+ }
+}
