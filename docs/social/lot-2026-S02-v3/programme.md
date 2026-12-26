@@ -1,4 +1,4 @@
-# Lot S02 v3 (ven. 1er au jeu. 7 janvier 2027) : dix vannes, statut « en attente de l'accord de Thomas »
+# Lot S02 v3 (ven. 1er au jeu. 7 janvier 2027) : dix vannes, validé par Thomas le 26/12/2026
 
 Remplace `../lot-2026-S02-v2/`. Sept vannes de la v2 gardées, trois retirées parce que les deux juges à l'aveugle du 26/12 ne les mettent pas toutes les deux au niveau (`../revue-humour-2026-12-26/synthese.md`) : CONSOLE (5 et 4), PSY (5 et 6), SALAIRES (5 et 7). Trois entrent, prises dans les phrases étalons :
 - ALEXA : passée une seule fois, sur X le 13/10, 4 impressions ;
