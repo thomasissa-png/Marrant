@@ -1,5 +1,7 @@
 # Modèle proposé : LES TROIS COUPS (26/12/2026, en attente du choix de Thomas)
 
+> **Écarté par Thomas le 26/12** (« beaucoup trop téléphoné »). Remplacé par `modele-au-micro.md`. Gardé pour mémoire.
+
 **En une phrase** : au théâtre, trois coups annoncent le lever de rideau ; chez nous, trois coups annoncent la chute.
 
 D'où il vient : le blanc avant la chute (`concept-creatif.md`), plus notre seule faiblesse mesurée (4 à 5 s regardées sur 10 sur Instagram, `ce-qui-marche.md`).

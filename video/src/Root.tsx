@@ -3,6 +3,7 @@ import {Composition} from 'remotion';
 import './commun/polices';
 import {ALEXA} from './commun/types';
 import {DUREE_OBJET, Objet} from './objet/Objet';
+import {Club, dureeClub, type PropsClub} from './club/Club';
 import {DUREE_SCENE, Scene} from './scene/Scene';
 
 const format = {fps: 30, width: 1080, height: 1920} as const;
@@ -18,5 +19,13 @@ export const Root: React.FC = () => (
       {...format}
     />
     <Composition id="Objet" component={Objet} durationInFrames={DUREE_OBJET} defaultProps={ALEXA} {...format} />
+    <Composition
+      id="Club"
+      component={Club}
+      durationInFrames={300}
+      calculateMetadata={({props}) => ({durationInFrames: dureeClub(props)})}
+      defaultProps={{prise: {id: 'essai', blocs: [{texte: ALEXA.installation, debut: 0}], fin: 6}, technique: ALEXA.technique, explication: ALEXA.explication} as PropsClub}
+      {...format}
+    />
   </>
 );

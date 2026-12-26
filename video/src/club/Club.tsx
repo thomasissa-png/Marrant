@@ -1,0 +1,75 @@
+import React from 'react';
+import {AbsoluteFill, Audio, interpolate, Sequence, staticFile, useCurrentFrame} from 'remotion';
+import {POLICE} from '../commun/polices';
+import {Decor} from '../scene/Decor';
+import {Micro} from '../scene/Micro';
+import {ajuster, typo} from '../scene/Texte';
+import {GRAIN} from '../scene/textures';
+
+// « Au micro » : une vanne racontée d'un trait, plan unique, comme filmée depuis la salle.
+// Rien n'annonce la chute : même lumière, mêmes sous-titres, même rythme. Le rire arrive après, et c'est lui qui la signale.
+export type Prise = {id: string; blocs: {texte: string; debut: number}[]; fin: number};
+export type PropsClub = {prise: Prise; technique: string; explication: string};
+
+const FPS = 30;
+const DEBUT = 5;
+const cl = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
+const im = (s: number) => DEBUT + Math.round(s * FPS);
+export const dureeClub = (p: PropsClub) => im(p.prise.fin) + 108;
+
+export const Club: React.FC<PropsClub> = ({prise, technique, explication}) => {
+  const f = useCurrentFrame();
+  const fin = im(prise.fin);
+  const duree = fin + 108;
+  const rire = fin - 4;
+  const carte = fin + 34;
+
+  // Caméra tenue à la main : dérive lente, jamais calée sur le texte.
+  const s = (a: number, b: number) => Math.sin(f / a + b);
+  const x = 7 * s(47, 0.4) + 3 * s(19, 2.1);
+  const y = 5 * s(61, 1.7) + 2.5 * s(23, 0.3);
+  const r = 0.22 * s(71, 0.9) + 0.08 * s(29, 2.6);
+  const zoom = interpolate(f, [0, duree], [1.16, 1.22]);
+  const vie = 0.02 * Math.sin(f * 0.21) + 0.012 * Math.sin(f * 0.53 + 1.3);
+
+  let courant = 0;
+  prise.blocs.forEach((b, i) => {
+    if (f >= im(b.debut) - 2) courant = i;
+  });
+  const bloc = ajuster(typo(prise.blocs[courant].texte), 880, 330, 66, 86, 1.12, 3);
+  const c = interpolate(f, [carte, carte + 12], [0, 1], cl);
+
+  return (
+    <AbsoluteFill style={{backgroundColor: '#0D0D0D', overflow: 'hidden', fontFamily: POLICE}}>
+      <AbsoluteFill style={{transform: `translate(${x}px, ${y}px) rotate(${r}deg) scale(${zoom})`, transformOrigin: '620px 1050px'}}>
+        <Decor cle={1.12 + vie} ouverture={1.12} frame={f} chaud={0.35} violet={1.15} />
+        <Micro cle={1.12 + vie} face={0.7} violet={1.15} />
+      </AbsoluteFill>
+      <AbsoluteFill style={{background: 'radial-gradient(ellipse 820px 1200px at 560px 980px, rgba(0,0,0,0) 55%, rgba(0,0,0,0.6) 100%)'}} />
+
+      <div style={{position: 'absolute', left: 100, top: 330, width: 880, fontWeight: 800, fontSize: bloc.taille, lineHeight: 1.12, letterSpacing: '-0.02em', color: '#FFFFFF', textShadow: '0 3px 18px rgba(0,0,0,0.75)'}}>
+        {bloc.lignes.map((l, i) => (
+          <div key={i} style={{whiteSpace: 'nowrap'}}>{l.join(' ')}</div>
+        ))}
+      </div>
+
+      <div style={{position: 'absolute', left: 100, top: 1490, width: 800, opacity: c, textShadow: '0 2px 14px rgba(0,0,0,0.9)'}}>
+        <div style={{fontSize: 54, fontWeight: 800, color: '#B79CFF', letterSpacing: '-0.01em'}}>{typo(technique)}</div>
+        <div style={{fontSize: 42, fontWeight: 600, color: '#FFF9F0', marginTop: 8}}>{typo(explication)}</div>
+      </div>
+
+      <AbsoluteFill style={{backgroundImage: `url(${GRAIN})`, backgroundPosition: `${(f * 97) % 256}px ${(f * 61) % 256}px`, opacity: 0.07}} />
+
+      <Audio src={staticFile('son/scene-salle.wav')} loop volume={0.9} />
+      <Sequence from={DEBUT} layout="none">
+        <Audio src={staticFile(`son/prise/${prise.id}.wav`)} />
+      </Sequence>
+      <Sequence from={rire} layout="none">
+        <Audio src={staticFile('son/rires.wav')} volume={0.85} />
+      </Sequence>
+      <Sequence from={fin + 40} layout="none">
+        <Audio src={staticFile('son/musique-reprise.wav')} volume={(i) => 0.45 * interpolate(i, [44, 66], [1, 0], cl)} />
+      </Sequence>
+    </AbsoluteFill>
+  );
+};

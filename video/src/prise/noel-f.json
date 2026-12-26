@@ -1,0 +1,26 @@
+{
+ "id": "noel-f",
+ "blocs": [
+  {
+   "texte": "À Noël, entre le fromage et la bûche,",
+   "debut": 0
+  },
+  {
+   "texte": "mes parents me disent",
+   "debut": 2.67
+  },
+  {
+   "texte": "qu'ils sont fiers de moi.",
+   "debut": 3.4
+  },
+  {
+   "texte": "Je dis : « Ah ouais ? Genre quoi ? »",
+   "debut": 5.43
+  },
+  {
+   "texte": "Ils ont cherché un moment.",
+   "debut": 7.8
+  }
+ ],
+ "fin": 8.54
+}

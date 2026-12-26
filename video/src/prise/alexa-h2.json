@@ -1,0 +1,22 @@
+{
+ "id": "alexa-h2",
+ "blocs": [
+  {
+   "texte": "Mardi soir, je dis à Alexa",
+   "debut": 0
+  },
+  {
+   "texte": "de me raconter une blague,",
+   "debut": 1.46
+  },
+  {
+   "texte": "parce que voilà, c'est où j'en suis.",
+   "debut": 3.17
+  },
+  {
+   "texte": "Elle me lit mon historique de recherches.",
+   "debut": 4.91
+  }
+ ],
+ "fin": 6.63
+}
