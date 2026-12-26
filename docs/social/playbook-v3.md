@@ -216,7 +216,7 @@ Précautions : comparer à durée d'exposition et conditions comparables ; signa
 ## 10. Points tranchés
 
 Les 14 écarts entre anciennes sources et décisions récentes sont tranchés dans `referentiel-exigences-v7.md`, section 10 (05/12/2026). 
-Objectifs proposés par Claude au 31/01/2027 (revue du 26/12). **Aucun n'est actif tant que Thomas n'a pas tranché.**
+Objectifs au 31/01/2027, validés par Thomas le 26/12/2026 (la copie du Drive, déposée avant, les donne encore comme proposés ; la prochaine version le corrigera).
 
 | Réseau | Proposition | Point de départ |
 |---|---|---|
