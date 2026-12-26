@@ -28,3 +28,14 @@ Chaque vanne a un seul objet, grand, dessiné pour elle, qui joue la chute. Ici 
 
 ## Jugement
 On regarde la vidéo entière et une planche d'images. Question unique : est-ce qu'on s'arrête dessus en faisant défiler, et est-ce que l'image rend la vanne plus drôle ?
+
+## Ajout du 26/12 au soir : l'idée passe avant le décor
+
+Thomas : « Le but n'est pas qu'on les sorte, nous, c'est qu'on trouve le bon modèle qu'on réplique partout sur les choses qui fonctionnent. » Sources : `concept-creatif.md` (le blanc avant la chute) et `ce-qui-marche.md` (on regarde 4 à 5 s sur 10).
+
+**Le concept : LES TROIS COUPS.** Au théâtre, trois coups annoncent le lever de rideau. Ici, trois coups annoncent la chute. Même geste chaque jour, partout :
+1. l'installation, entière dès la première image ;
+2. trois coups (trois points de lumière, trois sons sourds), environ 1,2 s en tout ;
+3. la chute, d'un bloc ;
+4. la technique, 2 s environ.
+Règle mécanique : la coupe est le « / » du catalogue. La chute commence avant 4,5 s pour une vanne courte, parce que nos spectateurs partent entre 4 et 5 s.
