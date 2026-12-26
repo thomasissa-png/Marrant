@@ -1,6 +1,10 @@
 // Une vanne telle que validée : textes au caractère près (docs/social/lot-*/habillage.json).
 // installation / chute : la coupe est le « / » du catalogue, jamais choisie à la main.
+// Prise de voix préparée par scripts/preparer_voix.py : début de chaque mot, en secondes.
+export type Voix = {id: string; installation: number[]; finInstallation: number; chute: number[]; finChute: number};
+
 export type Vanne = {
+  voix?: Voix;
   ecrans: [string, string, string];
   installation: string;
   chute: string;

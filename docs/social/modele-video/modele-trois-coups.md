@@ -35,3 +35,10 @@ Attention : le test 1 en cours (niveau des vannes, 1er au 14/01) suppose que l'h
 - Forme copiable. Ce qui ne se copie pas : les vannes et la régularité.
 - Rien ne prouve encore que l'image nous freine : elle n'a jamais varié.
 - Ce que Grok peut fabriquer avec ce moteur n'est pas vérifié. Repli : le décor lui est livré en images, il ne pose que le texte.
+
+## Essai avec voix et musique (26/12, demande de Thomas : « Il manque la musique et le son qui est lu »)
+- **La voix mène** : chaque mot s'allume quand il est dit, les coups tombent dans son silence, les mots de la chute n'apparaissent qu'en étant prononcés. La chute d'Alexa arrive à 3,6 s au lieu de 4,4 s.
+- **Musique** : contrebasse, balais, claquements de doigts, fabriquée par `video/scripts/musique.py`, libre de droits. Elle s'arrête net au premier coup et répond après la chute.
+- **Voix d'essai** : synthèse, modèle sous licence Apache 2.0, aucune personne imitée. Prononciation contrôlée par transcription, seule et sous la musique : texte exact.
+- **`video/scripts/preparer_voix.py` accepte n'importe quelle prise**, y compris une vraie voix enregistrée au téléphone.
+- **À trancher avant toute publication** : TikTok impose une étiquette sur une voix de synthèse réaliste, et la règle de Thomas est « jamais de mention IA » (`founder-preferences`, 05/10 ; grille G13 et V6). Une voix humaine lève le conflit. La voix de synthèse sert donc de maquette tant que Thomas n'a pas choisi.

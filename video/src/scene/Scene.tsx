@@ -93,7 +93,14 @@ export const Scene: React.FC<Vanne> = (v) => {
           }}
         >
           {ch.lignes.map((l, i) => (
-            <div key={i} style={{whiteSpace: 'nowrap'}}>{l.join(' ')}</div>
+            <div key={i} style={{whiteSpace: 'nowrap'}}>
+              {l.map((m, j) => {
+                // avec une voix, chaque mot de la chute apparaît quand il est dit : on ne la lit pas avant de l'entendre
+                const k = ch.lignes.slice(0, i).reduce((s, x) => s + x.length, 0) + j;
+                const vu = !T.voix || f >= (T.voix.motsChute[k] ?? 0) - 1;
+                return <React.Fragment key={j}>{j ? ' ' : ''}<span style={{opacity: vu ? 1 : 0}}>{m}</span></React.Fragment>;
+              })}
+            </div>
           ))}
         </div>
       )}
@@ -120,11 +127,27 @@ export const Scene: React.FC<Vanne> = (v) => {
         </Sequence>
       ))}
       <Sequence from={T.chute} layout="none">
-        <Audio src={staticFile('son/scene-chute.wav')} />
+        <Audio src={staticFile('son/scene-chute.wav')} volume={T.voix ? 0.45 : 1} />
       </Sequence>
-      <Sequence from={T.technique + 4} layout="none">
-        <Audio src={staticFile('son/scene-note.wav')} />
-      </Sequence>
+      {T.voix && v.voix ? (
+        <>
+          <Sequence from={T.voix.installation} layout="none">
+            <Audio src={staticFile(`son/voix/${v.voix.id}-installation.wav`)} />
+          </Sequence>
+          <Sequence from={T.voix.chute} layout="none">
+            <Audio src={staticFile(`son/voix/${v.voix.id}-chute.wav`)} />
+          </Sequence>
+          {/* la musique s'arrête net au premier coup et ne revient qu'après la chute */}
+          <Audio src={staticFile('son/musique-boucle.wav')} volume={(i) => interpolate(i, [T.coups[0] - 2, T.coups[0]], [0.42, 0], cl)} />
+          <Sequence from={T.voix.fin + 5} layout="none">
+            <Audio src={staticFile('son/musique-reprise.wav')} volume={0.75} />
+          </Sequence>
+        </>
+      ) : (
+        <Sequence from={T.technique + 4} layout="none">
+          <Audio src={staticFile('son/scene-note.wav')} />
+        </Sequence>
+      )}
     </AbsoluteFill>
   );
 };
