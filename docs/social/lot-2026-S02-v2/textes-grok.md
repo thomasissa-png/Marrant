@@ -1,5 +1,7 @@
 # Textes S02 pour Grok (vendredi 1er au jeudi 7 janvier 2027)
 
+> Remplacé le 26/12/2026 par `../lot-2026-S02-v3/` : trois vannes sur dix sont sorties après la relecture à l'aveugle. Ne pas envoyer cette version à Grok.
+
 Dix vannes déclinées sur 28 créneaux, 4 par jour. Textes à reprendre au caractère près : tu ne choisis rien et tu ne réécris rien, tu fabriques les visuels, les vidéos et tu programmes.
 Horaires inchangés : LinkedIn 8h15, X 12h30, vidéo Reel 15h05 puis TikTok 18h (même fichier, 10 s : écrans 2,5 s, 2,5 s, 3 s, carte 2 s), image Instagram 19h30.
 Image : slide 1 = la vanne, slide 2 = la carte « La technique » sur 3 lignes. Vidéo : 3 écrans puis la carte.

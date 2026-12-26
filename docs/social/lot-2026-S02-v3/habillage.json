@@ -1,0 +1,152 @@
+{
+ "ROBERT": {
+  "technique": "l'ironie de situation",
+  "explication": "une confusion d'identité qui change tout",
+  "ecrans": [
+   "Pour mon entretien, j'ai emprunté le costume de mon père.",
+   "Son nom est cousu sur la manche. Le recruteur m'a appelé Robert toute l'heure.",
+   "Robert commence en septembre."
+  ],
+  "legende": "Un costume emprunté, un entretien, un malentendu.",
+  "hashtags": [
+   "#humour",
+   "#entretien",
+   "#emploi"
+  ]
+ },
+ "DISCOURS": {
+  "technique": "l'euphémisme",
+  "explication": "un mot poli couvre un aveu",
+  "ecrans": [
+   "J'ai demandé à l'IA d'écrire mon discours pour le mariage de mon frère.",
+   "Elle m'a posé cinq questions sur lui.",
+   "J'ai su répondre à deux. Le discours est très pudique."
+  ],
+  "legende": "Écrire un discours de mariage, version moderne.",
+  "hashtags": [
+   "#humour",
+   "#mariage",
+   "#ia"
+  ]
+ },
+ "TUTEUR": {
+  "technique": "le détail qui trahit",
+  "explication": "un compliment en dit trop long",
+  "ecrans": [
+   "Mon tuteur a lu mon rapport de stage.",
+   "Il m'a dit « les remerciements sont très bien ».",
+   "Ils sont en page 2. Le rapport commence page 3."
+  ],
+  "legende": "Le rapport de stage, cet exercice si personnel.",
+  "hashtags": [
+   "#humour",
+   "#stage",
+   "#etudiant"
+  ]
+ },
+ "VISIO": {
+  "technique": "le sous-entendu",
+  "explication": "la politesse qui cache un doute",
+  "ecrans": [
+   "Ma voisine m'a dit qu'elle m'entendait parler seul toute la journée à travers le mur.",
+   "J'ai répondu que j'étais en visio.",
+   "Elle m'a demandé si on me répondait, parfois."
+  ],
+  "legende": "Travailler de chez soi a ses effets secondaires.",
+  "hashtags": [
+   "#humour",
+   "#teletravail",
+   "#voisin"
+  ]
+ },
+ "APPART": {
+  "technique": "l'exagération",
+  "explication": "un petit compliment pris très au sérieux",
+  "ecrans": [
+   "Mon père a vu mon appart.",
+   "Il a dit « c'est pas mal ».",
+   "Je lui ai demandé de me le mettre par écrit."
+  ],
+  "legende": "Les compliments de papa se méritent.",
+  "hashtags": [
+   "#humour",
+   "#parents",
+   "#appart"
+  ]
+ },
+ "ENTRETIEN": {
+  "technique": "l'anticlimax",
+  "explication": "la préparation face à une question banale",
+  "ecrans": [
+   "J'ai préparé mon entretien pendant trois jours.",
+   "Première question : « Vous avez trouvé facilement ? »",
+   "J'avais rien préparé pour ça. J'ai dit « plus ou moins ». Il a noté."
+  ],
+  "legende": "Trois jours de préparation, et pourtant.",
+  "hashtags": [
+   "#humour",
+   "#entretien",
+   "#rh"
+  ]
+ },
+ "MANUSCRIT": {
+  "technique": "l'autodérision",
+  "explication": "un éloge qui ne rassure pas",
+  "ecrans": [
+   "J'ai demandé à l'IA un avis honnête sur mon manuscrit.",
+   "Elle a répondu « passionnant ».",
+   "C'est le mot de ma mère. Je cherche quelqu'un qui me déteste."
+  ],
+  "legende": "Chercher un avis honnête à l'ère de l'IA.",
+  "hashtags": [
+   "#humour",
+   "#ecriture",
+   "#ia"
+  ]
+ },
+ "ALEXA": {
+  "technique": "l'autodérision",
+  "explication": "une machine rend son verdict",
+  "ecrans": [
+   "J'ai dit à Alexa de me raconter une blague.",
+   "Elle m'a lu",
+   "mon historique de recherches."
+  ],
+  "legende": "Demander une blague à une machine, mauvaise idée.",
+  "hashtags": [
+   "#humour",
+   "#alexa",
+   "#ia"
+  ]
+ },
+ "PARENTS": {
+  "technique": "le timing",
+  "explication": "une pause répond à la question",
+  "ecrans": [
+   "Mes parents m'ont dit qu'ils étaient fiers de moi.",
+   "J'ai demandé pourquoi.",
+   "Ils ont cherché un moment."
+  ],
+  "legende": "La question à ne jamais poser à ses parents.",
+  "hashtags": [
+   "#humour",
+   "#parents",
+   "#famille"
+  ]
+ },
+ "DISCRETION": {
+  "technique": "le paradoxe",
+  "explication": "remercier ferait perdre la qualité saluée",
+  "ecrans": [
+   "Mon manager m'a félicité pour ma discrétion.",
+   "Je n'ai pas su comment le remercier",
+   "sans me faire remarquer."
+  ],
+  "legende": "Un compliment au bureau, et comment y survivre.",
+  "hashtags": [
+   "#humour",
+   "#bureau",
+   "#manager"
+  ]
+ }
+}

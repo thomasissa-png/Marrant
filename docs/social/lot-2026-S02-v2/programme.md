@@ -1,5 +1,7 @@
 # Lot S02 v2 (ven. 1er au jeu. 7 janvier 2027) : dix vannes du catalogue validé
 
+> Remplacé le 26/12/2026 par `../lot-2026-S02-v3/` : trois vannes sur dix sont sorties après la relecture à l'aveugle. Ne pas envoyer cette version à Grok.
+
 Remplace `../lot-2026-S02/` (refusé par Thomas le 25/12). Textes repris mot pour mot de `docs/copy/catalogue-vannes-valides.md`, aucun texte neuf. Aucune n'apparaît dans les publications relevées par Grok du 15/10 au 25/12 ni dans le lot S01 (bilan initial, rapports S48 à S52, lot S01-v2). Non vérifié : posts partis sans texte relevé, base du site injoignable depuis cette session.
 
 Choix : communes aux deux classements à l'aveugle (`lecteur-1.md`, `lecteur-2.md`), moins celle de la nièce et du loyer (genre « mot d'enfant » refusé par Thomas). Limite : les deux lecteurs ont aussi bien classé « le copain chez Mamie », refusée par Thomas ; leur avis ne vaut pas validation.
