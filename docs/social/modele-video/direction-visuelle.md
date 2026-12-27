@@ -1,3 +1,5 @@
+> **ÉCARTÉE par Thomas le 27/12** (« je vois ça fait trop fake »). Remplacée par `direction-archives.md`. Restent valables : texte noir sur bandeau blanc, zones sûres, couleurs de marque, musique.
+
 # Direction visuelle « Les petits personnages » (27/12/2026)
 
 Demande de Thomas : « sur chaque vidéo, avoir quelque chose que les gens s'arrêtent, regardent ». Reproches à la version au micro : statique, texte pas assez gros, « Le timing » tout en bas, zones de sécurité ignorées. Voix, montage du son et textes : **validés, on n'y touche pas**.

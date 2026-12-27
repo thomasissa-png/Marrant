@@ -6,6 +6,7 @@ import {DUREE_OBJET, Objet} from './objet/Objet';
 import {Club, dureeClub, type PropsClub} from './club/Club';
 import {dureeHistoire, type PriseTroupe} from './troupe/Histoire';
 import {Noel} from './troupe/Noel';
+import {Archive} from './archive/Archive';
 import {Alexa} from './troupe/Alexa';
 import priseAlexa from './prise/alexa.json';
 import priseNoel from './prise/noel.json';
@@ -34,5 +35,7 @@ export const Root: React.FC = () => (
     />
     <Composition id="Noel" component={Noel} durationInFrames={dureeHistoire(priseNoel as PriseTroupe)} defaultProps={{prise: priseNoel as PriseTroupe}} {...format} />
     <Composition id="Alexa" component={Alexa} durationInFrames={dureeHistoire(priseAlexa as PriseTroupe)} defaultProps={{prise: priseAlexa as PriseTroupe}} {...format} />
+    <Composition id="ArchiveNoel" component={Archive} durationInFrames={dureeHistoire(priseNoel as PriseTroupe)} defaultProps={{prise: priseNoel as PriseTroupe, bruitage: 'horloge'}} {...format} />
+    <Composition id="ArchiveAlexa" component={Archive} durationInFrames={dureeHistoire(priseAlexa as PriseTroupe)} defaultProps={{prise: priseAlexa as PriseTroupe, bruitage: 'enceinte'}} {...format} />
   </>
 );

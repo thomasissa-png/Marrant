@@ -13,7 +13,7 @@ export const im = (s: number) => DEBUT + Math.round(s * FPS);
 export const dureeHistoire = (p: PriseTroupe) => im(p.fin) + SORTIE;
 const cl = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
-export const Histoire: React.FC<{prise: PriseTroupe; bruitage: string; children: React.ReactNode; hautTexte?: number}> = ({prise, bruitage, children, hautTexte}) => {
+export const Histoire: React.FC<{prise: PriseTroupe; bruitage: string; children: React.ReactNode; hautTexte?: number; hautSignature?: number}> = ({prise, bruitage, children, hautTexte, hautSignature = SUR.bas - 92}) => {
   const {fps} = useVideoConfig();
   // fin de la première des deux petites phrases : là commence le grand silence
   const silence = im(prise.phrases[prise.phrases.length - 4].slice(-1)[0].fin);
@@ -22,7 +22,7 @@ export const Histoire: React.FC<{prise: PriseTroupe; bruitage: string; children:
       {children}
       <SousTitres phrases={prise.phrases} fps={fps} decalage={DEBUT} haut={hautTexte} etiquette={prise.phrases.length - 2} />
       {/* signature, la même que sur nos posts : toujours au même endroit, dans la zone sûre */}
-      <div style={{position: 'absolute', left: SUR.gauche, top: SUR.bas - 92, display: 'flex', alignItems: 'center', gap: 6, padding: '6px 28px 6px 8px', borderRadius: 22, background: '#0D0D0D', fontFamily: POLICE, fontWeight: 700, fontSize: 38, color: '#FFFFFF'}}>
+      <div style={{position: 'absolute', left: SUR.gauche, top: hautSignature, display: 'flex', alignItems: 'center', gap: 6, padding: '6px 28px 6px 8px', borderRadius: 22, background: '#0D0D0D', fontFamily: POLICE, fontWeight: 700, fontSize: 38, color: '#FFFFFF'}}>
         <Img src={staticFile('logo-d.png')} style={{width: 72, height: 72}} />
         deviens-marrant.fr
       </div>

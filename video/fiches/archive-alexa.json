@@ -1,0 +1,15 @@
+{
+  "id": "alexa",
+  "source": "/tmp/claude-0/s/014903813742/scratchpad/arch/robot.mp4",
+  "origine": "Leave It to Roll-Oh, 1940, archive.org/details/LeaveItt1940 (Prelinger, déclaré domaine public)",
+  "duree": 15.9,
+  "plans": [
+    {"a": 0, "de": 41.9, "x": 0.72},
+    {"a": 1.35, "de": 129.5, "x": 0.5, "y": 0.1, "zoom": 1.15},
+    {"a": 3.34, "de": 31.55, "x": 0.72},
+    {"a": 5.05, "de": 42.4, "x": 0.72},
+    {"a": 6.89, "de": 131.4, "x": 0.5, "y": 0.1, "zoom": 1.15},
+    {"a": 8.95, "de": 29.35, "x": 0.35},
+    {"a": 10.75, "de": 173.9, "x": 0.5, "y": 0.1, "zoom": 1.15}
+  ]
+}

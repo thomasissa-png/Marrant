@@ -1,0 +1,14 @@
+{
+  "id": "noel",
+  "source": "/tmp/claude-0/s/014903813742/scratchpad/arch/date480.mp4",
+  "origine": "A Date With Your Family, 1950, archive.org/details/DateWith1950 (Prelinger, déclaré domaine public)",
+  "duree": 17.2,
+  "plans": [
+    {"a": 0, "de": 387.6, "x": 0.2},
+    {"a": 2.42, "de": 390.7, "x": 0.5},
+    {"a": 4.62, "de": 443.4, "x": 0.35},
+    {"a": 6.95, "de": 426.1, "x": 0.5},
+    {"a": 9.41, "de": 465.6, "x": 0.5},
+    {"a": 13.64, "de": 585.0, "x": 0.3}
+  ]
+}

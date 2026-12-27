@@ -84,7 +84,7 @@ export const SousTitres: React.FC<{phrases: Mot[][]; fps: number; decalage: numb
           : {background: '#FFFFFF', color: '#0D0D0D', boxShadow: '0 14px 34px rgba(0,0,0,0.5)'};
         return (
           <div key={j} style={{marginTop: j ? '-0.05em' : 0}}>
-            <div style={{display: 'inline-block', whiteSpace: 'nowrap', padding: '0.1em 0.2em 0.15em', borderRadius: '0.2em', position: 'relative', zIndex: j, ...bandeau}}>
+            <div style={{display: 'inline-block', whiteSpace: 'nowrap', padding: '0.14em 0.2em 0.15em', borderRadius: '0.2em', position: 'relative', zIndex: j, ...bandeau}}>
               {dits.map(({m, n}, k) => {
                 const d = im(m.debut) - 1;
                 const suivant = b.mots[n + 1] ? im(b.mots[n + 1].debut) - 1 : d + 14;
