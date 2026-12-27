@@ -27,10 +27,10 @@ export const Perso: React.FC<Props> = ({jeu, couleur, position = [0, 0, 0], tail
       </mesh>
       {[-1, 1].map((c) => (
         <group key={c} position={[c * 0.27, 1.36, 0.56]} rotation={[-0.08, c * 0.2, 0]}>
-          <mesh castShadow><sphereGeometry args={[OEIL, 40, 40]} /><meshStandardMaterial color="#f6f1e8" roughness={0.35} /></mesh>
+          <mesh castShadow><sphereGeometry args={[OEIL, 40, 40]} /><meshStandardMaterial color="#FFFFFF" roughness={0.35} /></mesh>
           <group rotation={[-regard[1] * 0.62, regard[0] * 0.72 - c * 0.12, 0]}>
-            <mesh position={[0, 0, Math.sqrt(OEIL * OEIL - rp * rp * 0.6) - 0.004]} scale={[1, 1, 0.3]}><sphereGeometry args={[rp, 32, 32]} /><meshStandardMaterial color="#120a1c" roughness={0.12} /></mesh>
-            <mesh position={[0.045 * pupille, 0.055 * pupille, OEIL * 1.02]}><sphereGeometry args={[0.03, 16, 16]} /><meshBasicMaterial color="#ffffff" /></mesh>
+            <mesh position={[0, 0, Math.sqrt(OEIL * OEIL - rp * rp * 0.6) - 0.004]} scale={[1, 1, 0.3]}><sphereGeometry args={[rp, 32, 32]} /><meshStandardMaterial color="#0D0D0D" roughness={0.12} /></mesh>
+            <mesh position={[0.045 * pupille, 0.055 * pupille, OEIL * 1.02]}><sphereGeometry args={[0.03, 16, 16]} /><meshBasicMaterial color="#FFFFFF" /></mesh>
           </group>
           {/* paupière : une calotte qui descend sur l'œil */}
           <mesh rotation={[interpolate(paupiere, [0, 1], [-1.25, 0.42]), 0, 0]} castShadow>

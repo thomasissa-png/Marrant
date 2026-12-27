@@ -43,7 +43,7 @@ const Couronne: React.FC<{r: number; h: number; pointes?: number}> = ({r, h, poi
   }, [r, h, pointes]);
   return (
     <mesh geometry={geo} castShadow>
-      <meshStandardMaterial color="#F2C14E" metalness={0.35} roughness={0.45} side={THREE.DoubleSide} />
+      <meshStandardMaterial color="#FFFFFF" metalness={0} roughness={0.45} side={THREE.DoubleSide} />
     </mesh>
   );
 };
@@ -111,22 +111,22 @@ export const Noel: React.FC<{prise: PriseTroupe}> = ({prise}) => {
   const regardMere = pose(-1);
   return (
     <Histoire prise={prise} bruitage="horloge">
-      <ThreeCanvas width={width} height={height} shadows camera={{position: [0, 2.55, 11.6], fov: 36}} gl={{toneMapping: THREE.ACESFilmicToneMapping}}>
+      <ThreeCanvas width={width} height={height} shadows camera={{position: [0, 2.55, 11.6], fov: 36}} gl={{toneMapping: THREE.NeutralToneMapping}}>
         <Camera f={f} total={durationInFrames} />
-        <color attach="background" args={['#5A2050']} />
-        <hemisphereLight args={['#FFD9B0', '#6A2450', 1.5]} />
+        <color attach="background" args={['#0D0D0D']} />
+        <hemisphereLight args={['#FFFFFF', '#A78BFA', 1.25]} />
         {/* éclaire le mur du fond : sans elle, le haut de l'image est noir */}
-        <pointLight position={[0, 4.2, -2]} intensity={30} distance={11} color="#B98CFF" />
-        <spotLight position={[-3.5, 7.5, 7]} intensity={260} angle={0.42} penumbra={0.85} decay={2} castShadow color="#FFD7A3" shadow-mapSize={[1024, 1024]} shadow-bias={-0.0004} target-position={[0, 1, 0.5]} />
-        <spotLight position={[4, 5, -2.5]} intensity={70} angle={0.6} penumbra={1} decay={2} color="#B58CFF" />
-        <pointLight position={[0, 3.2, 4]} intensity={6} distance={12} color="#FFB877" />
+        <pointLight position={[0, 4.2, -2]} intensity={30} distance={11} color="#8B5CF6" />
+        <spotLight position={[-3.5, 7.5, 7]} intensity={260} angle={0.42} penumbra={0.85} decay={2} castShadow color="#FFFFFF" shadow-mapSize={[1024, 1024]} shadow-bias={-0.0004} target-position={[0, 1, 0.5]} />
+        <spotLight position={[4, 5, -2.5]} intensity={70} angle={0.6} penumbra={1} decay={2} color="#A78BFA" />
+        <pointLight position={[0, 3.2, 4]} intensity={6} distance={12} color="#EDE9FE" />
         <Salon f={f} />
         <Horloge f={f} position={[0, 2.02, -3.85]} r={0.38} />
         <Table f={f} eteinte={eteinte} tEteinte={tEteinte} />
-        <Perso couleur="#2E8C7E" position={[-0.76, -0.05, 0]} taille={1.06} jeu={{regard: regardPere, paupiere: paupiere(cliPere, 0), pupille, hauteur: souffle(0) + sursaut, penche: -penche, tourne: tourne(1)}}>
+        <Perso couleur="#6D28D9" position={[-0.76, -0.05, 0]} taille={1.06} jeu={{regard: regardPere, paupiere: paupiere(cliPere, 0), pupille, hauteur: souffle(0) + sursaut, penche: -penche, tourne: tourne(1)}}>
           <group position={[0, 1.83, 0]} rotation={[0.05, 0, 0.1]}><Couronne r={0.53} h={0.36} /></group>
         </Perso>
-        <Perso couleur="#F07D62" position={[0.76, -0.12, 0.02]} taille={0.97} jeu={{regard: regardMere, paupiere: paupiere(cliMere, 0), pupille, hauteur: souffle(2) + sursaut * 0.9, penche: penche * 1.1, tourne: tourne(-1)}}>
+        <Perso couleur="#C4B5FD" position={[0.76, -0.12, 0.02]} taille={0.97} jeu={{regard: regardMere, paupiere: paupiere(cliMere, 0), pupille, hauteur: souffle(2) + sursaut * 0.9, penche: penche * 1.1, tourne: tourne(-1)}}>
           <group position={[0, 1.83, 0]} rotation={[0.05, 0, -0.14]}><Couronne r={0.53} h={0.3} pointes={6} /></group>
         </Perso>
       </ThreeCanvas>

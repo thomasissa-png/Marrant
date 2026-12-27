@@ -10,11 +10,19 @@ Réplicable : une troupe (moi, le père, la mère, la voisine, le manager…), u
 1. **Image 0 déjà forte** : personnages en gros plan, regard caméra, texte présent. Jamais un décor vide, jamais de fondu d'entrée.
 2. **Jamais statique, jamais agité** : respiration, clignements, regards, caméra qui avance lentement. Aucune coupe, aucun effet qui annonce la chute.
 3. **Le silence se joue** : c'est là qu'on regarde les yeux.
-4. **Texte géant**, au centre de l'attention, mot par mot avec la voix. 2 à 4 mots à la fois, 120 à 184 px, sur une ligne dès qu'elle reste géante, blanc, mot en cours en jaune chaud, contour sombre lisible sur tout fond.
+4. **Texte géant**, au centre de l'attention, mot par mot avec la voix. 2 à 4 mots à la fois, 120 à 172 px, sur une ligne dès qu'elle reste géante, blanc à contour noir, mot dit sur la pastille violette de nos posts (`#8B5CF6`).
 5. **Un mot de la chute n'apparaît jamais avant d'être dit.**
 6. **Zone sûre commune TikTok et Instagram (1080 × 1920)** : tout texte et tout regard entre x 70 et x 930, y 240 et y 1470. Rien d'important dessous (légende) ni à droite (boutons).
-7. **La technique** s'affiche au même endroit que le reste du texte, en grand, dans une étiquette lilas, quand elle est dite. Plus rien en bas d'écran.
-8. Stylisé, jamais réaliste : aucune personne réelle, aucune marque, aucun logo. Couleurs chaudes et franches, lumière de théâtre ; violet de la marque en accent.
+7. **La technique** s'affiche au même endroit que le reste du texte, en grand, dans la même pastille violette, quand elle est dite. Plus rien en bas d'écran.
+8. Stylisé, jamais réaliste : aucune personne réelle, aucune marque, aucun logo. 
+
+## Couleurs (Thomas, 27/12 : « je ne nous reconnais plus »)
+**Noir, blanc et violets de la marque, rien d'autre**, éclairage blanc compris. `python3 video/scripts/verifier_couleurs.py` refuse toute autre teinte ; le lancer avant chaque rendu.
+- **Moi, le narrateur = `#8B5CF6`, le violet du « d » du logo**, dans toutes les vidéos : c'est lui qu'on doit reconnaître.
+- Les autres se distinguent par la clarté, jamais par une autre couleur : père `#6D28D9`, mère `#C4B5FD`.
+- Fond presque noir, mobilier violet, accessoires noirs ou blancs. Le contraste vient des yeux blancs sur le violet.
+- Signature fixe en bas à gauche de la zone sûre : le « d » et deviens-marrant.fr, comme sur nos posts.
+- Rendu en `NeutralToneMapping` : le réglage par défaut délave et décale nos violets.
 
 ## Noël
 Table de fête vue de ta place : bûche, plateau de fromage, bougies, guirlande floue au fond. Le père et la mère côte à côte, couronnes en papier, te regardent avec fierté. « Genre quoi ? » : ils se figent. Pendant « Ils ont cherché un moment », ils cherchent (yeux au plafond, l'un vers l'autre). Dans le silence, ils se consultent du regard, reviennent vers toi. « Puis rien. » : ils clignent, ensemble. Une bougie s'éteint, l'horloge bat.

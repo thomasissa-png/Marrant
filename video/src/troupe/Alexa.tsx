@@ -64,22 +64,22 @@ export const Alexa: React.FC<{prise: PriseTroupe}> = ({prise}) => {
 
   return (
     <Histoire prise={prise} bruitage="enceinte">
-      <ThreeCanvas width={width} height={height} shadows camera={{position: [0, 1.4, 4.7], fov: 40}}>
+      <ThreeCanvas width={width} height={height} shadows camera={{position: [0, 1.4, 4.7], fov: 40}} gl={{toneMapping: THREE.NeutralToneMapping}}>
         <Camera f={f} total={durationInFrames} />
-        <color attach="background" args={['#2a2160']} />
-        <hemisphereLight args={['#8f7dff', '#3a1f5a', 1.1]} />
-        <ambientLight intensity={0.35} color="#b9a8ff" />
-        <spotLight position={[-2.6, 2.4, 2.2]} intensity={70} angle={0.55} penumbra={0.8} color="#ffd39a" castShadow shadow-mapSize={[1024, 1024]} shadow-bias={-0.0004} target-position={[-0.3, 0.3, -0.7]} />
-        <directionalLight position={[0.5, 1.5, 5]} intensity={0.9} color="#ffe6d0" />
-        <directionalLight position={[-1, 3, -4]} intensity={2.2} color="#9fb6ff" />
-        <pointLight position={[0.2, 1.6, -2.1]} intensity={6} distance={5} color="#b77cff" />
-        <pointLight position={[-1.9, 0.6, -1.1]} intensity={4} distance={3.5} color="#ffcf8a" />
+        <color attach="background" args={['#0D0D0D']} />
+        <hemisphereLight args={['#FFFFFF', '#A78BFA', 0.95]} />
+        <ambientLight intensity={0.35} color="#EDE9FE" />
+        <spotLight position={[-2.6, 2.4, 2.2]} intensity={70} angle={0.55} penumbra={0.8} color="#FFFFFF" castShadow shadow-mapSize={[1024, 1024]} shadow-bias={-0.0004} target-position={[-0.3, 0.3, -0.7]} />
+        <directionalLight position={[0.5, 1.5, 5]} intensity={0.9} color="#FFFFFF" />
+        <directionalLight position={[-1, 3, -4]} intensity={2.2} color="#A78BFA" />
+        <pointLight position={[0.2, 1.6, -2.1]} intensity={6} distance={5} color="#8B5CF6" />
+        <pointLight position={[-1.9, 0.6, -1.1]} intensity={4} distance={3.5} color="#EDE9FE" />
         <Cuisine frigo={1} />
         <Comptoir />
         <Enceinte position={[0.42, 0, 0.18]} niveau={a.niveau} tourne={a.tourne} f={f} />
-        <pointLight position={[0.42, 0.62, 0.1]} intensity={0.4 + 1.8 * a.niveau} distance={2.4} color={new THREE.Color('#47d8ff').lerp(new THREE.Color('#a66bff'), 0.5 + 0.5 * Math.sin(f / 9))} />
+        <pointLight position={[0.42, 0.62, 0.1]} intensity={0.4 + 1.8 * a.niveau} distance={2.4} color={new THREE.Color('#FFFFFF').lerp(new THREE.Color('#8B5CF6'), 0.5 + 0.5 * Math.sin(f / 9))} />
         <group position={[-0.32, -0.74 - 0.4 * descend, -0.78 + 0.1 * penche]} rotation={[0.1 * penche, 0, 0]}>
-          <Perso couleur="#E3A92B" jeu={{regard: [rx, ry], paupiere, pupille, hauteur: respirer(f)}}>
+          <Perso couleur="#8B5CF6" jeu={{regard: [rx, ry], paupiere, pupille, hauteur: respirer(f)}}>
             <Pyjama />
           </Perso>
         </group>
@@ -94,7 +94,7 @@ const Pyjama: React.FC = () => (
     {Array.from({length: 7}, (_, i) => (
       <mesh key={i} position={[0, 0.3 + i * 0.1, 0]} castShadow receiveShadow>
         <cylinderGeometry args={[0.735, 0.735, 0.1, 48, 1, true]} />
-        <meshStandardMaterial color={i % 2 ? '#f3efe6' : '#6f8fe0'} roughness={0.85} side={THREE.DoubleSide} />
+        <meshStandardMaterial color={i % 2 ? '#FFFFFF' : '#4C1D95'} roughness={0.85} side={THREE.DoubleSide} />
       </mesh>
     ))}
     {/* col à deux pointes, ouvert au milieu : sans l'ouverture, il se lit comme une bouche */}
@@ -102,22 +102,22 @@ const Pyjama: React.FC = () => (
       <group key={c}>
         <mesh position={[0, 0.98, 0]} rotation={[Math.PI / 2, 0, Math.PI / 2 + (c < 0 ? 0.16 : -0.16 - 2.6)]} castShadow>
           <torusGeometry args={[0.73, 0.035, 10, 48, 2.6]} />
-          <meshStandardMaterial color="#f3efe6" roughness={0.85} />
+          <meshStandardMaterial color="#FFFFFF" roughness={0.85} />
         </mesh>
         <mesh position={[c * 0.2, 0.9, 0.735]} rotation={[-0.12, c * 0.2, c * -0.55]} scale={[1, 1, 0.22]} castShadow>
           <coneGeometry args={[0.15, 0.24, 3]} />
-          <meshStandardMaterial color="#f3efe6" roughness={0.85} />
+          <meshStandardMaterial color="#FFFFFF" roughness={0.85} />
         </mesh>
       </group>
     ))}
     <mesh position={[0, 0.76, 0.745]} castShadow>
       <sphereGeometry args={[0.035, 16, 16]} />
-      <meshStandardMaterial color="#2d3b78" roughness={0.4} />
+      <meshStandardMaterial color="#0D0D0D" roughness={0.4} />
     </mesh>
     {[[-0.3, 0.9, 0.35, 0.2], [-0.1, 0.3, -0.3, 0.26], [0.1, -0.45, 0.4, 0.22], [0.3, -1.0, -0.1, 0.18]].map(([x, rz, rx, l], i) => (
       <mesh key={i} position={[x, 2.08 - x * x * 1.2, 0.12 - (i % 2) * 0.12]} rotation={[rx, 0, rz]} castShadow>
         <capsuleGeometry args={[0.12, l, 8, 16]} />
-        <meshStandardMaterial color="#5b3a26" roughness={0.8} />
+        <meshStandardMaterial color="#2A2A2A" roughness={0.8} />
       </mesh>
     ))}
   </group>

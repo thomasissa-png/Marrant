@@ -52,14 +52,14 @@ const mettreEnLignes = (mots: Mot[]) => {
   for (let c = 0; c < mots.length; c++) {
     const lignes = c === 0 ? [mots] : [mots.slice(0, c), mots.slice(c)];
     const max = Math.max(...lignes.map((l) => cote(l.map((x) => x.mot).join(' '), 1)));
-    const taille = Math.min(184, Math.floor(LARGEUR / max));
+    const taille = Math.min(172, Math.floor(LARGEUR / max));
     if (c === 0 && taille >= 135) return {taille, lignes}; // une seule ligne dès qu'elle reste géante : elle dégage les visages
     if (taille > mieux.taille) mieux = {taille, lignes};
   }
   return mieux;
 };
 
-export const SousTitres: React.FC<{phrases: Mot[][]; fps: number; decalage: number; haut?: number; etiquette: number}> = ({phrases, fps, decalage, haut = SUR.haut + 40, etiquette}) => {
+export const SousTitres: React.FC<{phrases: Mot[][]; fps: number; decalage: number; haut?: number; etiquette: number}> = ({phrases, fps, decalage, haut = SUR.haut + 20, etiquette}) => {
   const f = useCurrentFrame();
   const im = (s: number) => decalage + Math.round(s * fps);
   const blocs = decouperBlocs(phrases, etiquette);
@@ -72,9 +72,9 @@ export const SousTitres: React.FC<{phrases: Mot[][]; fps: number; decalage: numb
   const pop = interpolate(f, [t0, t0 + 3, t0 + 7], [0.86, 1.04, 1], cl);
   const dernier = b.phrase === etiquette && i === blocs.map((x) => x.phrase).lastIndexOf(etiquette);
   return (
-    <div style={{position: 'absolute', left: SUR.gauche, top: haut, width: LARGEUR, textAlign: 'center', fontFamily: POLICE, fontWeight: 800, fontSize: b.taille, lineHeight: 1.04, letterSpacing: '-0.03em', transform: `scale(${pop})`, transformOrigin: '50% 40%'}}>
+    <div style={{position: 'absolute', left: SUR.gauche, top: haut, width: LARGEUR, textAlign: 'center', fontFamily: POLICE, fontWeight: 800, fontSize: b.taille, lineHeight: 1.12, letterSpacing: '-0.03em', transform: `scale(${pop})`, transformOrigin: '50% 40%'}}>
       {b.lignes.map((l, j) => (
-        <div key={j} style={{whiteSpace: 'nowrap', ...(dernier ? {display: 'inline-block', background: '#C4B1FF', padding: '0.06em 0.28em 0.14em', borderRadius: '0.28em'} : {})}}>
+        <div key={j} style={{whiteSpace: 'nowrap', ...(dernier ? {display: 'inline-block', background: '#8B5CF6', padding: '0.06em 0.28em 0.14em', borderRadius: '0.28em'} : {})}}>
           {l.map((m, k) => {
             const n = b.lignes.slice(0, j).reduce((s, x) => s + x.length, 0) + k;
             const d = im(m.debut) - 1;
@@ -83,12 +83,15 @@ export const SousTitres: React.FC<{phrases: Mot[][]; fps: number; decalage: numb
             const dit = dernier || b.phrase !== etiquette - 1 || f >= d;
             const actif = f >= d && f < suivant;
             const style: React.CSSProperties = dernier
-              ? {color: '#1B0B3B'}
-              : {color: actif ? '#FFD84D' : '#FFFFFF', WebkitTextStroke: '14px #150A26', paintOrder: 'stroke fill', textShadow: '0 8px 0 #150A26, 0 14px 30px rgba(0,0,0,0.45)'};
+              ? {color: '#FFFFFF'}
+              : actif
+                // le mot dit porte la pastille violette de nos posts : lisible sur le noir comme sur un personnage violet
+                ? {color: '#FFFFFF', background: '#8B5CF6', borderRadius: '0.2em', boxShadow: '0 0 0 6px #0D0D0D'}
+                : {color: '#FFFFFF', WebkitTextStroke: '14px #0D0D0D', paintOrder: 'stroke fill', textShadow: '0 8px 0 #0D0D0D, 0 14px 30px rgba(0,0,0,0.45)'};
             return (
               <React.Fragment key={k}>
                 {k ? ' ' : ''}
-                <span style={{...style, opacity: dit ? 1 : 0}}>{m.mot}</span>
+                <span style={{display: 'inline-block', lineHeight: 0.98, ...(dernier ? {} : {padding: '0.01em 0.09em 0.11em', margin: '0 -0.09em'}), ...style, opacity: dit ? 1 : 0}}>{m.mot}</span>
               </React.Fragment>
             );
           })}
