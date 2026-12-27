@@ -10,7 +10,6 @@ import {Archive} from './archive/Archive';
 import {Alexa} from './troupe/Alexa';
 import priseAlexa from './prise/alexa.json';
 import priseNoel from './prise/noel.json';
-import priseNoel2 from './prise/noel2.json';
 import {DUREE_SCENE, Scene} from './scene/Scene';
 
 const format = {fps: 30, width: 1080, height: 1920} as const;
@@ -38,6 +37,5 @@ export const Root: React.FC = () => (
     <Composition id="Alexa" component={Alexa} durationInFrames={dureeHistoire(priseAlexa as PriseTroupe)} defaultProps={{prise: priseAlexa as PriseTroupe}} {...format} />
     <Composition id="ArchiveNoel" component={Archive} durationInFrames={dureeHistoire(priseNoel as PriseTroupe)} defaultProps={{prise: priseNoel as PriseTroupe, bruitage: 'horloge', pousse: [8.2, 9.16] as [number, number]}} {...format} />
     <Composition id="ArchiveAlexa" component={Archive} durationInFrames={dureeHistoire(priseAlexa as PriseTroupe)} defaultProps={{prise: priseAlexa as PriseTroupe, bruitage: 'enceinte', pousse: [5.62, 6.7] as [number, number]}} {...format} />
-    <Composition id="ArchiveNoel2" component={Archive} durationInFrames={dureeHistoire(priseNoel2 as PriseTroupe)} defaultProps={{prise: priseNoel2 as PriseTroupe, bruitage: 'horloge', musique: 'noel', pousse: [8.2, 9.16] as [number, number]}} {...format} />
   </>
 );

@@ -6,15 +6,23 @@
   "plans": [
     {
       "a": 0,
-      "de": 440.98,
+      "de": 441.1,
       "x": 0.42,
       "y": 0.3,
       "zoom": 1.15,
-      "vitesse": 0.27,
+      "vitesse": 0.2,
       "role": "le fils, la main sur le visage"
     },
     {
       "a": 0.72,
+      "de": 439.6,
+      "x": 0.0,
+      "y": 0.5,
+      "zoom": 1.0,
+      "role": "toute la famille à table, le fils compris : on est au repas"
+    },
+    {
+      "a": 1.42,
       "de": 315.55,
       "x": 0.68,
       "y": 0.0,
@@ -22,11 +30,11 @@
       "role": "le père sert à table, sur « le fromage et la bûche » (plats hors cadre)"
     },
     {
-      "a": 2.27,
-      "de": 267.9,
-      "x": 0.66,
+      "a": 2.2,
+      "de": 267.85,
+      "x": 0.78,
       "y": 0.08,
-      "zoom": 1.2,
+      "zoom": 1.12,
       "role": "les deux parents, « mes parents me disent »",
       "vitesse": 0.75
     },
@@ -40,7 +48,7 @@
     },
     {
       "a": 4.57,
-      "de": 443.2,
+      "de": 443.02,
       "x": 0.35,
       "role": "le fils"
     },

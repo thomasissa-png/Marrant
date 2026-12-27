@@ -50,5 +50,6 @@ Film d'origine `.mpeg` converti une fois (commande en tête de `monter_archive.p
 
 Retouches faites après le tour 5, non renotées : famille à table au début de Noël, première image nette, adresse descendue dans la zone utile, règle graduée sortie du cadre, plan parasite supprimé, bouche fermée pendant tout le silence d'Alexa.
 
-**Leçon** : le montage plafonne vers 8,5 ; c'est la chute qui fait passer au-dessus. « Puis rien. » : 4,5 à 5,5 chez quatre juges ; « Globalement. » : 7 à 8,5 sur le papier, 8 à 9 une fois jouée. Alexa plafonne à cause de sa vanne (7 à 8 partout).
-**Règle** : faire départager la chute et la phrase d'explication à l'aveugle AVANT la voix et le montage ; en dessous de 8,5 sur la vanne, on ne monte pas. Barre de sortie inchangée : 9. Aucune des deux n'y est encore.
+**Choix de Thomas (27/12)** : « Puis rien. » reste la chute de Noël, « Globalement. » est écartée (« ça fait bizarre », « ça parlait plus »). Les tours 4 et 5 de Noël portent donc sur une version abandonnée ; « Puis rien. » a obtenu 8,45 et 8,35 au tour 3.
+**Leçon** : le montage plafonne vers 8,5. Les juges simulés avaient classé « Puis rien. » dernière (4,5 à 5,5) alors qu'elle parle à Thomas : une chute lue sur le papier ne dit pas ce que donne un silence joué. Leurs notes servent à repérer des défauts, pas à remplacer un texte validé.
+**Règle** : faire départager la chute et la phrase d'explication à l'aveugle AVANT la voix et le montage ; sur les nouvelles vannes seulement ; Thomas tranche, et un texte qu'il a validé n'est plus remis au vote. Barre de sortie inchangée : 9. Aucune des deux n'y est encore.
