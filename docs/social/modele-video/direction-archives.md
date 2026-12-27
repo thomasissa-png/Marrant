@@ -37,4 +37,18 @@ Film d'origine `.mpeg` converti une fois (commande en tête de `monter_archive.p
 - Premier tour, trois dosages de violet : sur 5 classements complets, le plus fort est dernier 3 fois et jamais premier (le discret gagne 3 fois, le moyen 2 fois) ; le bon dosage est entre le discret et le moyen.
 - Second tour à l'aveugle, trois autres profils : nouvelle version 6,3 et 6,7 contre 5,0 et 5,3 pour l'ancienne ; violet « juste » 6 fois sur 6, contre « trop » 6 fois sur 6.
 - Contrôle exigeant : 6,6 contre 6,1, défaut bloquant = texte rapetissé, corrigé ensuite (non rejugé).
-- Point laissé à Thomas : l'explication d'Alexa (« l'autodérision. Une machine rend son verdict. ») jugée peu claire par plusieurs avis. Texte validé, non modifié.
+- Explication d'Alexa : dernière phrase devenue « La blague, c'est moi. » (à valider par Thomas).
+
+### Notes avec la grille à 10 critères (`grille-9.md`), deux relecteurs neufs à chaque tour
+| Tour | Noël | Alexa | Ce qui a changé |
+|---|---|---|---|
+| 1 | 7,85 et 7,7 | 7,85 et 8,3 | |
+| 2 | 8,1 et 8,1 | 7,95 et 8,3 | montage, texte régulier |
+| 3 | 8,45 et 8,35 | 8,3 et 8,2 | vrai noir et blanc, bouches fermées dans les silences |
+| 4, chute « Globalement. » | 8,65 et 8,35 | 8,45 et 7,8 | nouvelle chute de Noël, proposée à Thomas |
+| 5 | 8,75 et 8,65 | 8,4 et 7,9 | recadrages, femme d'Alexa retirée |
+
+Retouches faites après le tour 5, non renotées : famille à table au début de Noël, première image nette, adresse descendue dans la zone utile, règle graduée sortie du cadre, plan parasite supprimé, bouche fermée pendant tout le silence d'Alexa.
+
+**Leçon** : le montage plafonne vers 8,5 ; c'est la chute qui fait passer au-dessus. « Puis rien. » : 4,5 à 5,5 chez quatre juges ; « Globalement. » : 7 à 8,5 sur le papier, 8 à 9 une fois jouée. Alexa plafonne à cause de sa vanne (7 à 8 partout).
+**Règle** : faire départager la chute et la phrase d'explication à l'aveugle AVANT la voix et le montage ; en dessous de 8,5 sur la vanne, on ne monte pas. Barre de sortie inchangée : 9. Aucune des deux n'y est encore.

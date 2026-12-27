@@ -15,19 +15,11 @@
     },
     {
       "a": 0.72,
-      "de": 315.6,
-      "x": 0.66,
-      "y": 0.35,
-      "zoom": 1.0,
-      "role": "le père sert, sur « entre le fromage »"
-    },
-    {
-      "a": 1.5,
-      "de": 318.6,
-      "x": 0.72,
-      "y": 0.8,
-      "zoom": 1.5,
-      "role": "les plats, serré, sur « et la bûche »"
+      "de": 315.55,
+      "x": 0.68,
+      "y": 0.0,
+      "zoom": 1.3,
+      "role": "le père sert à table, sur « le fromage et la bûche » (plats hors cadre)"
     },
     {
       "a": 2.27,

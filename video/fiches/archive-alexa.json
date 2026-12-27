@@ -8,7 +8,7 @@
       "a": 0,
       "de": 131.4,
       "x": 0.5,
-      "y": 0.34,
+      "y": 0.22,
       "zoom": 1.7,
       "role": "la machine, serrée dès la première image",
       "clarte": 1.35
@@ -18,14 +18,17 @@
       "de": 31.5,
       "x": 0.72,
       "clarte": 1.25,
-      "role": "lui, il demande la blague"
+      "role": "lui, il demande la blague",
+      "vitesse": 0.72
     },
     {
-      "a": 3.2,
-      "de": 29.35,
-      "x": 0.35,
-      "vitesse": 0.8,
-      "role": "elle, témoin, sur « parce que voilà »"
+      "a": 2.95,
+      "de": 130.2,
+      "x": 0.5,
+      "y": 0.22,
+      "zoom": 1.7,
+      "clarte": 1.35,
+      "role": "la machine, sur « une blague »"
     },
     {
       "a": 3.95,
@@ -38,12 +41,13 @@
     },
     {
       "a": 5.0,
-      "de": 129.75,
-      "x": 0.5,
-      "y": 0.27,
-      "zoom": 1.35,
-      "clarte": 1.3,
-      "role": "la machine nous fixe dans le silence"
+      "de": 41.68,
+      "x": 0.7,
+      "y": 0.1,
+      "zoom": 1.0,
+      "vitesse": 0.17,
+      "clarte": 1.25,
+      "role": "il attend, dans le silence"
     },
     {
       "a": 6.7,
@@ -60,25 +64,19 @@
       "x": 0.7,
       "y": 0.1,
       "zoom": 1.15,
-      "vitesse": 0.33,
+      "vitesse": 0.2,
       "clarte": 1.25,
-      "role": "lui, bouche fermée"
+      "role": "lui, bouche fermée, tout le temps du silence"
     },
     {
-      "a": 9.6,
-      "de": 40.0,
-      "x": 0.36,
-      "vitesse": 0.7,
-      "role": "elle a entendu"
-    },
-    {
-      "a": 10.25,
-      "de": 129.8,
-      "x": 0.5,
-      "y": 0.3,
-      "zoom": 1.5,
-      "role": "la machine, sur « l'autodérision »",
-      "clarte": 1.3
+      "a": 10.4,
+      "de": 43.25,
+      "x": 0.7,
+      "y": 0.1,
+      "zoom": 1.0,
+      "clarte": 1.25,
+      "role": "« l'autodérision » : il en rit",
+      "vitesse": 0.5
     },
     {
       "a": 12.2,
@@ -92,12 +90,12 @@
     },
     {
       "a": 14.35,
-      "de": 40.6,
-      "x": 0.36,
-      "y": 0.2,
-      "zoom": 1.15,
-      "vitesse": 0.6,
-      "role": "elle le regarde"
+      "de": 131.4,
+      "x": 0.5,
+      "y": 0.22,
+      "zoom": 1.7,
+      "clarte": 1.35,
+      "role": "la machine a le dernier mot, et la vidéo boucle sur la première image"
     }
   ]
 }

@@ -26,9 +26,9 @@ export const decouperBlocs = (phrases: Mot[][], etiquette: number, tailles: numb
     const nom = phrase === etiquette ? ph.findIndex((m) => m.mot === 'appelle') : -1;
     ph.forEach((m, i) => {
       segment.push(m);
-      if ((/[,.:!?…»]$/.test(m.mot) && segment.length >= 2 && !(tailles[3] && entiere(phrase))) || i === ph.length - 1 || i === nom) {
+      if ((/[,.:!?…»]$/.test(m.mot) && segment.length >= 2 && (!(tailles[3] && entiere(phrase)) || m.mot.endsWith(':'))) || i === ph.length - 1 || i === nom) {
         if (nom >= 0 && i > nom) blocs.push({mots: segment, phrase, lignes: [segment], taille: Math.min(150, Math.floor(tailles[3] ? (LARGEUR - 40) / (largeurTexte(afficher(segment.map((x) => x.mot).join(' '))) + 0.4) : (LARGEUR - 90) / cote(segment.map((x) => x.mot).join(' '), 0.9)))});
-        else (tailles[3] && entiere(phrase) ? parLaFin(segment, 31) : couper(segment)).forEach((mots) => blocs.push({mots, phrase, ...mettreEnLignes(mots, ...tailles)}));
+        else (tailles[3] && entiere(phrase) ? parLaFin(segment, segment.map((x) => x.mot).join(' ').length <= 33 ? 33 : 31) : couper(segment)).forEach((mots) => blocs.push({mots, phrase, ...mettreEnLignes(mots, ...tailles)}));
         segment = [];
       }
     });

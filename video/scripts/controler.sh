@@ -6,7 +6,7 @@ cd "$(dirname "$0")/.."; I=$1; R=$2; D=$3; mkdir -p "$D" out/envoi
 F=out/envoi/$I-$(basename "$R" .mp4 | cut -d- -f1).mp4
 ffmpeg -v error -y -i "$R" -c:v libx264 -crf 24 -preset veryfast -pix_fmt yuv420p -af "loudnorm=I=-16:TP=-1.5:LRA=11" -ar 48000 -c:a aac -b:a 192k -movflags +faststart "$F"
 ffmpeg -v error -y -i "$F" -vn -ac 1 -ar 24000 "$D/$I.wav"
-for p in 0 1; do ffmpeg -v error -y -i "$F" -vf "select='not(mod(n-2,16))*gte(n,$((p*256)))*lt(n,$((p*256+256)))',scale=250:-1,drawtext=text='%{pts\:flt}':fontsize=15:fontcolor=white:x=6:y=6,tile=8x2:padding=6:color=white" -frames:v 1 -fps_mode vfr "$D/$I-$((p+1)).png"; done
+for p in 0 1 2; do ffmpeg -v error -y -i "$F" -vf "select='not(mod(n-2,16))*gte(n,$((p*256)))*lt(n,$((p*256+256)))',scale=250:-1,drawtext=text='%{pts\:flt}':fontsize=15:fontcolor=white:x=6:y=6,tile=8x2:padding=6:color=white" -frames:v 1 -fps_mode vfr "$D/$I-$((p+1)).png" || true; done
 ffmpeg -v error -y -i "$F" -vf "scale=540:-1" -frames:v 1 "$D/$I-premiere.png"
 python3 - "$I" "$F" <<'P'
 import json, subprocess, sys
