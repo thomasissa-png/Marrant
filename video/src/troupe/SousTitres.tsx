@@ -1,6 +1,7 @@
 import React from 'react';
 import {interpolate, useCurrentFrame} from 'remotion';
 import {POLICE} from '../commun/polices';
+import {largeurTexte} from '../commun/largeurs';
 
 // Texte géant, mot par mot avec la voix. Zone sûre commune TikTok / Instagram : x 70 à 930, y 240 à 1470.
 export type Mot = {mot: string; debut: number; fin: number};
@@ -9,10 +10,13 @@ const cl = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const LARGEUR = SUR.droite - SUR.gauche;
 const cote = (s: string, t: number) => s.length * 0.56 * t; // Plus Jakarta Sans 800, estimation haute
 
+// à l'écran seulement : apostrophe typographique, pas de guillemet orphelin d'un écran à l'autre
+const afficher = (s: string) => s.replace(/'/g, '’').replace(/[«»]/g, '').trim();
+
 type Bloc = {mots: Mot[]; phrase: number; lignes: Mot[][]; taille: number};
 
 // 2 à 4 mots par écran, deux lignes au plus, jamais à cheval sur deux phrases ni sur une ponctuation, jamais un mot orphelin si on peut l'éviter.
-export const decouperBlocs = (phrases: Mot[][], etiquette: number): Bloc[] => {
+export const decouperBlocs = (phrases: Mot[][], etiquette: number, tailles: number[] = []): Bloc[] => {
   const blocs: Bloc[] = [];
   phrases.forEach((ph, phrase) => {
     let segment: Mot[] = [];
@@ -21,8 +25,8 @@ export const decouperBlocs = (phrases: Mot[][], etiquette: number): Bloc[] => {
     ph.forEach((m, i) => {
       segment.push(m);
       if ((/[,.:!?…»]$/.test(m.mot) && segment.length >= 2) || i === ph.length - 1 || i === nom) {
-        if (nom >= 0 && i > nom) blocs.push({mots: segment, phrase, lignes: [segment], taille: Math.min(150, Math.floor((LARGEUR - 90) / cote(segment.map((x) => x.mot).join(' '), 0.9)))});
-        else couper(segment).forEach((mots) => blocs.push({mots, phrase, ...mettreEnLignes(mots)}));
+        if (nom >= 0 && i > nom) blocs.push({mots: segment, phrase, lignes: [segment], taille: Math.min(150, Math.floor(tailles[3] ? (LARGEUR - 40) / (largeurTexte(afficher(segment.map((x) => x.mot).join(' '))) + 0.4) : (LARGEUR - 90) / cote(segment.map((x) => x.mot).join(' '), 0.9)))});
+        else couper(segment).forEach((mots) => blocs.push({mots, phrase, ...mettreEnLignes(mots, ...tailles)}));
         segment = [];
       }
     });
@@ -47,22 +51,23 @@ const couper = (mots: Mot[]): Mot[][] => {
   return sortie;
 };
 
-const mettreEnLignes = (mots: Mot[]) => {
-  let mieux = {taille: 0, lignes: [mots]};
+const mettreEnLignes = (mots: Mot[], max1 = 168, max2 = 168, seuil = 128, exact = 0) => {
+  const large = (s: string) => (exact ? largeurTexte(afficher(s)) : cote(s, 1));
+  let mieux = {taille: 0, lignes: [mots], max: Infinity};
   for (let c = 0; c < mots.length; c++) {
     const lignes = c === 0 ? [mots] : [mots.slice(0, c), mots.slice(c)];
-    const max = Math.max(...lignes.map((l) => cote(l.map((x) => x.mot).join(' '), 1)));
-    const taille = Math.min(168, Math.floor((LARGEUR - 20) / (max + 0.4)));
-    if (c === 0 && taille >= 128) return {taille, lignes}; // une seule ligne dès qu'elle reste géante : elle dégage les visages
-    if (taille > mieux.taille) mieux = {taille, lignes};
+    const max = Math.max(...lignes.map((l) => large(l.map((x) => x.mot).join(' '))));
+    const taille = Math.min(c === 0 ? max1 : max2, Math.floor((LARGEUR - 20) / (max + 0.4)));
+    if (c === 0 && taille >= seuil) return {taille, lignes}; // une seule ligne dès qu'elle reste géante : elle dégage les visages
+    if (taille > mieux.taille || (taille === mieux.taille && max < mieux.max)) mieux = {taille, lignes, max}; // à taille égale, les lignes les mieux équilibrées
   }
   return mieux;
 };
 
-export const SousTitres: React.FC<{phrases: Mot[][]; fps: number; decalage: number; haut?: number; etiquette: number}> = ({phrases, fps, decalage, haut = SUR.haut + 20, etiquette}) => {
+export const SousTitres: React.FC<{phrases: Mot[][]; fps: number; decalage: number; haut?: number; etiquette: number; bas?: number}> = ({phrases, fps, decalage, haut = SUR.haut + 20, etiquette, bas}) => {
   const f = useCurrentFrame();
   const im = (s: number) => decalage + Math.round(s * fps);
-  const blocs = decouperBlocs(phrases, etiquette);
+  const blocs = decouperBlocs(phrases, etiquette, bas ? [150, 134, 112, 1] : []); // calé par le bas : tout tient au-dessus de l'image
   let i = 0;
   blocs.forEach((b, k) => {
     if (f >= im(b.mots[0].debut) - 1) i = k;
@@ -72,7 +77,7 @@ export const SousTitres: React.FC<{phrases: Mot[][]; fps: number; decalage: numb
   const pop = interpolate(f, [t0, t0 + 3, t0 + 7], [0.86, 1.04, 1], cl);
   const dernier = b.phrase === etiquette && i === blocs.map((x) => x.phrase).lastIndexOf(etiquette);
   return (
-    <div style={{position: 'absolute', left: SUR.gauche, top: haut, width: LARGEUR, textAlign: 'center', fontFamily: POLICE, fontWeight: 800, fontSize: b.taille, lineHeight: 1.02, letterSpacing: '-0.025em', transform: `scale(${pop})`, transformOrigin: '50% 40%'}}>
+    <div style={{position: 'absolute', left: SUR.gauche, ...(bas ? {bottom: 1920 - bas} : {top: haut}), width: LARGEUR, textAlign: 'center', fontFamily: POLICE, fontWeight: 800, fontSize: b.taille, lineHeight: 1.02, letterSpacing: '-0.025em', transform: `scale(${pop})`, transformOrigin: bas ? '50% 100%' : '50% 40%'}}>
       {b.lignes.map((l, j) => {
         const rang = b.lignes.slice(0, j).reduce((t, x) => t + x.length, 0);
         // L'écran s'affiche entier ; seule la chute se découvre mot à mot, jamais avant la voix, et son bandeau grandit avec elle.
@@ -84,7 +89,7 @@ export const SousTitres: React.FC<{phrases: Mot[][]; fps: number; decalage: numb
           : {background: '#FFFFFF', color: '#0D0D0D', boxShadow: '0 14px 34px rgba(0,0,0,0.5)'};
         return (
           <div key={j} style={{marginTop: j ? '-0.05em' : 0}}>
-            <div style={{display: 'inline-block', whiteSpace: 'nowrap', padding: '0.14em 0.2em 0.15em', borderRadius: '0.2em', position: 'relative', zIndex: j, ...bandeau}}>
+            <div style={{display: 'inline-block', whiteSpace: 'nowrap', padding: bas && b.lignes.length > 1 ? '0.08em 0.2em 0.11em' : '0.14em 0.2em 0.15em', borderRadius: '0.2em', position: 'relative', zIndex: j, ...bandeau}}>
               {dits.map(({m, n}, k) => {
                 const d = im(m.debut) - 1;
                 const suivant = b.mots[n + 1] ? im(b.mots[n + 1].debut) - 1 : d + 14;
@@ -92,7 +97,7 @@ export const SousTitres: React.FC<{phrases: Mot[][]; fps: number; decalage: numb
                 return (
                   <React.Fragment key={n}>
                     {k ? ' ' : ''}
-                    <span style={{color: actif ? '#6D28D9' : undefined}}>{m.mot}</span>
+                    <span style={{color: actif ? '#6D28D9' : undefined}}>{afficher(m.mot)}</span>
                   </React.Fragment>
                 );
               })}

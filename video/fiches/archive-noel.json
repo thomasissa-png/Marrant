@@ -4,11 +4,57 @@
   "origine": "A Date With Your Family, 1950, archive.org/details/DateWith1950 (Prelinger, déclaré domaine public)",
   "duree": 17.2,
   "plans": [
-    {"a": 0, "de": 387.6, "x": 0.2},
-    {"a": 2.42, "de": 390.7, "x": 0.5},
-    {"a": 4.62, "de": 443.4, "x": 0.35},
-    {"a": 6.95, "de": 426.1, "x": 0.5},
-    {"a": 9.41, "de": 465.6, "x": 0.5},
-    {"a": 13.64, "de": 585.0, "x": 0.3}
+    {
+      "a": 0,
+      "de": 518.6,
+      "x": 0.5,
+      "role": "le père rit",
+      "zoom": 1.1,
+      "y": 0.95
+    },
+    {
+      "a": 0.72,
+      "de": 385.6,
+      "x": 0.2,
+      "y": 0.5,
+      "zoom": 1.35,
+      "role": "le repas, sur « le fromage et la bûche » (enfant hors cadre)"
+    },
+    {
+      "a": 2.27,
+      "de": 392.5,
+      "x": 0.5,
+      "role": "le père, fier",
+      "zoom": 1.1,
+      "y": 0.95
+    },
+    {
+      "a": 4.57,
+      "de": 443.2,
+      "x": 0.35,
+      "role": "le fils : genre quoi ?"
+    },
+    {
+      "a": 6.97,
+      "de": 426.6,
+      "x": 0.5,
+      "role": "le père cherche, lève les yeux dans le silence",
+      "zoom": 1.1,
+      "y": 0.95
+    },
+    {
+      "a": 9.33,
+      "de": 446.15,
+      "x": 0.5,
+      "role": "chute : il se remet à manger",
+      "zoom": 1.1,
+      "y": 0.95
+    },
+    {
+      "a": 13.47,
+      "de": 421.45,
+      "x": 0.4,
+      "role": "le fils a compris"
+    }
   ]
 }
