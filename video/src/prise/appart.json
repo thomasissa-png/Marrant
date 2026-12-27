@@ -1,0 +1,251 @@
+{
+ "id": "appart",
+ "blocs": [
+  {
+   "texte": "Dimanche, mon père",
+   "debut": 0
+  },
+  {
+   "texte": "vient voir mon appart.",
+   "debut": 0.94
+  },
+  {
+   "texte": "Il fait le tour,",
+   "debut": 2.31
+  },
+  {
+   "texte": "il me dit : « C'est pas mal. »",
+   "debut": 2.96
+  },
+  {
+   "texte": "Je lui demande de me le mettre par écrit.",
+   "debut": 4.58
+  },
+  {
+   "texte": "Il veut réfléchir.",
+   "debut": 6.94
+  }
+ ],
+ "finChute": 8.09,
+ "technique": 9.79,
+ "explication": 11.79,
+ "fin": 12.75,
+ "phrases": [
+  [
+   {
+    "mot": "Dimanche,",
+    "debut": 0.0,
+    "fin": 0.48
+   },
+   {
+    "mot": "mon",
+    "debut": 0.62,
+    "fin": 0.7
+   },
+   {
+    "mot": "père",
+    "debut": 0.7,
+    "fin": 0.94
+   }
+  ],
+  [
+   {
+    "mot": "vient",
+    "debut": 0.94,
+    "fin": 1.2
+   },
+   {
+    "mot": "voir",
+    "debut": 1.2,
+    "fin": 1.52
+   },
+   {
+    "mot": "mon",
+    "debut": 1.52,
+    "fin": 1.78
+   },
+   {
+    "mot": "appart.",
+    "debut": 1.78,
+    "fin": 2.14
+   }
+  ],
+  [
+   {
+    "mot": "Il",
+    "debut": 2.31,
+    "fin": 2.36
+   },
+   {
+    "mot": "fait",
+    "debut": 2.39,
+    "fin": 2.46
+   },
+   {
+    "mot": "le",
+    "debut": 2.47,
+    "fin": 2.62
+   },
+   {
+    "mot": "tour,",
+    "debut": 2.62,
+    "fin": 2.86
+   }
+  ],
+  [
+   {
+    "mot": "il",
+    "debut": 2.96,
+    "fin": 3.02
+   },
+   {
+    "mot": "me",
+    "debut": 3.04,
+    "fin": 3.16
+   },
+   {
+    "mot": "dit :",
+    "debut": 3.16,
+    "fin": 3.36
+   },
+   {
+    "mot": "« C'est",
+    "debut": 3.48,
+    "fin": 3.74
+   },
+   {
+    "mot": "pas",
+    "debut": 3.74,
+    "fin": 3.86
+   },
+   {
+    "mot": "mal. »",
+    "debut": 3.86,
+    "fin": 4.08
+   }
+  ],
+  [
+   {
+    "mot": "Je",
+    "debut": 4.58,
+    "fin": 4.64
+   },
+   {
+    "mot": "lui",
+    "debut": 4.66,
+    "fin": 4.8
+   },
+   {
+    "mot": "demande",
+    "debut": 4.8,
+    "fin": 5.02
+   },
+   {
+    "mot": "de",
+    "debut": 5.02,
+    "fin": 5.12
+   },
+   {
+    "mot": "me",
+    "debut": 5.12,
+    "fin": 5.22
+   },
+   {
+    "mot": "le",
+    "debut": 5.22,
+    "fin": 5.28
+   },
+   {
+    "mot": "mettre",
+    "debut": 5.3,
+    "fin": 5.42
+   },
+   {
+    "mot": "par",
+    "debut": 5.42,
+    "fin": 5.6
+   },
+   {
+    "mot": "écrit.",
+    "debut": 5.6,
+    "fin": 5.88
+   }
+  ],
+  [
+   {
+    "mot": "Il",
+    "debut": 6.94,
+    "fin": 7.06
+   },
+   {
+    "mot": "veut",
+    "debut": 7.06,
+    "fin": 7.28
+   },
+   {
+    "mot": "réfléchir.",
+    "debut": 7.28,
+    "fin": 8.04
+   }
+  ],
+  [
+   {
+    "mot": "Ça,",
+    "debut": 9.79,
+    "fin": 9.88
+   },
+   {
+    "mot": "c'est",
+    "debut": 9.98,
+    "fin": 10.04
+   },
+   {
+    "mot": "ce",
+    "debut": 10.06,
+    "fin": 10.1
+   },
+   {
+    "mot": "qu'on",
+    "debut": 10.14,
+    "fin": 10.24
+   },
+   {
+    "mot": "appelle",
+    "debut": 10.24,
+    "fin": 10.48
+   },
+   {
+    "mot": "l'exagération.",
+    "debut": 10.48,
+    "fin": 11.24
+   }
+  ],
+  [
+   {
+    "mot": "J'avais",
+    "debut": 11.79,
+    "fin": 11.94
+   },
+   {
+    "mot": "déjà",
+    "debut": 11.94,
+    "fin": 12.18
+   },
+   {
+    "mot": "acheté",
+    "debut": 12.18,
+    "fin": 12.38
+   },
+   {
+    "mot": "le",
+    "debut": 12.38,
+    "fin": 12.48
+   },
+   {
+    "mot": "cadre.",
+    "debut": 12.48,
+    "fin": 12.66
+   }
+  ]
+ ]
+}

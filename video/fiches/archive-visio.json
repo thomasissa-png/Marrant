@@ -1,0 +1,134 @@
+{
+ "id": "visio",
+ "source": "/tmp/claude-0/s/014903813742/scratchpad/arch2/SpeechPl1949-net.mp4",
+ "origine": "Speech: Platform Posture and Appearance, Centron, 1949, archive.org/details/SpeechPl1949 (Prelinger, déclaré domaine public)",
+ "duree": 15.6,
+ "plans": [
+  {
+   "a": 0,
+   "de": 28.0,
+   "x": 0.45,
+   "y": 0.4,
+   "zoom": 1.0,
+   "vitesse": 1,
+   "role": "l'oreille géante"
+  },
+  {
+   "a": 0.79,
+   "de": 202.0,
+   "x": 0.42,
+   "y": 0.2,
+   "zoom": 2.0,
+   "vitesse": 0.9,
+   "role": "la voisine"
+  },
+  {
+   "a": 1.67,
+   "de": 29.6,
+   "x": 0.45,
+   "y": 0.4,
+   "zoom": 1.35,
+   "vitesse": 1,
+   "role": "elle entend : l'oreille, serrée"
+  },
+  {
+   "a": 2.35,
+   "de": 195.0,
+   "x": 0.45,
+   "y": 0.1,
+   "zoom": 1.5,
+   "vitesse": 1,
+   "role": "lui, il parle tout seul"
+  },
+  {
+   "a": 3.05,
+   "de": 209.9,
+   "x": 0.35,
+   "y": 0.4,
+   "zoom": 1.0,
+   "vitesse": 1,
+   "role": "sa bouche"
+  },
+  {
+   "a": 3.91,
+   "de": 188.0,
+   "x": 0.4,
+   "y": 0.05,
+   "zoom": 1.5,
+   "vitesse": 1,
+   "role": "lui, devant le mur"
+  },
+  {
+   "a": 5.22,
+   "de": 190.7,
+   "x": 0.45,
+   "y": 0.1,
+   "zoom": 1.4,
+   "vitesse": 1,
+   "role": "lui, il explique qu'il est en visio"
+  },
+  {
+   "a": 6.25,
+   "de": 204.0,
+   "x": 0.42,
+   "y": 0.2,
+   "zoom": 2.0,
+   "vitesse": 0.8,
+   "role": "la voisine le regarde, bouche fermée"
+  },
+  {
+   "a": 7.14,
+   "de": 218.7,
+   "x": 0.42,
+   "y": 0.18,
+   "zoom": 2.5,
+   "vitesse": 0.8,
+   "role": "la voisine, plus serré"
+  },
+  {
+   "a": 8.33,
+   "de": 220.2,
+   "x": 0.45,
+   "y": 0.4,
+   "zoom": 1.0,
+   "vitesse": 0.9,
+   "role": "tout l'étage attend la réponse"
+  },
+  {
+   "a": 8.9,
+   "de": 181.0,
+   "x": 0.5,
+   "y": 0.05,
+   "zoom": 1.7,
+   "vitesse": 0.8,
+   "role": "lui, les mains dans les poches"
+  },
+  {
+   "a": 10.56,
+   "de": 35.7,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": 1.1,
+   "vitesse": 0.9,
+   "role": "un regard dans le noir"
+  },
+  {
+   "a": 12.6,
+   "de": 222.2,
+   "x": 0.42,
+   "y": 0.18,
+   "zoom": 2.2,
+   "vitesse": 0.8,
+   "role": "la voisine, très polie"
+  },
+  {
+   "a": 13.68,
+   "de": 183.2,
+   "x": 0.5,
+   "y": 0.05,
+   "zoom": 1.8,
+   "vitesse": 0.8,
+   "role": "dernier plan : lui, il a compris"
+  }
+ ]
+}

@@ -1,0 +1,251 @@
+{
+ "id": "robert",
+ "blocs": [
+  {
+   "texte": "Mardi, pour mon entretien,",
+   "debut": 0
+  },
+  {
+   "texte": "j'emprunte le costume de mon père.",
+   "debut": 1.36
+  },
+  {
+   "texte": "Son prénom est cousu sur la manche.",
+   "debut": 3.22
+  },
+  {
+   "texte": "Pendant une heure,",
+   "debut": 5.38
+  },
+  {
+   "texte": "le recruteur m'appelle Robert.",
+   "debut": 5.96
+  },
+  {
+   "texte": "Robert commence en septembre.",
+   "debut": 8.21
+  }
+ ],
+ "finChute": 10.18,
+ "technique": 11.88,
+ "explication": 14.7,
+ "fin": 15.98,
+ "phrases": [
+  [
+   {
+    "mot": "Mardi,",
+    "debut": 0.0,
+    "fin": 0.26
+   },
+   {
+    "mot": "pour",
+    "debut": 0.26,
+    "fin": 0.42
+   },
+   {
+    "mot": "mon",
+    "debut": 0.42,
+    "fin": 0.62
+   },
+   {
+    "mot": "entretien,",
+    "debut": 0.62,
+    "fin": 1.06
+   }
+  ],
+  [
+   {
+    "mot": "j'emprunte",
+    "debut": 1.36,
+    "fin": 1.78
+   },
+   {
+    "mot": "le",
+    "debut": 1.78,
+    "fin": 1.92
+   },
+   {
+    "mot": "costume",
+    "debut": 1.92,
+    "fin": 2.22
+   },
+   {
+    "mot": "de",
+    "debut": 2.22,
+    "fin": 2.36
+   },
+   {
+    "mot": "mon",
+    "debut": 2.36,
+    "fin": 2.5
+   },
+   {
+    "mot": "père.",
+    "debut": 2.5,
+    "fin": 2.72
+   }
+  ],
+  [
+   {
+    "mot": "Son",
+    "debut": 3.22,
+    "fin": 3.36
+   },
+   {
+    "mot": "prénom",
+    "debut": 3.36,
+    "fin": 3.7
+   },
+   {
+    "mot": "est",
+    "debut": 3.7,
+    "fin": 3.84
+   },
+   {
+    "mot": "cousu",
+    "debut": 3.84,
+    "fin": 4.16
+   },
+   {
+    "mot": "sur",
+    "debut": 4.16,
+    "fin": 4.3
+   },
+   {
+    "mot": "la",
+    "debut": 4.3,
+    "fin": 4.44
+   },
+   {
+    "mot": "manche.",
+    "debut": 4.44,
+    "fin": 4.74
+   }
+  ],
+  [
+   {
+    "mot": "Pendant",
+    "debut": 5.38,
+    "fin": 5.6
+   },
+   {
+    "mot": "une",
+    "debut": 5.6,
+    "fin": 5.72
+   },
+   {
+    "mot": "heure,",
+    "debut": 5.72,
+    "fin": 5.88
+   }
+  ],
+  [
+   {
+    "mot": "le",
+    "debut": 5.96,
+    "fin": 6.02
+   },
+   {
+    "mot": "recruteur",
+    "debut": 6.04,
+    "fin": 6.42
+   },
+   {
+    "mot": "m'appelle",
+    "debut": 6.42,
+    "fin": 6.84
+   },
+   {
+    "mot": "Robert.",
+    "debut": 6.84,
+    "fin": 7.14
+   }
+  ],
+  [
+   {
+    "mot": "Robert",
+    "debut": 8.22,
+    "fin": 8.74
+   },
+   {
+    "mot": "commence",
+    "debut": 8.74,
+    "fin": 9.26
+   },
+   {
+    "mot": "en",
+    "debut": 9.26,
+    "fin": 9.56
+   },
+   {
+    "mot": "septembre.",
+    "debut": 9.56,
+    "fin": 10.2
+   }
+  ],
+  [
+   {
+    "mot": "Ça,",
+    "debut": 11.88,
+    "fin": 12.0
+   },
+   {
+    "mot": "c'est",
+    "debut": 12.1,
+    "fin": 12.2
+   },
+   {
+    "mot": "ce",
+    "debut": 12.2,
+    "fin": 12.32
+   },
+   {
+    "mot": "qu'on",
+    "debut": 12.32,
+    "fin": 12.48
+   },
+   {
+    "mot": "appelle",
+    "debut": 12.48,
+    "fin": 12.68
+   },
+   {
+    "mot": "l'ironie",
+    "debut": 12.68,
+    "fin": 13.12
+   },
+   {
+    "mot": "de",
+    "debut": 13.12,
+    "fin": 13.26
+   },
+   {
+    "mot": "situation.",
+    "debut": 13.26,
+    "fin": 14.06
+   }
+  ],
+  [
+   {
+    "mot": "Moi,",
+    "debut": 14.7,
+    "fin": 14.84
+   },
+   {
+    "mot": "je",
+    "debut": 14.96,
+    "fin": 15.3
+   },
+   {
+    "mot": "cherche",
+    "debut": 15.3,
+    "fin": 15.58
+   },
+   {
+    "mot": "encore.",
+    "debut": 15.58,
+    "fin": 15.88
+   }
+  ]
+ ]
+}

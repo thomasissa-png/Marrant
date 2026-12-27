@@ -1,0 +1,261 @@
+{
+ "id": "discours",
+ "blocs": [
+  {
+   "texte": "Dimanche, je demande à l'IA",
+   "debut": 0
+  },
+  {
+   "texte": "d'écrire mon discours",
+   "debut": 2.42
+  },
+  {
+   "texte": "pour le mariage de mon frère.",
+   "debut": 3.44
+  },
+  {
+   "texte": "Elle me pose cinq questions sur lui.",
+   "debut": 5.13
+  },
+  {
+   "texte": "J'ai su répondre à deux.",
+   "debut": 7.56
+  },
+  {
+   "texte": "Le discours est très pudique.",
+   "debut": 9.93
+  }
+ ],
+ "finChute": 11.41,
+ "technique": 13.11,
+ "explication": 15.13,
+ "fin": 17.09,
+ "phrases": [
+  [
+   {
+    "mot": "Dimanche,",
+    "debut": 0.0,
+    "fin": 0.6
+   },
+   {
+    "mot": "je",
+    "debut": 0.74,
+    "fin": 0.92
+   },
+   {
+    "mot": "demande",
+    "debut": 0.92,
+    "fin": 1.24
+   },
+   {
+    "mot": "à",
+    "debut": 1.24,
+    "fin": 1.4
+   },
+   {
+    "mot": "l'IA",
+    "debut": 1.4,
+    "fin": 1.7
+   }
+  ],
+  [
+   {
+    "mot": "d'écrire",
+    "debut": 2.42,
+    "fin": 2.7
+   },
+   {
+    "mot": "mon",
+    "debut": 2.7,
+    "fin": 2.88
+   },
+   {
+    "mot": "discours",
+    "debut": 2.88,
+    "fin": 3.24
+   }
+  ],
+  [
+   {
+    "mot": "pour",
+    "debut": 3.44,
+    "fin": 3.48
+   },
+   {
+    "mot": "le",
+    "debut": 3.52,
+    "fin": 3.64
+   },
+   {
+    "mot": "mariage",
+    "debut": 3.64,
+    "fin": 4.04
+   },
+   {
+    "mot": "de",
+    "debut": 4.04,
+    "fin": 4.16
+   },
+   {
+    "mot": "mon",
+    "debut": 4.16,
+    "fin": 4.3
+   },
+   {
+    "mot": "frère.",
+    "debut": 4.3,
+    "fin": 4.62
+   }
+  ],
+  [
+   {
+    "mot": "Elle",
+    "debut": 5.13,
+    "fin": 5.36
+   },
+   {
+    "mot": "me",
+    "debut": 5.36,
+    "fin": 5.62
+   },
+   {
+    "mot": "pose",
+    "debut": 5.62,
+    "fin": 5.86
+   },
+   {
+    "mot": "cinq",
+    "debut": 5.86,
+    "fin": 6.06
+   },
+   {
+    "mot": "questions",
+    "debut": 6.06,
+    "fin": 6.44
+   },
+   {
+    "mot": "sur",
+    "debut": 6.44,
+    "fin": 6.72
+   },
+   {
+    "mot": "lui.",
+    "debut": 6.72,
+    "fin": 6.92
+   }
+  ],
+  [
+   {
+    "mot": "J'ai",
+    "debut": 7.56,
+    "fin": 7.74
+   },
+   {
+    "mot": "su",
+    "debut": 7.74,
+    "fin": 7.86
+   },
+   {
+    "mot": "répondre",
+    "debut": 7.86,
+    "fin": 8.22
+   },
+   {
+    "mot": "à",
+    "debut": 8.22,
+    "fin": 8.46
+   },
+   {
+    "mot": "deux.",
+    "debut": 8.46,
+    "fin": 8.84
+   }
+  ],
+  [
+   {
+    "mot": "Le",
+    "debut": 9.93,
+    "fin": 10.06
+   },
+   {
+    "mot": "discours",
+    "debut": 10.06,
+    "fin": 10.42
+   },
+   {
+    "mot": "est",
+    "debut": 10.42,
+    "fin": 10.56
+   },
+   {
+    "mot": "très",
+    "debut": 10.56,
+    "fin": 10.9
+   },
+   {
+    "mot": "pudique.",
+    "debut": 10.9,
+    "fin": 11.34
+   }
+  ],
+  [
+   {
+    "mot": "Ça,",
+    "debut": 13.11,
+    "fin": 13.24
+   },
+   {
+    "mot": "c'est",
+    "debut": 13.34,
+    "fin": 13.4
+   },
+   {
+    "mot": "ce",
+    "debut": 13.42,
+    "fin": 13.48
+   },
+   {
+    "mot": "qu'on",
+    "debut": 13.5,
+    "fin": 13.64
+   },
+   {
+    "mot": "appelle",
+    "debut": 13.64,
+    "fin": 13.84
+   },
+   {
+    "mot": "l'euphémisme.",
+    "debut": 13.84,
+    "fin": 14.48
+   }
+  ],
+  [
+   {
+    "mot": "Pudique,",
+    "debut": 15.7,
+    "fin": 16.18
+   },
+   {
+    "mot": "ça",
+    "debut": 16.24,
+    "fin": 16.34
+   },
+   {
+    "mot": "veut",
+    "debut": 16.34,
+    "fin": 16.5
+   },
+   {
+    "mot": "dire",
+    "debut": 16.5,
+    "fin": 16.68
+   },
+   {
+    "mot": "court.",
+    "debut": 16.68,
+    "fin": 17.0
+   }
+  ]
+ ]
+}

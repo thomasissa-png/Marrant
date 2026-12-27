@@ -37,7 +37,7 @@ Film d'origine `.mpeg` converti une fois (commande en tête de `monter_archive.p
 - Premier tour, trois dosages de violet : sur 5 classements complets, le plus fort est dernier 3 fois et jamais premier (le discret gagne 3 fois, le moyen 2 fois) ; le bon dosage est entre le discret et le moyen.
 - Second tour à l'aveugle, trois autres profils : nouvelle version 6,3 et 6,7 contre 5,0 et 5,3 pour l'ancienne ; violet « juste » 6 fois sur 6, contre « trop » 6 fois sur 6.
 - Contrôle exigeant : 6,6 contre 6,1, défaut bloquant = texte rapetissé, corrigé ensuite (non rejugé).
-- Explication d'Alexa : dernière phrase devenue « La blague, c'est moi. » (à valider par Thomas).
+- Explication d'Alexa : dernière phrase devenue « La blague, c'est moi. » (validée par Thomas le 27/12).
 
 ### Notes avec la grille à 10 critères (`grille-9.md`), deux relecteurs neufs à chaque tour
 | Tour | Noël | Alexa | Ce qui a changé |

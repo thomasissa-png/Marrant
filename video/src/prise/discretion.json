@@ -1,0 +1,257 @@
+{
+ "id": "discretion",
+ "blocs": [
+  {
+   "texte": "Vendredi, en réunion,",
+   "debut": 0
+  },
+  {
+   "texte": "mon manager me félicite",
+   "debut": 1.41
+  },
+  {
+   "texte": "pour ma discrétion.",
+   "debut": 2.67
+  },
+  {
+   "texte": "Je sais pas comment le remercier",
+   "debut": 3.87
+  },
+  {
+   "texte": "sans me faire remarquer.",
+   "debut": 4.76
+  },
+  {
+   "texte": "Du coup, j'ai rien dit.",
+   "debut": 6.07
+  },
+  {
+   "texte": "Il a adoré.",
+   "debut": 8.29
+  }
+ ],
+ "finChute": 9.43,
+ "technique": 11.13,
+ "explication": 12.96,
+ "fin": 14.11,
+ "phrases": [
+  [
+   {
+    "mot": "Vendredi,",
+    "debut": 0.0,
+    "fin": 0.48
+   },
+   {
+    "mot": "en",
+    "debut": 0.64,
+    "fin": 0.72
+   },
+   {
+    "mot": "réunion,",
+    "debut": 0.72,
+    "fin": 1.1
+   }
+  ],
+  [
+   {
+    "mot": "mon",
+    "debut": 1.41,
+    "fin": 1.56
+   },
+   {
+    "mot": "manager",
+    "debut": 1.56,
+    "fin": 1.92
+   },
+   {
+    "mot": "me",
+    "debut": 1.92,
+    "fin": 2.12
+   },
+   {
+    "mot": "félicite",
+    "debut": 2.12,
+    "fin": 2.56
+   }
+  ],
+  [
+   {
+    "mot": "pour",
+    "debut": 2.67,
+    "fin": 2.72
+   },
+   {
+    "mot": "ma",
+    "debut": 2.75,
+    "fin": 2.86
+   },
+   {
+    "mot": "discrétion.",
+    "debut": 2.86,
+    "fin": 3.44
+   }
+  ],
+  [
+   {
+    "mot": "Je",
+    "debut": 3.87,
+    "fin": 3.88
+   },
+   {
+    "mot": "sais",
+    "debut": 3.98,
+    "fin": 3.98
+   },
+   {
+    "mot": "pas",
+    "debut": 4.06,
+    "fin": 4.08
+   },
+   {
+    "mot": "comment",
+    "debut": 4.14,
+    "fin": 4.28
+   },
+   {
+    "mot": "le",
+    "debut": 4.28,
+    "fin": 4.38
+   },
+   {
+    "mot": "remercier",
+    "debut": 4.38,
+    "fin": 4.76
+   }
+  ],
+  [
+   {
+    "mot": "sans",
+    "debut": 4.76,
+    "fin": 4.9
+   },
+   {
+    "mot": "me",
+    "debut": 4.9,
+    "fin": 4.98
+   },
+   {
+    "mot": "faire",
+    "debut": 4.98,
+    "fin": 5.08
+   },
+   {
+    "mot": "remarquer.",
+    "debut": 5.08,
+    "fin": 5.54
+   }
+  ],
+  [
+   {
+    "mot": "Du",
+    "debut": 6.16,
+    "fin": 6.52
+   },
+   {
+    "mot": "coup,",
+    "debut": 6.52,
+    "fin": 6.64
+   },
+   {
+    "mot": "j'ai",
+    "debut": 6.72,
+    "fin": 6.84
+   },
+   {
+    "mot": "rien",
+    "debut": 6.84,
+    "fin": 7.02
+   },
+   {
+    "mot": "dit.",
+    "debut": 7.02,
+    "fin": 7.22
+   }
+  ],
+  [
+   {
+    "mot": "Il",
+    "debut": 8.29,
+    "fin": 8.56
+   },
+   {
+    "mot": "a",
+    "debut": 8.56,
+    "fin": 8.72
+   },
+   {
+    "mot": "adoré.",
+    "debut": 8.72,
+    "fin": 9.38
+   }
+  ],
+  [
+   {
+    "mot": "Ça,",
+    "debut": 11.13,
+    "fin": 11.24
+   },
+   {
+    "mot": "c'est",
+    "debut": 11.36,
+    "fin": 11.44
+   },
+   {
+    "mot": "ce",
+    "debut": 11.44,
+    "fin": 11.56
+   },
+   {
+    "mot": "qu'on",
+    "debut": 11.56,
+    "fin": 11.72
+   },
+   {
+    "mot": "appelle",
+    "debut": 11.72,
+    "fin": 11.9
+   },
+   {
+    "mot": "le",
+    "debut": 11.9,
+    "fin": 12.02
+   },
+   {
+    "mot": "paradoxe.",
+    "debut": 12.02,
+    "fin": 12.54
+   }
+  ],
+  [
+   {
+    "mot": "Dire",
+    "debut": 12.96,
+    "fin": 13.04
+   },
+   {
+    "mot": "merci,",
+    "debut": 13.04,
+    "fin": 13.28
+   },
+   {
+    "mot": "c'était",
+    "debut": 13.34,
+    "fin": 13.56
+   },
+   {
+    "mot": "déjà",
+    "debut": 13.56,
+    "fin": 13.8
+   },
+   {
+    "mot": "trop.",
+    "debut": 13.8,
+    "fin": 14.02
+   }
+  ]
+ ]
+}

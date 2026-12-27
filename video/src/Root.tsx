@@ -10,7 +10,25 @@ import {Archive} from './archive/Archive';
 import {Alexa} from './troupe/Alexa';
 import priseAlexa from './prise/alexa.json';
 import priseNoel from './prise/noel.json';
+import priseDiscours from './prise/discours.json';
+import priseVisio from './prise/visio.json';
+import priseAppart from './prise/appart.json';
+import priseDiscretion from './prise/discretion.json';
+import priseRobert from './prise/robert.json';
 import {DUREE_SCENE, Scene} from './scene/Scene';
+
+// Lot S02 (1er au 7 janvier) : [nom, prise, bruit de la situation]. Le zoom lent couvre le silence d'avant la chute.
+const LOT: [string, unknown, string][] = [
+  ['Discours', priseDiscours, 'micro'],
+  ['Visio', priseVisio, 'cloison'],
+  ['Appart', priseAppart, 'stylo'],
+  ['Discretion', priseDiscretion, 'fontaine'],
+  ['Robert', priseRobert, 'tampon'],
+];
+const pousse = (p: PriseTroupe): [number, number] => {
+  const n = p.phrases.length;
+  return [p.phrases[n - 4].slice(-1)[0].fin, p.phrases[n - 3][0].debut - 0.05];
+};
 
 const format = {fps: 30, width: 1080, height: 1920} as const;
 
@@ -37,5 +55,9 @@ export const Root: React.FC = () => (
     <Composition id="Alexa" component={Alexa} durationInFrames={dureeHistoire(priseAlexa as PriseTroupe)} defaultProps={{prise: priseAlexa as PriseTroupe}} {...format} />
     <Composition id="ArchiveNoel" component={Archive} durationInFrames={dureeHistoire(priseNoel as PriseTroupe)} defaultProps={{prise: priseNoel as PriseTroupe, bruitage: 'horloge', pousse: [8.2, 9.16] as [number, number]}} {...format} />
     <Composition id="ArchiveAlexa" component={Archive} durationInFrames={dureeHistoire(priseAlexa as PriseTroupe)} defaultProps={{prise: priseAlexa as PriseTroupe, bruitage: 'enceinte', pousse: [5.62, 6.7] as [number, number]}} {...format} />
+    {LOT.map(([nom, x, bruitage]) => {
+      const prise = x as PriseTroupe;
+      return <Composition key={nom} id={`Archive${nom}`} component={Archive} durationInFrames={dureeHistoire(prise)} defaultProps={{prise, bruitage, pousse: pousse(prise)}} {...format} />;
+    })}
   </>
 );

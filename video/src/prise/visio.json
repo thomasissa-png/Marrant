@@ -1,0 +1,275 @@
+{
+ "id": "visio",
+ "blocs": [
+  {
+   "texte": "Lundi, ma voisine me dit",
+   "debut": 0
+  },
+  {
+   "texte": "qu'elle m'entend parler tout seul",
+   "debut": 1.54
+  },
+  {
+   "texte": "du matin au soir, à travers le mur.",
+   "debut": 2.54
+  },
+  {
+   "texte": "Je lui dis que je suis en visio.",
+   "debut": 5.09
+  },
+  {
+   "texte": "Elle me demande si on me répond, parfois.",
+   "debut": 7.01
+  }
+ ],
+ "finChute": 8.73,
+ "technique": 10.43,
+ "explication": 12.47,
+ "fin": 13.4,
+ "phrases": [
+  [
+   {
+    "mot": "Lundi,",
+    "debut": 0.0,
+    "fin": 0.44
+   },
+   {
+    "mot": "ma",
+    "debut": 0.66,
+    "fin": 0.98
+   },
+   {
+    "mot": "voisine",
+    "debut": 0.98,
+    "fin": 1.3
+   },
+   {
+    "mot": "me",
+    "debut": 1.3,
+    "fin": 1.44
+   },
+   {
+    "mot": "dit",
+    "debut": 1.44,
+    "fin": 1.54
+   }
+  ],
+  [
+   {
+    "mot": "qu'elle",
+    "debut": 1.54,
+    "fin": 1.72
+   },
+   {
+    "mot": "m'entend",
+    "debut": 1.72,
+    "fin": 1.94
+   },
+   {
+    "mot": "parler",
+    "debut": 1.94,
+    "fin": 2.22
+   },
+   {
+    "mot": "tout",
+    "debut": 2.22,
+    "fin": 2.36
+   },
+   {
+    "mot": "seul",
+    "debut": 2.36,
+    "fin": 2.54
+   }
+  ],
+  [
+   {
+    "mot": "du",
+    "debut": 2.54,
+    "fin": 2.66
+   },
+   {
+    "mot": "matin",
+    "debut": 2.66,
+    "fin": 2.92
+   },
+   {
+    "mot": "au",
+    "debut": 2.92,
+    "fin": 3.1
+   },
+   {
+    "mot": "soir,",
+    "debut": 3.1,
+    "fin": 3.44
+   },
+   {
+    "mot": "à",
+    "debut": 3.44,
+    "fin": 3.78
+   },
+   {
+    "mot": "travers",
+    "debut": 3.78,
+    "fin": 4.08
+   },
+   {
+    "mot": "le",
+    "debut": 4.08,
+    "fin": 4.28
+   },
+   {
+    "mot": "mur.",
+    "debut": 4.28,
+    "fin": 4.5
+   }
+  ],
+  [
+   {
+    "mot": "Je",
+    "debut": 5.09,
+    "fin": 5.16
+   },
+   {
+    "mot": "lui",
+    "debut": 5.17,
+    "fin": 5.28
+   },
+   {
+    "mot": "dis",
+    "debut": 5.28,
+    "fin": 5.34
+   },
+   {
+    "mot": "que",
+    "debut": 5.36,
+    "fin": 5.42
+   },
+   {
+    "mot": "je",
+    "debut": 5.44,
+    "fin": 5.48
+   },
+   {
+    "mot": "suis",
+    "debut": 5.52,
+    "fin": 5.56
+   },
+   {
+    "mot": "en",
+    "debut": 5.6,
+    "fin": 5.7
+   },
+   {
+    "mot": "visio.",
+    "debut": 5.7,
+    "fin": 5.96
+   }
+  ],
+  [
+   {
+    "mot": "Elle",
+    "debut": 7.01,
+    "fin": 7.06
+   },
+   {
+    "mot": "me",
+    "debut": 7.09,
+    "fin": 7.16
+   },
+   {
+    "mot": "demande",
+    "debut": 7.17,
+    "fin": 7.48
+   },
+   {
+    "mot": "si",
+    "debut": 7.48,
+    "fin": 7.68
+   },
+   {
+    "mot": "on",
+    "debut": 7.68,
+    "fin": 7.8
+   },
+   {
+    "mot": "me",
+    "debut": 7.8,
+    "fin": 7.96
+   },
+   {
+    "mot": "répond,",
+    "debut": 7.96,
+    "fin": 8.2
+   },
+   {
+    "mot": "parfois.",
+    "debut": 8.2,
+    "fin": 8.54
+   }
+  ],
+  [
+   {
+    "mot": "Ça,",
+    "debut": 10.43,
+    "fin": 10.56
+   },
+   {
+    "mot": "c'est",
+    "debut": 10.7,
+    "fin": 10.78
+   },
+   {
+    "mot": "ce",
+    "debut": 10.78,
+    "fin": 10.84
+   },
+   {
+    "mot": "qu'on",
+    "debut": 10.86,
+    "fin": 10.96
+   },
+   {
+    "mot": "appelle",
+    "debut": 10.96,
+    "fin": 11.2
+   },
+   {
+    "mot": "le",
+    "debut": 11.2,
+    "fin": 11.32
+   },
+   {
+    "mot": "sous-entendu.",
+    "debut": 11.32,
+    "fin": 11.94
+   }
+  ],
+  [
+   {
+    "mot": "Elle",
+    "debut": 12.47,
+    "fin": 12.56
+   },
+   {
+    "mot": "a",
+    "debut": 12.56,
+    "fin": 12.68
+   },
+   {
+    "mot": "été",
+    "debut": 12.68,
+    "fin": 12.78
+   },
+   {
+    "mot": "très",
+    "debut": 12.78,
+    "fin": 12.98
+   },
+   {
+    "mot": "polie.",
+    "debut": 12.98,
+    "fin": 13.36
+   }
+  ]
+ ]
+}

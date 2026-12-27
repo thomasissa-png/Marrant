@@ -1,0 +1,125 @@
+{
+ "id": "discours",
+ "source": "/tmp/claude-0/s/014903813742/scratchpad/arch2/SpeechSt1949-net.mp4",
+ "origine": "Speech: Stage Fright and What to Do About It, Centron, 1949, archive.org/details/SpeechSt1949 (Prelinger, déclaré domaine public)",
+ "duree": 19.29,
+ "plans": [
+  {
+   "a": 0,
+   "de": 141.3,
+   "x": 0.25,
+   "y": 0.2,
+   "zoom": 1.25,
+   "vitesse": 0.6,
+   "role": "lui, la main au col, terrifié"
+  },
+  {
+   "a": 0.87,
+   "de": 270.3,
+   "x": 0.62,
+   "y": 0.35,
+   "zoom": 1.7,
+   "vitesse": 1,
+   "role": "au bureau, il réfléchit"
+  },
+  {
+   "a": 2.55,
+   "de": 284.0,
+   "x": 0.45,
+   "y": 0.5,
+   "zoom": 1.1,
+   "vitesse": 1,
+   "role": "les mains qui écrivent"
+  },
+  {
+   "a": 3.77,
+   "de": 133.0,
+   "x": 0.5,
+   "y": 0.55,
+   "zoom": 1.1,
+   "vitesse": 1,
+   "role": "la table du banquet"
+  },
+  {
+   "a": 5.26,
+   "de": 222.6,
+   "x": 0.5,
+   "y": 0.3,
+   "zoom": 1.0,
+   "vitesse": 2.6,
+   "role": "les points d'interrogation tombent sur lui"
+  },
+  {
+   "a": 7.69,
+   "de": 160.6,
+   "x": 0.5,
+   "y": 0.4,
+   "zoom": 1.0,
+   "vitesse": 0.9,
+   "role": "il fait le compte"
+  },
+  {
+   "a": 9.16,
+   "de": 436.5,
+   "x": 0.5,
+   "y": 0.25,
+   "zoom": 1.15,
+   "vitesse": 0.7,
+   "role": "tête basse, bouche fermée, tout le silence"
+  },
+  {
+   "a": 10.06,
+   "de": 163.6,
+   "x": 0.5,
+   "y": 0.45,
+   "zoom": 1.1,
+   "vitesse": 0.6,
+   "role": "la chute, serré, il assume"
+  },
+  {
+   "a": 11.58,
+   "de": 171.4,
+   "x": 0.5,
+   "y": 0.2,
+   "zoom": 1.15,
+   "vitesse": 0.8,
+   "role": "le public ne bronche pas"
+  },
+  {
+   "a": 13.24,
+   "de": 174.0,
+   "x": 0.4,
+   "y": 0.2,
+   "zoom": 1.1,
+   "vitesse": 0.8,
+   "role": "une invitée non plus"
+  },
+  {
+   "a": 13.97,
+   "de": 146.2,
+   "x": 0.5,
+   "y": 0.2,
+   "zoom": 1.15,
+   "vitesse": 0.8,
+   "role": "lui, il encaisse"
+  },
+  {
+   "a": 15.83,
+   "de": 177.0,
+   "x": 0.45,
+   "y": 0.45,
+   "zoom": 1.05,
+   "vitesse": 0.9,
+   "role": "les trois invités"
+  },
+  {
+   "a": 17.32,
+   "de": 440.0,
+   "x": 0.5,
+   "y": 0.25,
+   "zoom": 1.25,
+   "vitesse": 0.8,
+   "role": "dernier plan : lui, tête basse"
+  }
+ ]
+}

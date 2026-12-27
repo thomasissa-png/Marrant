@@ -1,0 +1,134 @@
+{
+ "id": "discretion",
+ "source": "/tmp/claude-0/s/014903813742/scratchpad/arch2/HowtoKee1949-net.mp4",
+ "origine": "How to Keep a Job, Coronet, 1949, archive.org/details/HowtoKee1949 (Prelinger, déclaré domaine public)",
+ "duree": 16.31,
+ "plans": [
+  {
+   "a": 0,
+   "de": 414.4,
+   "x": 0.4,
+   "y": 0.2,
+   "zoom": 1.1,
+   "vitesse": 0.8,
+   "role": "lui, bouche cousue"
+  },
+  {
+   "a": 0.77,
+   "de": 647.5,
+   "x": 0.55,
+   "y": 0.4,
+   "zoom": 1.0,
+   "vitesse": 1,
+   "role": "la réunion, lui au milieu"
+  },
+  {
+   "a": 1.54,
+   "de": 423.0,
+   "x": 0.5,
+   "y": 0.2,
+   "zoom": 1.2,
+   "vitesse": 1,
+   "role": "le manager le félicite"
+  },
+  {
+   "a": 2.88,
+   "de": 417.0,
+   "x": 0.4,
+   "y": 0.2,
+   "zoom": 1.1,
+   "vitesse": 0.8,
+   "role": "lui, impassible"
+  },
+  {
+   "a": 4.0,
+   "de": 399.0,
+   "x": 0.95,
+   "y": 0.35,
+   "zoom": 1.3,
+   "vitesse": 1,
+   "role": "il cherche comment dire merci"
+  },
+  {
+   "a": 5.11,
+   "de": 641.6,
+   "x": 0.4,
+   "y": 0.2,
+   "zoom": 1.1,
+   "vitesse": 0.9,
+   "role": "un collègue le regarde"
+  },
+  {
+   "a": 6.29,
+   "de": 418.4,
+   "x": 0.4,
+   "y": 0.2,
+   "zoom": 1.25,
+   "vitesse": 0.8,
+   "role": "il se mord la lèvre"
+  },
+  {
+   "a": 7.54,
+   "de": 434.0,
+   "x": 0.5,
+   "y": 0.15,
+   "zoom": 1.2,
+   "vitesse": 0.5,
+   "role": "le manager attend, bouche fermée"
+  },
+  {
+   "a": 8.42,
+   "de": 420.0,
+   "x": 0.4,
+   "y": 0.15,
+   "zoom": 1.4,
+   "vitesse": 0.7,
+   "role": "la chute, serré sur lui"
+  },
+  {
+   "a": 9.6,
+   "de": 653.0,
+   "x": 0.55,
+   "y": 0.4,
+   "zoom": 1.0,
+   "vitesse": 0.9,
+   "role": "personne ne bouge"
+  },
+  {
+   "a": 11.26,
+   "de": 643.4,
+   "x": 0.4,
+   "y": 0.2,
+   "zoom": 1.15,
+   "vitesse": 0.8,
+   "role": "le collègue, jaloux"
+  },
+  {
+   "a": 12.03,
+   "de": 424.0,
+   "x": 0.5,
+   "y": 0.15,
+   "zoom": 1.3,
+   "vitesse": 0.6,
+   "role": "le manager, conquis"
+  },
+  {
+   "a": 13.09,
+   "de": 656.0,
+   "x": 0.5,
+   "y": 0.35,
+   "zoom": 1.3,
+   "vitesse": 0.9,
+   "role": "lui, au milieu, il se tait"
+  },
+  {
+   "a": 14.34,
+   "de": 415.6,
+   "x": 0.4,
+   "y": 0.2,
+   "zoom": 1.2,
+   "vitesse": 0.8,
+   "role": "dernier plan : lui, toujours rien"
+  }
+ ]
+}

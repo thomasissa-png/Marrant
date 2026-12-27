@@ -107,3 +107,11 @@ Recherche dans le texte numérisé des *Catalog of Copyright Entries* (archive.o
 
 Lecture [INTERPRÉTATION] : les deux films sont très probablement dans le domaine public aux États-Unis, faute de renouvellement dans la 28e année. **La question française reste entière** (section 2) : elle ne se règle pas dans ces registres. Les plans montés ne montrent ni logo, ni véhicule, ni nom de marque ; un enfant apparaît au second plan de la table dans Noël.
 
+
+## Complément du 27/12 : registres officiels consultés, films du lot S02
+
+Texte intégral (reconnaissance de caractères) du *Catalog of Copyright Entries*, volumes Motion Pictures 1974, 1975, 1976, 1977 et janvier-juin 1978, lus sur archive.org ([1976](https://archive.org/details/1976motionpictur3301213libr), [1977](https://archive.org/details/1977motionpictur3311213libr), [1978 n° 1](https://archive.org/details/catalogofcopyrig14libr)). Recherche des titres : **aucune entrée** pour How to Keep a Job (Coronet, 1949), Speech: Stage Fright and What to Do About It et Speech: Platform Posture and Appearance (Centron, 1949), Benefits of Looking Ahead (Coronet, 1950), A Date With Your Family (1950).
+
+- Films de 1949 : fenêtre de renouvellement 1976-1977, couverte. Domaine public américain **très probable**.
+- Films de 1950 (Benefits, Date) : fenêtre 1977-1978 ; juillet-décembre 1978 non consulté [À VÉRIFIER].
+- Limite : une erreur de reconnaissance de caractères peut masquer un titre. La question française (§ 2) reste ouverte.
