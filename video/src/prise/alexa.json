@@ -25,5 +25,231 @@
  "finChute": 8.49,
  "technique": 10.19,
  "explication": 12.2,
- "fin": 13.66
+ "fin": 13.66,
+ "phrases": [
+  [
+   {
+    "mot": "Mardi",
+    "debut": 0.0,
+    "fin": 0.32
+   },
+   {
+    "mot": "soir,",
+    "debut": 0.32,
+    "fin": 0.6
+   },
+   {
+    "mot": "je",
+    "debut": 0.74,
+    "fin": 0.82
+   },
+   {
+    "mot": "dis",
+    "debut": 0.82,
+    "fin": 0.96
+   },
+   {
+    "mot": "à",
+    "debut": 0.96,
+    "fin": 1.1
+   },
+   {
+    "mot": "Alexa",
+    "debut": 1.1,
+    "fin": 1.46
+   }
+  ],
+  [
+   {
+    "mot": "de",
+    "debut": 1.46,
+    "fin": 1.68
+   },
+   {
+    "mot": "me",
+    "debut": 1.68,
+    "fin": 1.84
+   },
+   {
+    "mot": "raconter",
+    "debut": 1.84,
+    "fin": 2.18
+   },
+   {
+    "mot": "une",
+    "debut": 2.18,
+    "fin": 2.34
+   },
+   {
+    "mot": "blague,",
+    "debut": 2.34,
+    "fin": 2.7
+   }
+  ],
+  [
+   {
+    "mot": "parce",
+    "debut": 3.17,
+    "fin": 3.28
+   },
+   {
+    "mot": "que",
+    "debut": 3.28,
+    "fin": 3.42
+   },
+   {
+    "mot": "voilà,",
+    "debut": 3.42,
+    "fin": 3.58
+   },
+   {
+    "mot": "c'est",
+    "debut": 3.78,
+    "fin": 3.88
+   },
+   {
+    "mot": "où",
+    "debut": 3.88,
+    "fin": 3.98
+   },
+   {
+    "mot": "j'en",
+    "debut": 3.98,
+    "fin": 4.14
+   },
+   {
+    "mot": "suis.",
+    "debut": 4.14,
+    "fin": 4.3
+   }
+  ],
+  [
+   {
+    "mot": "Là,",
+    "debut": 4.88,
+    "fin": 4.94
+   },
+   {
+    "mot": "tu",
+    "debut": 5.02,
+    "fin": 5.08
+   },
+   {
+    "mot": "sais",
+    "debut": 5.1,
+    "fin": 5.22
+   },
+   {
+    "mot": "ce",
+    "debut": 5.22,
+    "fin": 5.32
+   },
+   {
+    "mot": "qu'elle",
+    "debut": 5.32,
+    "fin": 5.46
+   },
+   {
+    "mot": "fait ?",
+    "debut": 5.46,
+    "fin": 5.62
+   }
+  ],
+  [
+   {
+    "mot": "Elle",
+    "debut": 6.72,
+    "fin": 6.82
+   },
+   {
+    "mot": "me",
+    "debut": 6.82,
+    "fin": 6.96
+   },
+   {
+    "mot": "lit",
+    "debut": 6.96,
+    "fin": 7.1
+   },
+   {
+    "mot": "mon",
+    "debut": 7.1,
+    "fin": 7.28
+   },
+   {
+    "mot": "historique",
+    "debut": 7.28,
+    "fin": 7.74
+   },
+   {
+    "mot": "de",
+    "debut": 7.74,
+    "fin": 7.86
+   },
+   {
+    "mot": "recherches.",
+    "debut": 7.86,
+    "fin": 8.32
+   }
+  ],
+  [
+   {
+    "mot": "Ça,",
+    "debut": 10.19,
+    "fin": 10.34
+   },
+   {
+    "mot": "c'est",
+    "debut": 10.44,
+    "fin": 10.54
+   },
+   {
+    "mot": "ce",
+    "debut": 10.54,
+    "fin": 10.6
+   },
+   {
+    "mot": "qu'on",
+    "debut": 10.62,
+    "fin": 10.72
+   },
+   {
+    "mot": "appelle",
+    "debut": 10.72,
+    "fin": 10.96
+   },
+   {
+    "mot": "l'autodérision.",
+    "debut": 10.96,
+    "fin": 11.68
+   }
+  ],
+  [
+   {
+    "mot": "Une",
+    "debut": 12.2,
+    "fin": 12.3
+   },
+   {
+    "mot": "machine",
+    "debut": 12.3,
+    "fin": 12.68
+   },
+   {
+    "mot": "rend",
+    "debut": 12.68,
+    "fin": 12.92
+   },
+   {
+    "mot": "son",
+    "debut": 12.92,
+    "fin": 13.12
+   },
+   {
+    "mot": "verdict.",
+    "debut": 13.12,
+    "fin": 13.48
+   }
+  ]
+ ]
 }

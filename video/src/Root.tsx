@@ -4,6 +4,11 @@ import './commun/polices';
 import {ALEXA} from './commun/types';
 import {DUREE_OBJET, Objet} from './objet/Objet';
 import {Club, dureeClub, type PropsClub} from './club/Club';
+import {dureeHistoire, type PriseTroupe} from './troupe/Histoire';
+import {Noel} from './troupe/Noel';
+import {Alexa} from './troupe/Alexa';
+import priseAlexa from './prise/alexa.json';
+import priseNoel from './prise/noel.json';
 import {DUREE_SCENE, Scene} from './scene/Scene';
 
 const format = {fps: 30, width: 1080, height: 1920} as const;
@@ -27,5 +32,7 @@ export const Root: React.FC = () => (
       defaultProps={{bruitage: 'horloge', prise: {id: 'essai', blocs: [{texte: ALEXA.installation, debut: 0}], finChute: 2, technique: 3, explication: 4, fin: 6}, technique: ALEXA.technique, explication: ALEXA.explication} as PropsClub}
       {...format}
     />
+    <Composition id="Noel" component={Noel} durationInFrames={dureeHistoire(priseNoel as PriseTroupe)} defaultProps={{prise: priseNoel as PriseTroupe}} {...format} />
+    <Composition id="Alexa" component={Alexa} durationInFrames={dureeHistoire(priseAlexa as PriseTroupe)} defaultProps={{prise: priseAlexa as PriseTroupe}} {...format} />
   </>
 );

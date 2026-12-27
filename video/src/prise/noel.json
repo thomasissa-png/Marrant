@@ -29,5 +29,238 @@
  "finChute": 9.97,
  "technique": 11.67,
  "explication": 13.47,
- "fin": 15.03
+ "fin": 15.03,
+ "phrases": [
+  [
+   {
+    "mot": "À",
+    "debut": 0.0,
+    "fin": 0.14
+   },
+   {
+    "mot": "Noël,",
+    "debut": 0.14,
+    "fin": 0.44
+   },
+   {
+    "mot": "entre",
+    "debut": 0.62,
+    "fin": 0.82
+   },
+   {
+    "mot": "le",
+    "debut": 0.82,
+    "fin": 1.0
+   },
+   {
+    "mot": "fromage",
+    "debut": 1.0,
+    "fin": 1.42
+   },
+   {
+    "mot": "et",
+    "debut": 1.42,
+    "fin": 1.5
+   },
+   {
+    "mot": "la",
+    "debut": 1.5,
+    "fin": 1.64
+   },
+   {
+    "mot": "bûche,",
+    "debut": 1.64,
+    "fin": 1.94
+   }
+  ],
+  [
+   {
+    "mot": "mes",
+    "debut": 2.25,
+    "fin": 2.32
+   },
+   {
+    "mot": "parents",
+    "debut": 2.33,
+    "fin": 2.56
+   },
+   {
+    "mot": "me",
+    "debut": 2.56,
+    "fin": 2.76
+   },
+   {
+    "mot": "disent",
+    "debut": 2.76,
+    "fin": 2.9
+   }
+  ],
+  [
+   {
+    "mot": "qu'ils",
+    "debut": 2.91,
+    "fin": 3.08
+   },
+   {
+    "mot": "sont",
+    "debut": 3.08,
+    "fin": 3.22
+   },
+   {
+    "mot": "fiers",
+    "debut": 3.22,
+    "fin": 3.44
+   },
+   {
+    "mot": "de",
+    "debut": 3.44,
+    "fin": 3.56
+   },
+   {
+    "mot": "moi.",
+    "debut": 3.56,
+    "fin": 3.74
+   }
+  ],
+  [
+   {
+    "mot": "Je",
+    "debut": 4.45,
+    "fin": 4.5
+   },
+   {
+    "mot": "dis :",
+    "debut": 4.53,
+    "fin": 4.64
+   },
+   {
+    "mot": "« Ah",
+    "debut": 4.82,
+    "fin": 4.92
+   },
+   {
+    "mot": "ouais ?",
+    "debut": 4.92,
+    "fin": 5.08
+   },
+   {
+    "mot": "Genre",
+    "debut": 5.38,
+    "fin": 5.8
+   },
+   {
+    "mot": "quoi ? »",
+    "debut": 5.8,
+    "fin": 5.94
+   }
+  ],
+  [
+   {
+    "mot": "Ils",
+    "debut": 6.88,
+    "fin": 6.9
+   },
+   {
+    "mot": "ont",
+    "debut": 6.96,
+    "fin": 7.08
+   },
+   {
+    "mot": "cherché",
+    "debut": 7.08,
+    "fin": 7.6
+   },
+   {
+    "mot": "un",
+    "debut": 7.6,
+    "fin": 7.82
+   },
+   {
+    "mot": "moment.",
+    "debut": 7.82,
+    "fin": 8.2
+   }
+  ],
+  [
+   {
+    "mot": "Puis",
+    "debut": 9.24,
+    "fin": 9.4
+   },
+   {
+    "mot": "rien.",
+    "debut": 9.4,
+    "fin": 9.88
+   }
+  ],
+  [
+   {
+    "mot": "Ça,",
+    "debut": 11.67,
+    "fin": 11.8
+   },
+   {
+    "mot": "c'est",
+    "debut": 11.88,
+    "fin": 12.02
+   },
+   {
+    "mot": "ce",
+    "debut": 12.02,
+    "fin": 12.08
+   },
+   {
+    "mot": "qu'on",
+    "debut": 12.1,
+    "fin": 12.2
+   },
+   {
+    "mot": "appelle",
+    "debut": 12.2,
+    "fin": 12.42
+   },
+   {
+    "mot": "le",
+    "debut": 12.42,
+    "fin": 12.56
+   },
+   {
+    "mot": "timing.",
+    "debut": 12.56,
+    "fin": 12.86
+   }
+  ],
+  [
+   {
+    "mot": "Une",
+    "debut": 13.47,
+    "fin": 13.6
+   },
+   {
+    "mot": "pause",
+    "debut": 13.6,
+    "fin": 13.98
+   },
+   {
+    "mot": "répond",
+    "debut": 13.98,
+    "fin": 14.32
+   },
+   {
+    "mot": "à",
+    "debut": 14.32,
+    "fin": 14.48
+   },
+   {
+    "mot": "la",
+    "debut": 14.48,
+    "fin": 14.58
+   },
+   {
+    "mot": "question.",
+    "debut": 14.58,
+    "fin": 14.9
+   }
+  ]
+ ]
 }

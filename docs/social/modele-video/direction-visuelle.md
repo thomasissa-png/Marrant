@@ -1,0 +1,23 @@
+# Direction visuelle « Les petits personnages » (27/12/2026)
+
+Demande de Thomas : « sur chaque vidéo, avoir quelque chose que les gens s'arrêtent, regardent ». Reproches à la version au micro : statique, texte pas assez gros, « Le timing » tout en bas, zones de sécurité ignorées. Voix, montage du son et textes : **validés, on n'y touche pas**.
+
+## L'idée
+Pendant que la voix raconte, **de petits personnages en volume jouent la scène**. Corps simples (galet, gélule), pas de bouche, pas de nez : **tout passe par les yeux**, énormes. Ils fixent celui qui regarde dès l'image 0. C'est l'échange de regards qui arrête le pouce, et c'est lui qui fait rire dans les silences.
+Réplicable : une troupe (moi, le père, la mère, la voisine, le manager…), un décor par vanne, un seul gag de regard.
+
+## Règles
+1. **Image 0 déjà forte** : personnages en gros plan, regard caméra, texte présent. Jamais un décor vide, jamais de fondu d'entrée.
+2. **Jamais statique, jamais agité** : respiration, clignements, regards, caméra qui avance lentement. Aucune coupe, aucun effet qui annonce la chute.
+3. **Le silence se joue** : c'est là qu'on regarde les yeux.
+4. **Texte géant**, au centre de l'attention, mot par mot avec la voix. 2 à 4 mots à la fois, 120 à 170 px, blanc, mot en cours en jaune chaud, contour sombre lisible sur tout fond.
+5. **Un mot de la chute n'apparaît jamais avant d'être dit.**
+6. **Zone sûre commune TikTok et Instagram (1080 × 1920)** : tout texte et tout regard entre x 70 et x 930, y 240 et y 1470. Rien d'important dessous (légende) ni à droite (boutons).
+7. **La technique** s'affiche au même endroit que le reste du texte, en grand, dans une étiquette lilas, quand elle est dite. Plus rien en bas d'écran.
+8. Stylisé, jamais réaliste : aucune personne réelle, aucune marque, aucun logo. Couleurs chaudes et franches, lumière de théâtre ; violet de la marque en accent.
+
+## Noël
+Table de fête vue de ta place : bûche, plateau de fromage, bougies, guirlande floue au fond. Le père et la mère côte à côte, couronnes en papier, te regardent avec fierté. « Genre quoi ? » : ils se figent. Pendant « Ils ont cherché un moment », ils cherchent (yeux au plafond, l'un vers l'autre). Dans le silence, ils se consultent du regard, reviennent vers toi. « Puis rien. » : ils clignent, ensemble. Une bougie s'éteint, l'horloge bat.
+
+## Alexa
+Cuisine la nuit, lumière du frigo ou de la lune. Moi, en pyjama, tout petit derrière le plan de travail, yeux fatigués ; devant, l'enceinte (cylindre sans marque, anneau lumineux qui bat avec la voix). « Tu sais ce qu'elle fait ? » : je te prends à témoin du regard. Pendant qu'elle lit, l'anneau s'emballe, mes yeux s'agrandissent, je glisse lentement derrière le plan de travail jusqu'à ne laisser dépasser que les yeux.
