@@ -12,11 +12,12 @@ export type Jeu = {
   tasse?: number; // 0 normal, 1 écrasé
   tourne?: number; // rotation du corps vers un voisin, radians
 };
-type Props = {jeu: Jeu; couleur: string; position: [number, number, number]; taille?: number; ronde?: number; children?: React.ReactNode};
+type Props = {jeu: Jeu; couleur: string; position?: [number, number, number]; taille?: number; ronde?: number; children?: React.ReactNode};
 
 const OEIL = 0.27;
-export const Perso: React.FC<Props> = ({jeu, couleur, position, taille = 1, ronde = 1, children}) => {
+export const Perso: React.FC<Props> = ({jeu, couleur, position = [0, 0, 0], taille = 1, ronde = 1, children}) => {
   const {regard, paupiere, pupille = 1, hauteur = 0, penche = 0, tasse = 0, tourne = 0} = jeu;
+  const rp = 0.135 * pupille; // la pupille reste collée à la surface de l'œil quand elle rétrécit
   const sombre = new THREE.Color(couleur).multiplyScalar(0.82);
   return (
     <group position={[position[0], position[1] + hauteur, position[2]]} rotation={[0, tourne, penche]} scale={[taille * ronde * (1 + 0.12 * tasse), taille * (1 - 0.14 * tasse), taille * ronde * (1 + 0.12 * tasse)]}>
@@ -26,10 +27,10 @@ export const Perso: React.FC<Props> = ({jeu, couleur, position, taille = 1, rond
       </mesh>
       {[-1, 1].map((c) => (
         <group key={c} position={[c * 0.27, 1.36, 0.56]} rotation={[-0.08, c * 0.2, 0]}>
-          <mesh castShadow><sphereGeometry args={[OEIL, 40, 40]} /><meshStandardMaterial color="#fffdf7" roughness={0.25} /></mesh>
+          <mesh castShadow><sphereGeometry args={[OEIL, 40, 40]} /><meshStandardMaterial color="#f6f1e8" roughness={0.35} /></mesh>
           <group rotation={[-regard[1] * 0.62, regard[0] * 0.72 - c * 0.12, 0]}>
-            <mesh position={[0, 0, OEIL * 0.8]} scale={[1, 1, 0.45]}><sphereGeometry args={[0.135 * pupille, 32, 32]} /><meshStandardMaterial color="#120a1c" roughness={0.12} /></mesh>
-            <mesh position={[0.045, 0.055, OEIL * 1.02]}><sphereGeometry args={[0.032, 16, 16]} /><meshBasicMaterial color="#ffffff" /></mesh>
+            <mesh position={[0, 0, Math.sqrt(OEIL * OEIL - rp * rp * 0.6) - 0.004]} scale={[1, 1, 0.3]}><sphereGeometry args={[rp, 32, 32]} /><meshStandardMaterial color="#120a1c" roughness={0.12} /></mesh>
+            <mesh position={[0.045 * pupille, 0.055 * pupille, OEIL * 1.02]}><sphereGeometry args={[0.03, 16, 16]} /><meshBasicMaterial color="#ffffff" /></mesh>
           </group>
           {/* paupière : une calotte qui descend sur l'œil */}
           <mesh rotation={[interpolate(paupiere, [0, 1], [-1.25, 0.42]), 0, 0]} castShadow>

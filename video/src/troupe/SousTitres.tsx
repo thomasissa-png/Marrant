@@ -11,25 +11,40 @@ const cote = (s: string, t: number) => s.length * 0.56 * t; // Plus Jakarta Sans
 
 type Bloc = {mots: Mot[]; phrase: number; lignes: Mot[][]; taille: number};
 
-// 2 à 4 mots par écran, deux lignes au plus, jamais à cheval sur deux phrases.
-export const decouperBlocs = (phrases: Mot[][]): Bloc[] => {
+// 2 à 4 mots par écran, deux lignes au plus, jamais à cheval sur deux phrases ni sur une ponctuation, jamais un mot orphelin si on peut l'éviter.
+export const decouperBlocs = (phrases: Mot[][], etiquette: number): Bloc[] => {
   const blocs: Bloc[] = [];
   phrases.forEach((ph, phrase) => {
-    let cour: Mot[] = [];
-    const long = (m: Mot[]) => m.map((x) => x.mot).join(' ').length;
-    const poser = () => {
-      if (cour.length) blocs.push({mots: cour, phrase, ...mettreEnLignes(cour)});
-      cour = [];
-    };
+    let segment: Mot[] = [];
+    // « Ça, c'est ce qu'on appelle | le timing. » : le nom de la technique a son écran à lui
+    const nom = phrase === etiquette ? ph.findIndex((m) => m.mot === 'appelle') : -1;
     ph.forEach((m, i) => {
-      if (cour.length && (cour.length >= 4 || long([...cour, m]) > 19)) poser();
-      cour.push(m);
-      const reste = ph.length - i - 1;
-      if (/[,.:!?…»]$/.test(m.mot) && (cour.length >= 2 || reste === 0)) poser();
+      segment.push(m);
+      if ((/[,.:!?…»]$/.test(m.mot) && segment.length >= 2) || i === ph.length - 1 || i === nom) {
+        if (nom >= 0 && i > nom) blocs.push({mots: segment, phrase, lignes: [segment], taille: Math.min(150, Math.floor((LARGEUR - 90) / cote(segment.map((x) => x.mot).join(' '), 0.9)))});
+        else couper(segment).forEach((mots) => blocs.push({mots, phrase, ...mettreEnLignes(mots)}));
+        segment = [];
+      }
     });
-    poser();
   });
   return blocs;
+};
+
+const couper = (mots: Mot[]): Mot[][] => {
+  const n = mots.length;
+  const cout: number[] = [0, ...Array(n).fill(Infinity)];
+  const dep: number[] = Array(n + 1).fill(0);
+  for (let j = 1; j <= n; j++)
+    for (let i = Math.max(0, j - 4); i < j; i++) {
+      const long = mots.slice(i, j).map((x) => x.mot).join(' ').length;
+      if (long > 21 && j - i > 1) continue;
+      // un bloc court passe trop vite, un petit mot de liaison ne finit pas un écran
+      const c = cout[i] + (18 - long) ** 2 + (j - i === 1 ? 60 : 0) + (j < n && mots[j - 1].mot.length <= 2 ? 40 : 0) + 20;
+      if (c < cout[j]) [cout[j], dep[j]] = [c, i];
+    }
+  const sortie: Mot[][] = [];
+  for (let j = n; j > 0; j = dep[j]) sortie.unshift(mots.slice(dep[j], j));
+  return sortie;
 };
 
 const mettreEnLignes = (mots: Mot[]) => {
@@ -37,7 +52,8 @@ const mettreEnLignes = (mots: Mot[]) => {
   for (let c = 0; c < mots.length; c++) {
     const lignes = c === 0 ? [mots] : [mots.slice(0, c), mots.slice(c)];
     const max = Math.max(...lignes.map((l) => cote(l.map((x) => x.mot).join(' '), 1)));
-    const taille = Math.min(168, Math.floor(LARGEUR / max));
+    const taille = Math.min(184, Math.floor(LARGEUR / max));
+    if (c === 0 && taille >= 135) return {taille, lignes}; // une seule ligne dès qu'elle reste géante : elle dégage les visages
     if (taille > mieux.taille) mieux = {taille, lignes};
   }
   return mieux;
@@ -46,7 +62,7 @@ const mettreEnLignes = (mots: Mot[]) => {
 export const SousTitres: React.FC<{phrases: Mot[][]; fps: number; decalage: number; haut?: number; etiquette: number}> = ({phrases, fps, decalage, haut = SUR.haut + 40, etiquette}) => {
   const f = useCurrentFrame();
   const im = (s: number) => decalage + Math.round(s * fps);
-  const blocs = decouperBlocs(phrases);
+  const blocs = decouperBlocs(phrases, etiquette);
   let i = 0;
   blocs.forEach((b, k) => {
     if (f >= im(b.mots[0].debut) - 1) i = k;
@@ -58,15 +74,16 @@ export const SousTitres: React.FC<{phrases: Mot[][]; fps: number; decalage: numb
   return (
     <div style={{position: 'absolute', left: SUR.gauche, top: haut, width: LARGEUR, textAlign: 'center', fontFamily: POLICE, fontWeight: 800, fontSize: b.taille, lineHeight: 1.04, letterSpacing: '-0.03em', transform: `scale(${pop})`, transformOrigin: '50% 40%'}}>
       {b.lignes.map((l, j) => (
-        <div key={j} style={{whiteSpace: 'nowrap'}}>
+        <div key={j} style={{whiteSpace: 'nowrap', ...(dernier ? {display: 'inline-block', background: '#C4B1FF', padding: '0.06em 0.28em 0.14em', borderRadius: '0.28em'} : {})}}>
           {l.map((m, k) => {
             const n = b.lignes.slice(0, j).reduce((s, x) => s + x.length, 0) + k;
             const d = im(m.debut) - 1;
             const suivant = b.mots[n + 1] ? im(b.mots[n + 1].debut) - 1 : d + 14;
-            const dit = f >= d || (i === 0 && f < 6); // tout le premier écran est lisible sur la couverture
+            // L'écran s'affiche entier et le mot dit passe en jaune ; seule la chute se découvre mot à mot, jamais avant la voix.
+            const dit = dernier || b.phrase !== etiquette - 1 || f >= d;
             const actif = f >= d && f < suivant;
             const style: React.CSSProperties = dernier
-              ? {color: '#1B0B3B', background: '#C4B1FF', padding: '0.04em 0.24em 0.1em', borderRadius: '0.24em', display: 'inline-block'}
+              ? {color: '#1B0B3B'}
               : {color: actif ? '#FFD84D' : '#FFFFFF', WebkitTextStroke: '14px #150A26', paintOrder: 'stroke fill', textShadow: '0 8px 0 #150A26, 0 14px 30px rgba(0,0,0,0.45)'};
             return (
               <React.Fragment key={k}>

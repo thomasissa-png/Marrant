@@ -10,7 +10,7 @@ Réplicable : une troupe (moi, le père, la mère, la voisine, le manager…), u
 1. **Image 0 déjà forte** : personnages en gros plan, regard caméra, texte présent. Jamais un décor vide, jamais de fondu d'entrée.
 2. **Jamais statique, jamais agité** : respiration, clignements, regards, caméra qui avance lentement. Aucune coupe, aucun effet qui annonce la chute.
 3. **Le silence se joue** : c'est là qu'on regarde les yeux.
-4. **Texte géant**, au centre de l'attention, mot par mot avec la voix. 2 à 4 mots à la fois, 120 à 170 px, blanc, mot en cours en jaune chaud, contour sombre lisible sur tout fond.
+4. **Texte géant**, au centre de l'attention, mot par mot avec la voix. 2 à 4 mots à la fois, 120 à 184 px, sur une ligne dès qu'elle reste géante, blanc, mot en cours en jaune chaud, contour sombre lisible sur tout fond.
 5. **Un mot de la chute n'apparaît jamais avant d'être dit.**
 6. **Zone sûre commune TikTok et Instagram (1080 × 1920)** : tout texte et tout regard entre x 70 et x 930, y 240 et y 1470. Rien d'important dessous (légende) ni à droite (boutons).
 7. **La technique** s'affiche au même endroit que le reste du texte, en grand, dans une étiquette lilas, quand elle est dite. Plus rien en bas d'écran.
@@ -21,3 +21,9 @@ Table de fête vue de ta place : bûche, plateau de fromage, bougies, guirlande 
 
 ## Alexa
 Cuisine la nuit, lumière du frigo ou de la lune. Moi, en pyjama, tout petit derrière le plan de travail, yeux fatigués ; devant, l'enceinte (cylindre sans marque, anneau lumineux qui bat avec la voix). « Tu sais ce qu'elle fait ? » : je te prends à témoin du regard. Pendant qu'elle lit, l'anneau s'emballe, mes yeux s'agrandissent, je glisse lentement derrière le plan de travail jusqu'à ne laisser dépasser que les yeux.
+
+## Comment c'est fait
+- `video/src/troupe/` : `Histoire` (son validé, texte), `SousTitres` (découpage et zone sûre), `Perso` (le galet et ses yeux), une scène par vanne (`Noel`, `Alexa`), décors dans `decors/`.
+- Instants des mots : `video/scripts/caler_mots.py` (le début de phrase vient du son, pour ne jamais dévoiler la chute).
+- Rendu : `npx remotion render src/index.ts Noel out/troupe-noel.mp4 --gl=swangle --concurrency=2`, environ 6 minutes par vidéo.
+- Zones de sécurité : relevées dans des guides tiers, aucune cote officielle trouvée ; à contrôler dans l'aperçu de chaque application avant la première publication.
