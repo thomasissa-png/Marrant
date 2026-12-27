@@ -4,6 +4,7 @@ Les 7 vidéos et les 14 images sont terminées, dans ce dossier. Elles remplacen
 
 - **Horaires** : LinkedIn 8h15, X 12h30, vidéo en Reel 15h05 puis TikTok 18h (même fichier), images Instagram 19h30.
 - **Vidéos** : publier le fichier tel quel. Le son est dedans (voix, musique, bruitage) : n'ajouter ni musique TikTok ou Instagram, ni texte, ni autocollant, ni sous-titres automatiques. Ne pas recouper.
+- **Étiquette « contenu généré par IA »** : l'activer sur chaque vidéo, dans TikTok et dans Instagram (la voix est une voix de synthèse). Ne rien écrire à ce sujet dans la légende.
 - **Couverture** : la première image de la vidéo, sans texte ajouté.
 - **Images** : slide 1 puis slide 2, sans filtre ni recadrage (1080 x 1350).
 - **Textes** : à copier exactement, ponctuation comprise.
