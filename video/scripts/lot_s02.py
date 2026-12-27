@@ -76,6 +76,8 @@ if __name__ == '__main__':
 
 Les 7 vidéos et les 14 images sont terminées, dans ce dossier. Elles remplacent tout ce qui a été prévu avant pour cette semaine, y compris `textes-lot-2027-S02-valides.md` : ne rien fabriquer.
 
+**Attention aux noms** : l'ancien dossier `lot-2027-S02-v2` contient des fichiers qui portent les mêmes noms (`S02-C1-slide1.png`, etc.). Ne rien prendre là-bas. Tout ce qui se publie vient de ce dossier-ci, `lot-2027-S02-v4`. Si des posts de cette semaine sont déjà programmés dans Buffer avec les anciens fichiers, les remplacer.
+
 - **Horaires** : LinkedIn 8h15, X 12h30, vidéo en Reel 15h05 puis TikTok 18h (même fichier), images Instagram 19h30.
 - **Vidéos** : publier le fichier tel quel. Le son est dedans (voix, musique, bruitage) : n'ajouter ni musique TikTok ou Instagram, ni texte, ni autocollant, ni sous-titres automatiques. Ne pas recouper.
 - **Étiquette « contenu généré par IA »** : l'activer sur chaque vidéo, dans TikTok et dans Instagram (la voix est une voix de synthèse). Ne rien écrire à ce sujet dans la légende.
