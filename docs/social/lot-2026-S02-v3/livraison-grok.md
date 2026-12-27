@@ -1,3 +1,5 @@
+> **SUSPENDU le 27/12 : ne pas envoyer.** Lot en cours de réécriture, voir `../humour-2026-12-27/retenues.md`.
+
 # Lot du 1er au 7 janvier 2027 : tout est prêt, il n'y a plus qu'à publier
 
 Les 7 vidéos et les 14 images sont terminées, dans ce dossier. Elles remplacent les vidéos de 10 secondes prévues dans `textes-lot-2027-S02-valides.md` : ne rien fabriquer.
