@@ -8,12 +8,15 @@ export type PriseTroupe = {id: string; blocs: {texte: string; debut: number}[]; 
 export const FPS = 30;
 export const DEBUT = 5;
 const SORTIE = 54;
+const MUSIQUE = 0.18;
 export const im = (s: number) => DEBUT + Math.round(s * FPS);
 export const dureeHistoire = (p: PriseTroupe) => im(p.fin) + SORTIE;
 const cl = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
 export const Histoire: React.FC<{prise: PriseTroupe; bruitage: string; children: React.ReactNode; hautTexte?: number}> = ({prise, bruitage, children, hautTexte}) => {
   const {fps} = useVideoConfig();
+  // fin de la première des deux petites phrases : là commence le grand silence
+  const silence = im(prise.phrases[prise.phrases.length - 4].slice(-1)[0].fin);
   return (
     <AbsoluteFill style={{backgroundColor: '#0D0D0D', overflow: 'hidden'}}>
       {children}
@@ -24,6 +27,13 @@ export const Histoire: React.FC<{prise: PriseTroupe; bruitage: string; children:
         deviens-marrant.fr
       </div>
       <Audio src={staticFile('son/scene-salle.wav')} loop volume={0.06} />
+      {/* musique basse, environ 18 dB sous la voix ; elle se tait dans le silence d'avant la chute, revient sous l'explication */}
+      <Sequence durationInFrames={silence + 8} layout="none">
+        <Audio src={staticFile('son/musique-boucle.wav')} volume={(i) => MUSIQUE * interpolate(i, [silence, silence + 7], [1, 0], cl)} />
+      </Sequence>
+      <Sequence from={im(prise.technique) - 4} durationInFrames={im(prise.fin) + 6 - im(prise.technique)} layout="none">
+        <Audio src={staticFile('son/musique-boucle.wav')} volume={(i) => MUSIQUE * interpolate(i, [0, 5], [0, 1], cl)} />
+      </Sequence>
       <Sequence from={DEBUT} layout="none"><Audio src={staticFile(`son/prise/${prise.id}.wav`)} /></Sequence>
       <Sequence from={im(prise.finChute) + 7} layout="none"><Audio src={staticFile(`son/bruitages/${bruitage}.wav`)} volume={0.6} /></Sequence>
       <Sequence from={im(prise.fin) + 2} layout="none">

@@ -4,7 +4,7 @@ Remplace « Les trois coups », écarté par Thomas le 26/12 : « les voix ne so
 
 ## Le principe
 1. **La vanne est racontée, pas lue.** Texte parlé, situé (un jour, un lieu), avec une attitude. Partitions : `partitions-orales.md`. La mécanique et le dernier mot de la chute ne changent pas.
-2. **Rien n'annonce la chute.** Plan unique, même lumière, mêmes sous-titres, aucun effet, aucun coup, aucune musique avant.
+2. **Rien n'annonce la chute.** Plan unique, même lumière, mêmes sous-titres, aucun effet, aucun coup. Une musique très basse est admise si elle s'éteint pendant le silence (Thomas, 27/12).
 3. **Mais on marque un temps avant la chute** (Thomas, 26/12 : « on marque pas assez la pause, du coup ça fait pas chute, attention à pas trop la marquer non plus »). Ce silence doit être nettement plus long que les autres silences de la phrase : environ 1 s quand les autres font 0,4 à 0,7 s. Réglage : dernier argument de `preparer_prise.py`. L'ambiance de salle doit rester à peine audible (au moins 30 dB sous la voix) : au premier essai elle n'était qu'à 4 dB et bouchait la pause.
 4. **La chute sonne comme une fin** (Thomas, 27/12 : « la façon dont le temps est fait, on s'attend à une autre phrase en plus »). La voix descend de 5 demi-tons ou plus et se pose sur le dernier mot, phrase dite en 1,3 à 1,7 s. Contrôle : `video/scripts/ton.py`. La première version remontait et durait 0,8 s : à rejeter.
 5. **La chute tient en deux petites phrases** (Thomas, 27/12 : « ça fait une vraie chute », « beaucoup plus naturel »), avec le plus long silence entre les deux :

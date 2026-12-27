@@ -10,10 +10,10 @@ Réplicable : une troupe (moi, le père, la mère, la voisine, le manager…), u
 1. **Image 0 déjà forte** : personnages en gros plan, regard caméra, texte présent. Jamais un décor vide, jamais de fondu d'entrée.
 2. **Jamais statique, jamais agité** : respiration, clignements, regards, caméra qui avance lentement. Aucune coupe, aucun effet qui annonce la chute.
 3. **Le silence se joue** : c'est là qu'on regarde les yeux.
-4. **Texte géant**, au centre de l'attention, mot par mot avec la voix. 2 à 4 mots à la fois, 120 à 172 px, sur une ligne dès qu'elle reste géante, blanc à contour noir, mot dit sur la pastille violette de nos posts (`#8B5CF6`).
+4. **Texte géant**, au centre de l'attention, mot par mot avec la voix. 2 à 4 mots à la fois, 120 à 168 px, sur une ligne dès qu'elle reste géante, **noir sur bandeau blanc**, mot dit en violet `#6D28D9` (Thomas, 27/12 : blanc sur violet « ne ressort plus »).
 5. **Un mot de la chute n'apparaît jamais avant d'être dit.**
 6. **Zone sûre commune TikTok et Instagram (1080 × 1920)** : tout texte et tout regard entre x 70 et x 930, y 240 et y 1470. Rien d'important dessous (légende) ni à droite (boutons).
-7. **La technique** s'affiche au même endroit que le reste du texte, en grand, dans la même pastille violette, quand elle est dite. Plus rien en bas d'écran.
+7. **La technique** s'affiche au même endroit que le reste du texte, en grand, en blanc sur bandeau violet, quand elle est dite. Plus rien en bas d'écran.
 8. Stylisé, jamais réaliste : aucune personne réelle, aucune marque, aucun logo. 
 
 ## Couleurs (Thomas, 27/12 : « je ne nous reconnais plus »)
@@ -23,6 +23,12 @@ Réplicable : une troupe (moi, le père, la mère, la voisine, le manager…), u
 - Fond presque noir, mobilier violet, accessoires noirs ou blancs. Le contraste vient des yeux blancs sur le violet.
 - Signature fixe en bas à gauche de la zone sûre : le « d » et deviens-marrant.fr, comme sur nos posts.
 - Rendu en `NeutralToneMapping` : le réglage par défaut délave et décale nos violets.
+
+## Musique
+- Notre motif à nous (contrebasse, balais, claquements de doigts, `video/scripts/musique.py`), **le même dans toutes les vidéos** : c'est une signature sonore, et nous en avons les droits (un compte professionnel TikTok n'a accès qu'à la bibliothèque commerciale).
+- Très basse, instrumentale, environ 18 dB sous la voix, mesurée au-dessus de 300 Hz (ce qu'un téléphone restitue).
+- **Elle s'éteint dans le silence d'avant la chute** et revient sous l'explication : un fond continu comblerait le temps mort que Thomas a demandé.
+- Aucune preuve solide qu'une musique sous la voix augmente la durée de visionnage : à mesurer chez nous, avec et sans.
 
 ## Noël
 Table de fête vue de ta place : bûche, plateau de fromage, bougies, guirlande floue au fond. Le père et la mère côte à côte, couronnes en papier, te regardent avec fierté. « Genre quoi ? » : ils se figent. Pendant « Ils ont cherché un moment », ils cherchent (yeux au plafond, l'un vers l'autre). Dans le silence, ils se consultent du regard, reviennent vers toi. « Puis rien. » : ils clignent, ensemble. Une bougie s'éteint, l'horloge bat.

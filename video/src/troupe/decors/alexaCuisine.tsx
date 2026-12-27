@@ -39,15 +39,15 @@ const ciel = () =>
     c.filter = 'blur(24px)';
     c.fillStyle = 'rgba(167,139,250,0.7)';
     c.beginPath();
-    c.arc(370, 130, 80, 0, Math.PI * 2);
+    c.arc(370, 84, 80, 0, Math.PI * 2);
     c.fill();
     c.filter = 'none';
     c.fillStyle = '#FFFFFF';
     c.beginPath();
-    c.arc(370, 130, 46, 0, Math.PI * 2);
+    c.arc(370, 84, 46, 0, Math.PI * 2);
     c.fill();
     c.fillStyle = '#DDD6FE';
-    [[355, 118, 9], [385, 145, 7], [362, 150, 5]].forEach(([x, y, a]) => {
+    [[355, 72, 9], [385, 99, 7], [362, 104, 5]].forEach(([x, y, a]) => {
       c.beginPath();
       c.arc(x, y, a, 0, Math.PI * 2);
       c.fill();

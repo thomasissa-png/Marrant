@@ -15,7 +15,7 @@ const Camera: React.FC<{f: number; total: number}> = ({f, total}) => {
   const camera = useThree((s) => s.camera);
   const t = f / total;
   camera.position.set(0.05 + 0.05 * Math.sin(f / 80), 1.4 + 0.02 * Math.sin(f / 110), 4.7 - 0.4 * t);
-  camera.lookAt(-0.1, 0.5, -0.6);
+  camera.lookAt(-0.1, 0.58, -0.6);
   return null;
 };
 

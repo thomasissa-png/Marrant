@@ -52,8 +52,8 @@ const mettreEnLignes = (mots: Mot[]) => {
   for (let c = 0; c < mots.length; c++) {
     const lignes = c === 0 ? [mots] : [mots.slice(0, c), mots.slice(c)];
     const max = Math.max(...lignes.map((l) => cote(l.map((x) => x.mot).join(' '), 1)));
-    const taille = Math.min(172, Math.floor(LARGEUR / max));
-    if (c === 0 && taille >= 135) return {taille, lignes}; // une seule ligne dès qu'elle reste géante : elle dégage les visages
+    const taille = Math.min(168, Math.floor((LARGEUR - 20) / (max + 0.4)));
+    if (c === 0 && taille >= 128) return {taille, lignes}; // une seule ligne dès qu'elle reste géante : elle dégage les visages
     if (taille > mieux.taille) mieux = {taille, lignes};
   }
   return mieux;
@@ -72,31 +72,34 @@ export const SousTitres: React.FC<{phrases: Mot[][]; fps: number; decalage: numb
   const pop = interpolate(f, [t0, t0 + 3, t0 + 7], [0.86, 1.04, 1], cl);
   const dernier = b.phrase === etiquette && i === blocs.map((x) => x.phrase).lastIndexOf(etiquette);
   return (
-    <div style={{position: 'absolute', left: SUR.gauche, top: haut, width: LARGEUR, textAlign: 'center', fontFamily: POLICE, fontWeight: 800, fontSize: b.taille, lineHeight: 1.12, letterSpacing: '-0.03em', transform: `scale(${pop})`, transformOrigin: '50% 40%'}}>
-      {b.lignes.map((l, j) => (
-        <div key={j} style={{whiteSpace: 'nowrap', ...(dernier ? {display: 'inline-block', background: '#8B5CF6', padding: '0.06em 0.28em 0.14em', borderRadius: '0.28em'} : {})}}>
-          {l.map((m, k) => {
-            const n = b.lignes.slice(0, j).reduce((s, x) => s + x.length, 0) + k;
-            const d = im(m.debut) - 1;
-            const suivant = b.mots[n + 1] ? im(b.mots[n + 1].debut) - 1 : d + 14;
-            // L'écran s'affiche entier et le mot dit passe en jaune ; seule la chute se découvre mot à mot, jamais avant la voix.
-            const dit = dernier || b.phrase !== etiquette - 1 || f >= d;
-            const actif = f >= d && f < suivant;
-            const style: React.CSSProperties = dernier
-              ? {color: '#FFFFFF'}
-              : actif
-                // le mot dit porte la pastille violette de nos posts : lisible sur le noir comme sur un personnage violet
-                ? {color: '#FFFFFF', background: '#8B5CF6', borderRadius: '0.2em', boxShadow: '0 0 0 6px #0D0D0D'}
-                : {color: '#FFFFFF', WebkitTextStroke: '14px #0D0D0D', paintOrder: 'stroke fill', textShadow: '0 8px 0 #0D0D0D, 0 14px 30px rgba(0,0,0,0.45)'};
-            return (
-              <React.Fragment key={k}>
-                {k ? ' ' : ''}
-                <span style={{display: 'inline-block', lineHeight: 0.98, ...(dernier ? {} : {padding: '0.01em 0.09em 0.11em', margin: '0 -0.09em'}), ...style, opacity: dit ? 1 : 0}}>{m.mot}</span>
-              </React.Fragment>
-            );
-          })}
-        </div>
-      ))}
+    <div style={{position: 'absolute', left: SUR.gauche, top: haut, width: LARGEUR, textAlign: 'center', fontFamily: POLICE, fontWeight: 800, fontSize: b.taille, lineHeight: 1.02, letterSpacing: '-0.025em', transform: `scale(${pop})`, transformOrigin: '50% 40%'}}>
+      {b.lignes.map((l, j) => {
+        const rang = b.lignes.slice(0, j).reduce((t, x) => t + x.length, 0);
+        // L'écran s'affiche entier ; seule la chute se découvre mot à mot, jamais avant la voix, et son bandeau grandit avec elle.
+        const dits = l.map((m, k) => ({m, n: rang + k})).filter(({m}) => dernier || b.phrase !== etiquette - 1 || f >= im(m.debut) - 1);
+        if (!dits.length) return null;
+        // Bandeau blanc, texte noir : le seul contraste qui tienne sur un décor violet, et le blanc de la charte.
+        const bandeau: React.CSSProperties = dernier
+          ? {background: '#6D28D9', color: '#FFFFFF', boxShadow: '0 0 0 10px #FFFFFF, 0 18px 40px rgba(0,0,0,0.5)'}
+          : {background: '#FFFFFF', color: '#0D0D0D', boxShadow: '0 14px 34px rgba(0,0,0,0.5)'};
+        return (
+          <div key={j} style={{marginTop: j ? '-0.05em' : 0}}>
+            <div style={{display: 'inline-block', whiteSpace: 'nowrap', padding: '0.1em 0.2em 0.15em', borderRadius: '0.2em', position: 'relative', zIndex: j, ...bandeau}}>
+              {dits.map(({m, n}, k) => {
+                const d = im(m.debut) - 1;
+                const suivant = b.mots[n + 1] ? im(b.mots[n + 1].debut) - 1 : d + 14;
+                const actif = !dernier && f >= d && f < suivant;
+                return (
+                  <React.Fragment key={n}>
+                    {k ? ' ' : ''}
+                    <span style={{color: actif ? '#6D28D9' : undefined}}>{m.mot}</span>
+                  </React.Fragment>
+                );
+              })}
+            </div>
+          </div>
+        );
+      })}
     </div>
   );
 };
