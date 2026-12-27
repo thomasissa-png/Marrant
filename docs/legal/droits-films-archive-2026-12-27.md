@@ -115,3 +115,18 @@ Texte intégral (reconnaissance de caractères) du *Catalog of Copyright Entries
 - Films de 1949 : fenêtre de renouvellement 1976-1977, couverte. Domaine public américain **très probable**.
 - Films de 1950 (Benefits, Date) : fenêtre 1977-1978 ; juillet-décembre 1978 non consulté [À VÉRIFIER].
 - Limite : une erreur de reconnaissance de caractères peut masquer un titre. La question française (§ 2) reste ouverte.
+
+## Complément du 27/12 (soir) : films des vidéos NOTE, VAISSELLE, PLOTS, WIFI et de l'image BUS
+
+Sources : [registre public du Copyright Office](https://publicrecords.copyright.gov/) (par titre) et texte intégral du *Catalog of Copyright Entries*, films, [1972](https://archive.org/details/catalogofc19723261213libr), [1973](https://archive.org/details/catalogofc19733271213libr), [1974](https://archive.org/details/catalogofcopyrig3281213li).
+
+| Film | Emploi | Renouvellement |
+|---|---|---|
+| The Bright Young Newcomer (Calvin, 1958) | NOTE | aucun résultat pour ce titre |
+| Young Man's Fancy (Jam Handy pour Edison Electric Institute, 1952) | VAISSELLE | douze renouvellements portent ce titre, tous pour d'autres œuvres |
+| United News, avril 1946 (gouvernement américain) | PLOTS | sans objet, œuvre du gouvernement fédéral |
+| Heritage of Splendor (1963) | PLOTS | aucun trouvé |
+| Dinner Party (Simmel-Meservey, 1945) | WIFI | aucun trouvé, ni en 1972 ni en 1973 |
+| The Bus Driver (Encyclopaedia Britannica Films, 1946) | image BUS | aucun trouvé en 1972, 1973 et 1974 (la fenêtre légale est 1973-1974) ; ce producteur renouvelait souvent : à remplacer au moindre signalement |
+
+Mêmes limites qu'au-dessus : statut américain seulement, reconnaissance de caractères imparfaite, question française ouverte. Plans avec le coureur n° 77, connu, et avec des enfants reconnaissables : écartés.

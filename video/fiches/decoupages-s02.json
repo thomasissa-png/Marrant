@@ -3,97 +3,1511 @@
   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch2/SpeechSt1949-net.mp4",
   "origine": "Speech: Stage Fright and What to Do About It, Centron, 1949, archive.org/details/SpeechSt1949 (Prelinger, déclaré domaine public)",
   "plans": [
-   [0, 141.3, 0.25, 0.2, 1.25, 0.6, "lui, la main au col, terrifié"],
-   ["je", 270.3, 0.62, 0.35, 1.7, 1, "au bureau, il réfléchit"],
-   ["d'écrire", 284.0, 0.45, 0.5, 1.1, 1, "les mains qui écrivent"],
-   ["mariage", 133.0, 0.5, 0.55, 1.1, 1, "la table du banquet"],
-   ["elle", 222.6, 0.5, 0.3, 1.0, 2.6, "les points d'interrogation tombent sur lui"],
-   ["j'ai", 160.6, 0.5, 0.4, 1.0, 0.9, "il fait le compte"],
-   ["silence+0.15", 436.5, 0.5, 0.25, 1.15, 0.7, "tête basse, bouche fermée, tout le silence"],
-   ["chute", 163.6, 0.5, 0.45, 1.1, 0.6, "la chute, serré, il assume"],
-   ["bruit", 171.4, 0.5, 0.2, 1.15, 0.8, "le public ne bronche pas"],
-   ["ça", 174.0, 0.4, 0.2, 1.1, 0.8, "une invitée non plus"],
-   ["l'euphémisme", 146.2, 0.5, 0.2, 1.15, 0.8, "lui, il encaisse"],
-   ["pudique#2", 177.0, 0.45, 0.45, 1.05, 0.9, "les trois invités"],
-   ["fin", 440.0, 0.5, 0.25, 1.25, 0.8, "dernier plan : lui, tête basse"]
+   [
+    0,
+    141.3,
+    0.25,
+    0.2,
+    1.25,
+    0.6,
+    "lui, la main au col, terrifié"
+   ],
+   [
+    "je",
+    270.3,
+    0.62,
+    0.35,
+    1.7,
+    1,
+    "au bureau, il réfléchit"
+   ],
+   [
+    "d'écrire",
+    284.0,
+    0.45,
+    0.5,
+    1.1,
+    1,
+    "les mains qui écrivent"
+   ],
+   [
+    "mariage",
+    133.0,
+    0.5,
+    0.55,
+    1.1,
+    1,
+    "la table du banquet"
+   ],
+   [
+    "elle",
+    222.6,
+    0.5,
+    0.3,
+    1.0,
+    2.6,
+    "les points d'interrogation tombent sur lui"
+   ],
+   [
+    "j'ai",
+    160.6,
+    0.5,
+    0.4,
+    1.0,
+    0.9,
+    "il fait le compte"
+   ],
+   [
+    "silence+0.15",
+    436.5,
+    0.5,
+    0.25,
+    1.15,
+    0.7,
+    "tête basse, bouche fermée, tout le silence"
+   ],
+   [
+    "chute",
+    163.6,
+    0.5,
+    0.45,
+    1.1,
+    0.6,
+    "la chute, serré, il assume"
+   ],
+   [
+    "bruit",
+    171.4,
+    0.5,
+    0.2,
+    1.15,
+    0.8,
+    "le public ne bronche pas"
+   ],
+   [
+    "ça",
+    174.0,
+    0.4,
+    0.2,
+    1.1,
+    0.8,
+    "une invitée non plus"
+   ],
+   [
+    "l'euphémisme",
+    146.2,
+    0.5,
+    0.2,
+    1.15,
+    0.8,
+    "lui, il encaisse"
+   ],
+   [
+    "pudique#2",
+    177.0,
+    0.45,
+    0.45,
+    1.05,
+    0.9,
+    "les trois invités"
+   ],
+   [
+    "fin",
+    440.0,
+    0.5,
+    0.25,
+    1.25,
+    0.8,
+    "dernier plan : lui, tête basse"
+   ]
   ]
  },
  "visio": {
   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch2/SpeechPl1949-net.mp4",
   "origine": "Speech: Platform Posture and Appearance, Centron, 1949, archive.org/details/SpeechPl1949 (Prelinger, déclaré domaine public)",
   "plans": [
-   [0, 28.0, 0.45, 0.4, 1.0, 1, "l'oreille géante"],
-   ["ma", 202.0, 0.42, 0.2, 2.0, 0.9, "la voisine"],
-   ["qu'elle", 29.6, 0.45, 0.4, 1.35, 1, "elle entend : l'oreille, serrée"],
-   ["tout", 195.0, 0.45, 0.1, 1.5, 1, "lui, il parle tout seul"],
-   ["au", 209.9, 0.35, 0.4, 1.0, 1, "sa bouche"],
-   ["travers", 188.0, 0.4, 0.05, 1.5, 1, "lui, devant le mur"],
-   ["je", 190.7, 0.45, 0.1, 1.4, 1, "lui, il explique qu'il est en visio"],
-   ["silence+0.12", 204.0, 0.42, 0.2, 2.0, 0.8, "la voisine le regarde, bouche fermée"],
-   ["chute", 218.7, 0.42, 0.18, 2.5, 0.8, "la voisine, plus serré"],
-   ["parfois", 220.2, 0.45, 0.4, 1.0, 0.9, "tout l'étage attend la réponse"],
-   ["bruit", 181.0, 0.5, 0.05, 1.7, 0.8, "lui, les mains dans les poches"],
-   ["ça", 35.7, 0.55, 0.5, 1.1, 0.9, "un regard dans le noir"],
-   ["elle#2", 222.2, 0.42, 0.18, 2.2, 0.8, "la voisine, très polie"],
-   ["fin", 183.2, 0.5, 0.05, 1.8, 0.8, "dernier plan : lui, il a compris"]
+   [
+    0,
+    28.0,
+    0.45,
+    0.4,
+    1.0,
+    1,
+    "l'oreille géante"
+   ],
+   [
+    "ma",
+    202.0,
+    0.42,
+    0.2,
+    2.0,
+    0.9,
+    "la voisine"
+   ],
+   [
+    "qu'elle",
+    29.6,
+    0.45,
+    0.4,
+    1.35,
+    1,
+    "elle entend : l'oreille, serrée"
+   ],
+   [
+    "tout",
+    195.0,
+    0.45,
+    0.1,
+    1.5,
+    1,
+    "lui, il parle tout seul"
+   ],
+   [
+    "au",
+    209.9,
+    0.35,
+    0.4,
+    1.0,
+    1,
+    "sa bouche"
+   ],
+   [
+    "travers",
+    188.0,
+    0.4,
+    0.05,
+    1.5,
+    1,
+    "lui, devant le mur"
+   ],
+   [
+    "je",
+    190.7,
+    0.45,
+    0.1,
+    1.4,
+    1,
+    "lui, il explique qu'il est en visio"
+   ],
+   [
+    "silence+0.12",
+    204.0,
+    0.42,
+    0.2,
+    2.0,
+    0.8,
+    "la voisine le regarde, bouche fermée"
+   ],
+   [
+    "chute",
+    218.7,
+    0.42,
+    0.18,
+    2.5,
+    0.8,
+    "la voisine, plus serré"
+   ],
+   [
+    "parfois",
+    220.2,
+    0.45,
+    0.4,
+    1.0,
+    0.9,
+    "tout l'étage attend la réponse"
+   ],
+   [
+    "bruit",
+    181.0,
+    0.5,
+    0.05,
+    1.7,
+    0.8,
+    "lui, les mains dans les poches"
+   ],
+   [
+    "ça",
+    35.7,
+    0.55,
+    0.5,
+    1.1,
+    0.9,
+    "un regard dans le noir"
+   ],
+   [
+    "elle#2",
+    222.2,
+    0.42,
+    0.18,
+    2.2,
+    0.8,
+    "la voisine, très polie"
+   ],
+   [
+    "fin",
+    183.2,
+    0.5,
+    0.05,
+    1.8,
+    0.8,
+    "dernier plan : lui, il a compris"
+   ]
   ]
  },
  "appart": {
   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch2/Benefits1950-net.mp4",
   "origine": "Benefits of Looking Ahead, The, Coronet, 1950, archive.org/details/Benefits1950 (Prelinger, déclaré domaine public)",
   "plans": [
-   [0, 299.3, 0.55, 0.15, 1.1, 0.8, "lui, chez lui"],
-   ["mon", 535.2, 0.85, 0.75, 1.6, 0.9, "le père lève la tête"],
-   ["voir", 272.6, 0.6, 0.5, 1.0, 1, "l'appart : un lit en fer, une ampoule"],
-   ["il", 279.0, 0.5, 0.4, 1.0, 1.3, "le tour est vite fait"],
-   ["il#2", 541.2, 0.9, 0.3, 1.5, 0.9, "le père donne son avis"],
-   ["je", 540.0, 0.5, 0.4, 1.0, 1, "le fils se penche vers lui"],
-   ["écrit", 353.0, 0.5, 0.5, 1.0, 1, "une main écrit"],
-   ["silence+0.3", 544.6, 0.78, 0.2, 1.8, 0.7, "le père réfléchit, bouche fermée"],
-   ["chute", 546.0, 0.72, 0.2, 2.0, 0.7, "la chute : il réfléchit encore"],
-   ["bruit", 143.6, 0.55, 0.15, 1.15, 0.8, "le fils encaisse"],
-   ["ça", 292.6, 0.6, 0.4, 1.0, 1, "l'appart, encore"],
-   ["l'exagération", 268.0, 0.4, 0.1, 1.2, 0.8, "le fils regarde au loin"],
-   ["j'avais", 532.65, 0.6, 0.2, 1.1, 0.35, "le fils devant le cadre au mur"],
-   ["fin", 155.8, 0.45, 0.15, 1.2, 0.5, "dernier plan : le fils attend"]
+   [
+    0,
+    299.3,
+    0.55,
+    0.15,
+    1.1,
+    0.8,
+    "lui, chez lui"
+   ],
+   [
+    "mon",
+    535.2,
+    0.85,
+    0.75,
+    1.6,
+    0.9,
+    "le père lève la tête"
+   ],
+   [
+    "voir",
+    272.6,
+    0.6,
+    0.5,
+    1.0,
+    1,
+    "l'appart : un lit en fer, une ampoule"
+   ],
+   [
+    "il",
+    279.0,
+    0.5,
+    0.4,
+    1.0,
+    1.3,
+    "le tour est vite fait"
+   ],
+   [
+    "il#2",
+    541.2,
+    0.9,
+    0.3,
+    1.5,
+    0.9,
+    "le père donne son avis"
+   ],
+   [
+    "je",
+    540.0,
+    0.5,
+    0.4,
+    1.0,
+    1,
+    "le fils se penche vers lui"
+   ],
+   [
+    "écrit",
+    353.0,
+    0.5,
+    0.5,
+    1.0,
+    1,
+    "une main écrit"
+   ],
+   [
+    "silence+0.3",
+    544.6,
+    0.78,
+    0.2,
+    1.8,
+    0.7,
+    "le père réfléchit, bouche fermée"
+   ],
+   [
+    "chute",
+    546.0,
+    0.72,
+    0.2,
+    2.0,
+    0.7,
+    "la chute : il réfléchit encore"
+   ],
+   [
+    "bruit",
+    143.6,
+    0.55,
+    0.15,
+    1.15,
+    0.8,
+    "le fils encaisse"
+   ],
+   [
+    "ça",
+    292.6,
+    0.6,
+    0.4,
+    1.0,
+    1,
+    "l'appart, encore"
+   ],
+   [
+    "l'exagération",
+    268.0,
+    0.4,
+    0.1,
+    1.2,
+    0.8,
+    "le fils regarde au loin"
+   ],
+   [
+    "j'avais",
+    532.65,
+    0.6,
+    0.2,
+    1.1,
+    0.35,
+    "le fils devant le cadre au mur"
+   ],
+   [
+    "fin",
+    155.8,
+    0.45,
+    0.15,
+    1.2,
+    0.5,
+    "dernier plan : le fils attend"
+   ]
   ]
  },
  "discretion": {
   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch2/HowtoKee1949-net.mp4",
   "origine": "How to Keep a Job, Coronet, 1949, archive.org/details/HowtoKee1949 (Prelinger, déclaré domaine public)",
   "plans": [
-   [0, 414.4, 0.4, 0.2, 1.1, 0.8, "lui, bouche cousue"],
-   ["en", 647.5, 0.55, 0.4, 1.0, 1, "la réunion, lui au milieu"],
-   ["mon", 423.0, 0.5, 0.2, 1.2, 1, "le manager le félicite"],
-   ["ma", 417.0, 0.4, 0.2, 1.1, 0.8, "lui, impassible"],
-   ["je", 399.0, 0.95, 0.35, 1.3, 1, "il cherche comment dire merci"],
-   ["faire", 641.6, 0.4, 0.2, 1.1, 0.9, "un collègue le regarde"],
-   ["du", 418.4, 0.4, 0.2, 1.25, 0.8, "il se mord la lèvre"],
-   ["silence+0.15", 434.0, 0.5, 0.15, 1.2, 0.5, "le manager attend, bouche fermée"],
-   ["chute", 420.0, 0.4, 0.15, 1.4, 0.7, "la chute, serré sur lui"],
-   ["bruit", 653.0, 0.55, 0.4, 1.0, 0.9, "personne ne bouge"],
-   ["ça", 643.4, 0.4, 0.2, 1.15, 0.8, "le collègue, jaloux"],
-   ["le#2", 424.0, 0.5, 0.15, 1.3, 0.6, "le manager, conquis"],
-   ["dire", 656.0, 0.5, 0.35, 1.3, 0.9, "lui, au milieu, il se tait"],
-   ["fin", 415.6, 0.4, 0.2, 1.2, 0.8, "dernier plan : lui, toujours rien"]
+   [
+    0,
+    414.4,
+    0.4,
+    0.2,
+    1.1,
+    0.8,
+    "lui, bouche cousue"
+   ],
+   [
+    "en",
+    647.5,
+    0.55,
+    0.4,
+    1.0,
+    1,
+    "la réunion, lui au milieu"
+   ],
+   [
+    "mon",
+    423.0,
+    0.5,
+    0.2,
+    1.2,
+    1,
+    "le manager le félicite"
+   ],
+   [
+    "ma",
+    417.0,
+    0.4,
+    0.2,
+    1.1,
+    0.8,
+    "lui, impassible"
+   ],
+   [
+    "je",
+    399.0,
+    0.95,
+    0.35,
+    1.3,
+    1,
+    "il cherche comment dire merci"
+   ],
+   [
+    "faire",
+    641.6,
+    0.4,
+    0.2,
+    1.1,
+    0.9,
+    "un collègue le regarde"
+   ],
+   [
+    "du",
+    418.4,
+    0.4,
+    0.2,
+    1.25,
+    0.8,
+    "il se mord la lèvre"
+   ],
+   [
+    "silence+0.15",
+    434.0,
+    0.5,
+    0.15,
+    1.2,
+    0.5,
+    "le manager attend, bouche fermée"
+   ],
+   [
+    "chute",
+    420.0,
+    0.4,
+    0.15,
+    1.4,
+    0.7,
+    "la chute, serré sur lui"
+   ],
+   [
+    "bruit",
+    653.0,
+    0.55,
+    0.4,
+    1.0,
+    0.9,
+    "personne ne bouge"
+   ],
+   [
+    "ça",
+    643.4,
+    0.4,
+    0.2,
+    1.15,
+    0.8,
+    "le collègue, jaloux"
+   ],
+   [
+    "le#2",
+    424.0,
+    0.5,
+    0.15,
+    1.3,
+    0.6,
+    "le manager, conquis"
+   ],
+   [
+    "dire",
+    656.0,
+    0.5,
+    0.35,
+    1.3,
+    0.9,
+    "lui, au milieu, il se tait"
+   ],
+   [
+    "fin",
+    415.6,
+    0.4,
+    0.2,
+    1.2,
+    0.8,
+    "dernier plan : lui, toujours rien"
+   ]
   ]
  },
  "robert": {
   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch2/HowtoKee1949-net.mp4",
   "origine": "How to Keep a Job, Coronet, 1949, archive.org/details/HowtoKee1949 (Prelinger, déclaré domaine public)",
   "plans": [
-   [0, 148.8, 0.45, 0.2, 1.15, 0.7, "le candidat, méfiant", {"clarte": 1.25}],
-   ["j'emprunte", 64.4, 0.8, 0.2, 1.15, 0.9, "le costume", {"clarte": 1.3}],
-   ["son", 108.4, 0.55, 0.15, 1.3, 0.9, "il baisse les yeux sur la manche", {"clarte": 1.3}],
-   ["pendant", 211.15, 0.5, 0.5, 1.0, 1, "l'horloge"],
-   ["le#2", 151.2, 0.3, 0.2, 1.25, 1, "le recruteur l'appelle", {"clarte": 1.2}],
-   ["silence+0.12", 118.9, 0.5, 0.15, 1.4, 0.4, "le candidat ne corrige pas", {"clarte": 1.25}],
-   ["chute", 84.2, 0.4, 0.15, 1.3, 0.7, "la chute : le recruteur a décidé", {"clarte": 1.2}],
-   ["bruit", 169.6, 0.65, 0.15, 1.3, 0.8, "il baisse la tête", {"clarte": 1.25}],
-   ["ça", 131.0, 0.75, 0.5, 1.0, 1, "tous les deux, au bureau", {"clarte": 1.25}],
-   ["l'ironie", 190.4, 0.4, 0.15, 1.2, 0.6, "le recruteur, content de lui", {"clarte": 1.2}],
-   ["moi", 165.6, 0.6, 0.15, 1.5, 0.8, "le candidat", {"clarte": 1.25}],
-   ["fin", 170.4, 0.65, 0.15, 1.4, 0.5, "dernier plan : il cherche encore", {"clarte": 1.25}]
+   [
+    0,
+    148.8,
+    0.45,
+    0.2,
+    1.15,
+    0.7,
+    "le candidat, méfiant",
+    {
+     "clarte": 1.25
+    }
+   ],
+   [
+    "j'emprunte",
+    64.4,
+    0.8,
+    0.2,
+    1.15,
+    0.9,
+    "le costume",
+    {
+     "clarte": 1.3
+    }
+   ],
+   [
+    "son",
+    108.4,
+    0.55,
+    0.15,
+    1.3,
+    0.9,
+    "il baisse les yeux sur la manche",
+    {
+     "clarte": 1.3
+    }
+   ],
+   [
+    "pendant",
+    211.15,
+    0.5,
+    0.5,
+    1.0,
+    1,
+    "l'horloge"
+   ],
+   [
+    "le#2",
+    151.2,
+    0.3,
+    0.2,
+    1.25,
+    1,
+    "le recruteur l'appelle",
+    {
+     "clarte": 1.2
+    }
+   ],
+   [
+    "silence+0.12",
+    118.9,
+    0.5,
+    0.15,
+    1.4,
+    0.4,
+    "le candidat ne corrige pas",
+    {
+     "clarte": 1.25
+    }
+   ],
+   [
+    "chute",
+    84.2,
+    0.4,
+    0.15,
+    1.3,
+    0.7,
+    "la chute : le recruteur a décidé",
+    {
+     "clarte": 1.2
+    }
+   ],
+   [
+    "bruit",
+    169.6,
+    0.65,
+    0.15,
+    1.3,
+    0.8,
+    "il baisse la tête",
+    {
+     "clarte": 1.25
+    }
+   ],
+   [
+    "ça",
+    131.0,
+    0.75,
+    0.5,
+    1.0,
+    1,
+    "tous les deux, au bureau",
+    {
+     "clarte": 1.25
+    }
+   ],
+   [
+    "l'ironie",
+    190.4,
+    0.4,
+    0.15,
+    1.2,
+    0.6,
+    "le recruteur, content de lui",
+    {
+     "clarte": 1.2
+    }
+   ],
+   [
+    "moi",
+    165.6,
+    0.6,
+    0.15,
+    1.5,
+    0.8,
+    "le candidat",
+    {
+     "clarte": 1.25
+    }
+   ],
+   [
+    "fin",
+    170.4,
+    0.65,
+    0.15,
+    1.4,
+    0.5,
+    "dernier plan : il cherche encore",
+    {
+     "clarte": 1.25
+    }
+   ]
+  ]
+ },
+ "note": {
+  "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/bright-net.mp4",
+  "origine": "The Bright Young Newcomer, Calvin, 1958, archive.org/details/BrightYo1958",
+  "plans": [
+   [
+    0,
+    140.9,
+    0.604,
+    0.6,
+    1.15,
+    1,
+    "il est à son bureau",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/bright-net.mp4",
+     "clarte": 1.1
+    }
+   ],
+   [
+    "noter",
+    379.5,
+    0.731,
+    0.2,
+    1.05,
+    0.8,
+    "la manager",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/bright-net.mp4",
+     "clarte": 1.1
+    }
+   ],
+   [
+    "c'est",
+    383.5,
+    0.347,
+    0.2,
+    1.25,
+    0.9,
+    "lui, l'air de rien",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/bright-net.mp4",
+     "clarte": 1.1
+    }
+   ],
+   [
+    "du",
+    309.8,
+    0.5,
+    0.4,
+    1.5,
+    1,
+    "il s'y met",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/bright-net.mp4",
+     "clarte": 1.1
+    }
+   ],
+   [
+    "trois",
+    143.2,
+    0.587,
+    0.45,
+    1.9,
+    1,
+    "il écrit",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/bright-net.mp4",
+     "clarte": 1.1
+    }
+   ],
+   [
+    "le",
+    315.2,
+    1,
+    0.1,
+    1.3,
+    1,
+    "elle arrive, la feuille à la main",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/bright-net.mp4",
+     "clarte": 1.1
+    }
+   ],
+   [
+    "sur",
+    362.8,
+    0.945,
+    0.3,
+    1,
+    1,
+    "elle se penche sur son bureau",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/bright-net.mp4",
+     "clarte": 1.1
+    }
+   ],
+   [
+    "silence+0.15",
+    370.4,
+    0.408,
+    0.15,
+    1.3,
+    0.4,
+    "il lève les yeux",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/bright-net.mp4",
+     "clarte": 1.1
+    }
+   ],
+   [
+    "chute",
+    248.1,
+    0.893,
+    0.15,
+    1.1,
+    0.7,
+    "la chute : elle, sévère",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/bright-net.mp4",
+     "clarte": 1.1
+    }
+   ],
+   [
+    "bruit",
+    250.1,
+    0.315,
+    0.15,
+    1.05,
+    0.45,
+    "lui, de travers",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/bright-net.mp4",
+     "clarte": 1.1
+    }
+   ],
+   [
+    "ça",
+    235.8,
+    0.747,
+    0.2,
+    1,
+    1,
+    "tous les deux",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/bright-net.mp4",
+     "clarte": 1.1
+    }
+   ],
+   [
+    "l'arroseur",
+    380.1,
+    0.749,
+    0.15,
+    1.15,
+    0.7,
+    "elle, satisfaite",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/bright-net.mp4",
+     "clarte": 1.1
+    }
+   ],
+   [
+    "je#2",
+    145.4,
+    0.587,
+    0.45,
+    1.4,
+    1,
+    "lui, la note",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/bright-net.mp4",
+     "clarte": 1.1
+    }
+   ],
+   [
+    "j'ai",
+    371.7,
+    0.411,
+    0.15,
+    1.35,
+    0.8,
+    "douze",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/bright-net.mp4",
+     "clarte": 1.1
+    }
+   ],
+   [
+    "fin",
+    373.0,
+    0.423,
+    0.1,
+    1.7,
+    0.5,
+    "il encaisse",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/bright-net.mp4",
+     "clarte": 1.1
+    }
+   ]
+  ]
+ },
+ "vaisselle": {
+  "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym2-net.mp4",
+  "origine": "Young Man's Fancy, Jam Handy, 1952, archive.org/details/YoungMan1952 et YoungMan1952_2",
+  "plans": [
+   [
+    0,
+    15.9,
+    1,
+    0.4,
+    1.15,
+    1,
+    "le bavard et lui, sur le canapé",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym2-net.mp4",
+     "clarte": 1.2
+    }
+   ],
+   [
+    "un",
+    10.4,
+    1,
+    0.3,
+    1.7,
+    1,
+    "le bavard",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym2-net.mp4",
+     "clarte": 1.2
+    }
+   ],
+   [
+    "sa",
+    16.5,
+    1,
+    0.3,
+    1.5,
+    1,
+    "le bavard explique avec les mains",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym2-net.mp4",
+     "clarte": 1.2
+    }
+   ],
+   [
+    "depuis",
+    14.0,
+    0.082,
+    0.25,
+    1.8,
+    0.8,
+    "lui, le nez dans son papier",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym2-net.mp4",
+     "clarte": 1.2
+    }
+   ],
+   [
+    "pour",
+    8.5,
+    0.082,
+    0.25,
+    1.8,
+    1,
+    "il lève la tête",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym2-net.mp4",
+     "clarte": 1.2
+    }
+   ],
+   [
+    "bon",
+    139.1,
+    0.384,
+    0.2,
+    1.05,
+    0.9,
+    "il annonce la vaisselle",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym1-net.mp4",
+     "clarte": 1.15
+    }
+   ],
+   [
+    "je#3",
+    4.02,
+    0.08,
+    0.5,
+    1,
+    0.5,
+    "la porte de la cuisine",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym1-net.mp4",
+     "clarte": 1.15
+    }
+   ],
+   [
+    "je#4",
+    128.1,
+    1,
+    0.15,
+    1.4,
+    0.8,
+    "il souffle",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym1-net.mp4",
+     "clarte": 1.15
+    }
+   ],
+   [
+    "je#5",
+    152.6,
+    0.822,
+    0.03,
+    1.35,
+    0.9,
+    "il se retourne",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym1-net.mp4",
+     "clarte": 1.15
+    }
+   ],
+   [
+    "silence+0.15",
+    138.25,
+    0.375,
+    0.15,
+    1.35,
+    0.4,
+    "il voit",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym1-net.mp4",
+     "clarte": 1.15
+    }
+   ],
+   [
+    "chute",
+    32.2,
+    0.5,
+    0.15,
+    1.1,
+    0.6,
+    "la chute : le bavard est là",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym1-net.mp4",
+     "clarte": 1.15
+    }
+   ],
+   [
+    "bruit",
+    107.0,
+    0.707,
+    0.4,
+    1.15,
+    0.6,
+    "le bavard range la vaisselle",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym1-net.mp4",
+     "clarte": 1.15
+    }
+   ],
+   [
+    "ça",
+    113.6,
+    0.797,
+    0.35,
+    1,
+    1,
+    "eux deux, à la vaisselle",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym1-net.mp4",
+     "clarte": 1.15
+    }
+   ],
+   [
+    "fausse",
+    57.4,
+    0.334,
+    0.3,
+    1.15,
+    0.8,
+    "côte à côte",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym2-net.mp4",
+     "clarte": 1.2
+    }
+   ],
+   [
+    "maintenant",
+    30.9,
+    0.5,
+    0.15,
+    1.05,
+    1,
+    "il explique",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym1-net.mp4",
+     "clarte": 1.15
+    }
+   ],
+   [
+    "et",
+    117.3,
+    0.531,
+    0.2,
+    1.7,
+    1,
+    "il essuie",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym1-net.mp4",
+     "clarte": 1.15
+    }
+   ],
+   [
+    "fin",
+    129.2,
+    1,
+    0.1,
+    1.6,
+    0.5,
+    "lui, résigné",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym1-net.mp4",
+     "clarte": 1.15
+    }
+   ]
+  ]
+ },
+ "course": {
+  "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/marathon-net.mp4",
+  "origine": "United News, 1946 (marathon de Boston, gouvernement américain) et Heritage of Splendor, 1963",
+  "plans": [
+   [
+    0,
+    5.3,
+    0.5,
+    0.5,
+    1,
+    1,
+    "le départ",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/marathon-net.mp4"
+    }
+   ],
+   [
+    "mon",
+    11.9,
+    0.747,
+    0.5,
+    1,
+    1,
+    "le peloton de dos",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/marathon-net.mp4"
+    }
+   ],
+   [
+    "derrière",
+    19.4,
+    0.168,
+    0.4,
+    1.3,
+    1,
+    "lui, seul",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/marathon-net.mp4"
+    }
+   ],
+   [
+    "un",
+    23.5,
+    0.691,
+    0.4,
+    1.25,
+    1,
+    "la foule",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/marathon-net.mp4"
+    }
+   ],
+   [
+    "allez",
+    20.9,
+    0.5,
+    0.35,
+    1.4,
+    0.9,
+    "lui, il tient",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/marathon-net.mp4"
+    }
+   ],
+   [
+    "pendant",
+    31.4,
+    0.326,
+    0.6,
+    1.4,
+    1,
+    "ça dure",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/marathon-net.mp4"
+    }
+   ],
+   [
+    "à",
+    38.1,
+    0.5,
+    0.4,
+    1,
+    1,
+    "l'arrivée",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/marathon-net.mp4"
+    }
+   ],
+   [
+    "retourne",
+    14.8,
+    0.391,
+    0.4,
+    1.1,
+    1,
+    "il se retourne",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/marathon-net.mp4"
+    }
+   ],
+   [
+    "silence+0.15",
+    22.0,
+    0.284,
+    0.3,
+    1.7,
+    0.4,
+    "lui",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/marathon-net.mp4"
+    }
+   ],
+   [
+    "chute",
+    19.5,
+    0.596,
+    0.2,
+    1.25,
+    0.8,
+    "la chute : il ramasse",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/nettoyage-net.mp4",
+     "clarte": 1.1
+    }
+   ],
+   [
+    "bruit",
+    23.2,
+    0.718,
+    0.1,
+    1.1,
+    0.6,
+    "son visage, fatigué",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/nettoyage-net.mp4",
+     "clarte": 1.1
+    }
+   ],
+   [
+    "ça",
+    6.2,
+    0.592,
+    0.5,
+    1.3,
+    1,
+    "la course",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/marathon-net.mp4"
+    }
+   ],
+   [
+    "quiproquo",
+    22.0,
+    0.811,
+    0.1,
+    1.15,
+    0.5,
+    "la foule",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/nettoyage-net.mp4",
+     "clarte": 1.1
+    }
+   ],
+   [
+    "moi#2",
+    20.5,
+    0.251,
+    0.35,
+    1.5,
+    0.9,
+    "lui",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/marathon-net.mp4"
+    }
+   ],
+   [
+    "lui",
+    26.2,
+    0.391,
+    0.6,
+    1.1,
+    1,
+    "le camion attend",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/nettoyage-net.mp4",
+     "clarte": 1.1
+    }
+   ],
+   [
+    "fin",
+    24.6,
+    0.5,
+    0.1,
+    1.15,
+    0.5,
+    "il ramasse encore",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/nettoyage-net.mp4",
+     "clarte": 1.1
+    }
+   ]
+  ]
+ },
+ "wifi": {
+  "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din0-net.mp4",
+  "origine": "Dinner Party, Simmel-Meservey, 1945, archive.org/details/DinnerPa1945",
+  "plans": [
+   [
+    0,
+    14.6,
+    0.795,
+    0.03,
+    1.3,
+    1,
+    "la voisine a mis la table",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din0-net.mp4",
+     "clarte": 1.3
+    }
+   ],
+   [
+    "m'invite",
+    25.3,
+    0,
+    0.2,
+    1.2,
+    0.9,
+    "la voisine",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din0-net.mp4",
+     "clarte": 1.3
+    }
+   ],
+   [
+    "ça",
+    118.8,
+    0.987,
+    0.2,
+    1.4,
+    1,
+    "lui, tout sourire",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din2-net.mp4",
+     "clarte": 1.35
+    }
+   ],
+   [
+    "sur",
+    120.2,
+    0.962,
+    0.12,
+    1.7,
+    1,
+    "il regarde ailleurs",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din2-net.mp4",
+     "clarte": 1.35
+    }
+   ],
+   [
+    "elle",
+    23.9,
+    0.003,
+    0.2,
+    1.25,
+    0.9,
+    "elle ne sait rien",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din0-net.mp4",
+     "clarte": 1.3
+    }
+   ],
+   [
+    "elle#2",
+    28.1,
+    0.035,
+    0.15,
+    1.35,
+    1,
+    "adorable",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din0-net.mp4",
+     "clarte": 1.3
+    }
+   ],
+   [
+    "elle#3",
+    40.2,
+    0.5,
+    0.5,
+    1,
+    1,
+    "elle ressert",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din2-net.mp4",
+     "clarte": 1.35
+    }
+   ],
+   [
+    "fois",
+    55.8,
+    0.604,
+    0.2,
+    1.15,
+    1,
+    "il mange",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din2-net.mp4",
+     "clarte": 1.35
+    }
+   ],
+   [
+    "arrive",
+    153.0,
+    0.616,
+    0.6,
+    1.05,
+    1,
+    "le gâteau",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din2-net.mp4",
+     "clarte": 1.35
+    }
+   ],
+   [
+    "silence+0.15",
+    149.5,
+    0.309,
+    0.2,
+    1.25,
+    0.4,
+    "elle le regarde",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din2-net.mp4",
+     "clarte": 1.35
+    }
+   ],
+   [
+    "chute",
+    147.4,
+    0.545,
+    0.08,
+    1.8,
+    0.7,
+    "la chute : elle parle",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din2-net.mp4",
+     "clarte": 1.35
+    }
+   ],
+   [
+    "bruit",
+    52.3,
+    0.634,
+    0.15,
+    1.25,
+    0.45,
+    "lui, figé",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din2-net.mp4",
+     "clarte": 1.35
+    }
+   ],
+   [
+    "ça#2",
+    122.6,
+    0.5,
+    0.4,
+    1.1,
+    1,
+    "toute la table",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din2-net.mp4",
+     "clarte": 1.35
+    }
+   ],
+   [
+    "sousentendu",
+    298.8,
+    0.355,
+    0.2,
+    1.15,
+    0.7,
+    "la serviette sur la bouche",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din2-net.mp4",
+     "clarte": 1.35
+    }
+   ],
+   [
+    "depuis",
+    281.2,
+    0.538,
+    0.2,
+    1.25,
+    0.7,
+    "il baisse les yeux",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din2-net.mp4",
+     "clarte": 1.35
+    }
+   ],
+   [
+    "fin",
+    287.4,
+    0.532,
+    0.1,
+    1.6,
+    0.5,
+    "il ne regarde plus rien",
+    {
+     "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din2-net.mp4",
+     "clarte": 1.35
+    }
+   ]
   ]
  }
 }

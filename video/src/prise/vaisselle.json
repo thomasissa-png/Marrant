@@ -1,0 +1,334 @@
+{
+ "id": "vaisselle",
+ "blocs": [
+  {
+   "texte": "Samedi, en soirée,",
+   "debut": 0
+  },
+  {
+   "texte": "un type m'explique sa crypto",
+   "debut": 1.06
+  },
+  {
+   "texte": "depuis quarante minutes.",
+   "debut": 2.82
+  },
+  {
+   "texte": "Pour lui échapper, je dis :",
+   "debut": 4.52
+  },
+  {
+   "texte": "« Bon, je vais faire la vaisselle. »",
+   "debut": 5.83
+  },
+  {
+   "texte": "Je ferme la porte de la cuisine.",
+   "debut": 7.64
+  },
+  {
+   "texte": "Je respire.",
+   "debut": 9.33
+  },
+  {
+   "texte": "Je me retourne.",
+   "debut": 10.22
+  },
+  {
+   "texte": "Il a pris un torchon.",
+   "debut": 11.96
+  }
+ ],
+ "finChute": 12.73,
+ "technique": 14.43,
+ "explication": 16.3,
+ "fin": 18.13,
+ "phrases": [
+  [
+   {
+    "mot": "Samedi,",
+    "debut": 0.0,
+    "fin": 0.44
+   },
+   {
+    "mot": "en",
+    "debut": 0.52,
+    "fin": 0.56
+   },
+   {
+    "mot": "soirée,",
+    "debut": 0.56,
+    "fin": 0.98
+   }
+  ],
+  [
+   {
+    "mot": "un",
+    "debut": 1.06,
+    "fin": 1.2
+   },
+   {
+    "mot": "type",
+    "debut": 1.2,
+    "fin": 1.36
+   },
+   {
+    "mot": "m'explique",
+    "debut": 1.36,
+    "fin": 1.9
+   },
+   {
+    "mot": "sa",
+    "debut": 1.9,
+    "fin": 2.48
+   },
+   {
+    "mot": "crypto",
+    "debut": 2.48,
+    "fin": 2.8
+   }
+  ],
+  [
+   {
+    "mot": "depuis",
+    "debut": 2.82,
+    "fin": 3.1
+   },
+   {
+    "mot": "quarante",
+    "debut": 3.1,
+    "fin": 3.5
+   },
+   {
+    "mot": "minutes.",
+    "debut": 3.5,
+    "fin": 3.98
+   }
+  ],
+  [
+   {
+    "mot": "Pour",
+    "debut": 4.52,
+    "fin": 4.62
+   },
+   {
+    "mot": "lui",
+    "debut": 4.62,
+    "fin": 4.8
+   },
+   {
+    "mot": "échapper,",
+    "debut": 4.8,
+    "fin": 5.24
+   },
+   {
+    "mot": "je",
+    "debut": 5.36,
+    "fin": 5.42
+   },
+   {
+    "mot": "dis :",
+    "debut": 5.44,
+    "fin": 5.6
+   }
+  ],
+  [
+   {
+    "mot": "« Bon,",
+    "debut": 5.86,
+    "fin": 6.1
+   },
+   {
+    "mot": "je",
+    "debut": 6.22,
+    "fin": 6.28
+   },
+   {
+    "mot": "vais",
+    "debut": 6.3,
+    "fin": 6.36
+   },
+   {
+    "mot": "faire",
+    "debut": 6.38,
+    "fin": 6.52
+   },
+   {
+    "mot": "la",
+    "debut": 6.52,
+    "fin": 6.62
+   },
+   {
+    "mot": "vaisselle. »",
+    "debut": 6.62,
+    "fin": 7.02
+   }
+  ],
+  [
+   {
+    "mot": "Je",
+    "debut": 7.64,
+    "fin": 7.72
+   },
+   {
+    "mot": "ferme",
+    "debut": 7.72,
+    "fin": 7.98
+   },
+   {
+    "mot": "la",
+    "debut": 7.98,
+    "fin": 8.1
+   },
+   {
+    "mot": "porte",
+    "debut": 8.1,
+    "fin": 8.24
+   },
+   {
+    "mot": "de",
+    "debut": 8.24,
+    "fin": 8.34
+   },
+   {
+    "mot": "la",
+    "debut": 8.34,
+    "fin": 8.44
+   },
+   {
+    "mot": "cuisine.",
+    "debut": 8.44,
+    "fin": 8.84
+   }
+  ],
+  [
+   {
+    "mot": "Je",
+    "debut": 9.33,
+    "fin": 9.42
+   },
+   {
+    "mot": "respire.",
+    "debut": 9.42,
+    "fin": 9.92
+   }
+  ],
+  [
+   {
+    "mot": "Je",
+    "debut": 10.22,
+    "fin": 10.32
+   },
+   {
+    "mot": "me",
+    "debut": 10.32,
+    "fin": 10.46
+   },
+   {
+    "mot": "retourne.",
+    "debut": 10.46,
+    "fin": 10.98
+   }
+  ],
+  [
+   {
+    "mot": "Il",
+    "debut": 11.96,
+    "fin": 12.02
+   },
+   {
+    "mot": "a",
+    "debut": 12.04,
+    "fin": 12.12
+   },
+   {
+    "mot": "pris",
+    "debut": 12.12,
+    "fin": 12.2
+   },
+   {
+    "mot": "un",
+    "debut": 12.2,
+    "fin": 12.34
+   },
+   {
+    "mot": "torchon.",
+    "debut": 12.34,
+    "fin": 12.66
+   }
+  ],
+  [
+   {
+    "mot": "Ça,",
+    "debut": 14.43,
+    "fin": 14.56
+   },
+   {
+    "mot": "c'est",
+    "debut": 14.62,
+    "fin": 14.74
+   },
+   {
+    "mot": "ce",
+    "debut": 14.74,
+    "fin": 14.8
+   },
+   {
+    "mot": "qu'on",
+    "debut": 14.82,
+    "fin": 14.92
+   },
+   {
+    "mot": "appelle",
+    "debut": 14.92,
+    "fin": 15.18
+   },
+   {
+    "mot": "la",
+    "debut": 15.18,
+    "fin": 15.34
+   },
+   {
+    "mot": "fausse",
+    "debut": 15.34,
+    "fin": 15.58
+   },
+   {
+    "mot": "sortie.",
+    "debut": 15.58,
+    "fin": 15.94
+   }
+  ],
+  [
+   {
+    "mot": "Maintenant,",
+    "debut": 16.48,
+    "fin": 16.74
+   },
+   {
+    "mot": "il",
+    "debut": 16.78,
+    "fin": 16.96
+   },
+   {
+    "mot": "explique",
+    "debut": 16.96,
+    "fin": 17.48
+   },
+   {
+    "mot": "et",
+    "debut": 17.48,
+    "fin": 17.62
+   },
+   {
+    "mot": "il",
+    "debut": 17.62,
+    "fin": 17.74
+   },
+   {
+    "mot": "essuie.",
+    "debut": 17.74,
+    "fin": 18.08
+   }
+  ]
+ ]
+}

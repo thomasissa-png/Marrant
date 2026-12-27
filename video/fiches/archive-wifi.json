@@ -1,0 +1,184 @@
+{
+ "id": "wifi",
+ "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din0-net.mp4",
+ "origine": "Dinner Party, Simmel-Meservey, 1945, archive.org/details/DinnerPa1945",
+ "duree": 17.68,
+ "plans": [
+  {
+   "a": 0,
+   "de": 14.6,
+   "x": 0.795,
+   "y": 0.03,
+   "zoom": 1.3,
+   "vitesse": 1,
+   "role": "la voisine a mis la table",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din0-net.mp4",
+   "clarte": 1.3
+  },
+  {
+   "a": 0.57,
+   "de": 25.3,
+   "x": 0,
+   "y": 0.2,
+   "zoom": 1.2,
+   "vitesse": 0.9,
+   "role": "la voisine",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din0-net.mp4",
+   "clarte": 1.3
+  },
+  {
+   "a": 1.97,
+   "de": 118.8,
+   "x": 0.987,
+   "y": 0.2,
+   "zoom": 1.4,
+   "vitesse": 1,
+   "role": "lui, tout sourire",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din2-net.mp4",
+   "clarte": 1.35
+  },
+  {
+   "a": 2.79,
+   "de": 120.2,
+   "x": 0.962,
+   "y": 0.12,
+   "zoom": 1.7,
+   "vitesse": 1,
+   "role": "il regarde ailleurs",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din2-net.mp4",
+   "clarte": 1.35
+  },
+  {
+   "a": 4.02,
+   "de": 23.9,
+   "x": 0.003,
+   "y": 0.2,
+   "zoom": 1.25,
+   "vitesse": 0.9,
+   "role": "elle ne sait rien",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din0-net.mp4",
+   "clarte": 1.3
+  },
+  {
+   "a": 4.98,
+   "de": 28.1,
+   "x": 0.035,
+   "y": 0.15,
+   "zoom": 1.35,
+   "vitesse": 1,
+   "role": "adorable",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din0-net.mp4",
+   "clarte": 1.3
+  },
+  {
+   "a": 5.83,
+   "de": 40.2,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1,
+   "vitesse": 1,
+   "role": "elle ressert",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din2-net.mp4",
+   "clarte": 1.35
+  },
+  {
+   "a": 6.43,
+   "de": 55.8,
+   "x": 0.604,
+   "y": 0.2,
+   "zoom": 1.15,
+   "vitesse": 1,
+   "role": "il mange",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din2-net.mp4",
+   "clarte": 1.35
+  },
+  {
+   "a": 7.18,
+   "de": 153.0,
+   "x": 0.616,
+   "y": 0.6,
+   "zoom": 1.05,
+   "vitesse": 1,
+   "role": "le gâteau",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din2-net.mp4",
+   "clarte": 1.35
+  },
+  {
+   "a": 8.04,
+   "de": 149.5,
+   "x": 0.309,
+   "y": 0.2,
+   "zoom": 1.25,
+   "vitesse": 0.4,
+   "role": "elle le regarde",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din2-net.mp4",
+   "clarte": 1.35
+  },
+  {
+   "a": 8.89,
+   "de": 147.4,
+   "x": 0.545,
+   "y": 0.08,
+   "zoom": 1.8,
+   "vitesse": 0.7,
+   "role": "la chute : elle parle",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din2-net.mp4",
+   "clarte": 1.35
+  },
+  {
+   "a": 11.45,
+   "de": 52.3,
+   "x": 0.634,
+   "y": 0.15,
+   "zoom": 1.25,
+   "vitesse": 0.45,
+   "role": "lui, figé",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din2-net.mp4",
+   "clarte": 1.35
+  },
+  {
+   "a": 13.11,
+   "de": 122.6,
+   "x": 0.5,
+   "y": 0.4,
+   "zoom": 1.1,
+   "vitesse": 1,
+   "role": "toute la table",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din2-net.mp4",
+   "clarte": 1.35
+  },
+  {
+   "a": 13.91,
+   "de": 298.8,
+   "x": 0.355,
+   "y": 0.2,
+   "zoom": 1.15,
+   "vitesse": 0.7,
+   "role": "la serviette sur la bouche",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din2-net.mp4",
+   "clarte": 1.35
+  },
+  {
+   "a": 15.06,
+   "de": 281.2,
+   "x": 0.538,
+   "y": 0.2,
+   "zoom": 1.25,
+   "vitesse": 0.7,
+   "role": "il baisse les yeux",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din2-net.mp4",
+   "clarte": 1.35
+  },
+  {
+   "a": 15.74,
+   "de": 287.4,
+   "x": 0.532,
+   "y": 0.1,
+   "zoom": 1.6,
+   "vitesse": 0.5,
+   "role": "il ne regarde plus rien",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/din2-net.mp4",
+   "clarte": 1.35
+  }
+ ]
+}

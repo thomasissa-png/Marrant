@@ -1,4 +1,4 @@
-# Textes proposés à Thomas le 27/12/2026 (rien n'est tourné tant qu'il n'a pas dit oui)
+# Textes proposés à Thomas le 27/12/2026 (accord donné le 27/12, tournés le jour même)
 
 Deux tours, six juges simulés, classements forcés sans note (`tour1/`, `tour2/`). Rang moyen au tour 2 sur 13 entre crochets. Limite : le contexte des juges contenait l'avis de Thomas sur ROBERT, DISCRÉTION, VISIO et APPART ; leur accord avec lui sur ces quatre-là ne prouve rien. Leur avis sur les vannes neuves est indépendant.
 

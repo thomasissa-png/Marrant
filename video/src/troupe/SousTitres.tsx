@@ -18,7 +18,8 @@ type Bloc = {mots: Mot[]; phrase: number; lignes: Mot[][]; taille: number};
 // 2 à 4 mots par écran, deux lignes au plus, jamais à cheval sur deux phrases ni sur une ponctuation, jamais un mot orphelin si on peut l'éviter.
 export const decouperBlocs = (phrases: Mot[][], etiquette: number, tailles: number[] = []): Bloc[] => {
   const blocs: Bloc[] = [];
-  // la chute et la dernière phrase (et celle qui précède le silence) restent longtemps à l'écran : leur dernier écran doit se comprendre seul, sans le son
+  // la chute et la dernière phrase (et celle qui précède le silence) restent longtemps à l'écran : leur dernier écran doit se comprendre seul, sans le son.
+  // Si l'explication compte deux phrases, la seconde attend d'être dite pour s'afficher (« J'ai eu douze. »).
   const entiere = (p: number) => (p >= etiquette - 2 && p < etiquette) || p === phrases.length - 1;
   phrases.forEach((ph, phrase) => {
     let segment: Mot[] = [];
@@ -26,7 +27,7 @@ export const decouperBlocs = (phrases: Mot[][], etiquette: number, tailles: numb
     const nom = phrase === etiquette ? ph.findIndex((m) => m.mot === 'appelle') : -1;
     ph.forEach((m, i) => {
       segment.push(m);
-      if ((/[,.:!?…»]$/.test(m.mot) && segment.length >= 2 && (!(tailles[3] && entiere(phrase)) || m.mot.endsWith(':'))) || i === ph.length - 1 || i === nom) {
+      if ((/[,.:!?…»]$/.test(m.mot) && segment.length >= 2 && (!(tailles[3] && entiere(phrase)) || m.mot.endsWith(':') || (phrase === phrases.length - 1 && /[.!?]$/.test(m.mot)))) || i === ph.length - 1 || i === nom) {
         if (nom >= 0 && i > nom) blocs.push({mots: segment, phrase, lignes: [segment], taille: Math.min(150, Math.floor(tailles[3] ? (LARGEUR - 40) / (largeurTexte(afficher(segment.map((x) => x.mot).join(' '))) + 0.4) : (LARGEUR - 90) / cote(segment.map((x) => x.mot).join(' '), 0.9)))});
         else (tailles[3] && entiere(phrase) ? parLaFin(segment, segment.map((x) => x.mot).join(' ').length <= 33 ? 33 : 31) : couper(segment)).forEach((mots) => blocs.push({mots, phrase, ...mettreEnLignes(mots, ...tailles)}));
         segment = [];

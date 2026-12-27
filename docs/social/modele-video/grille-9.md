@@ -1,3 +1,5 @@
+> **Remplacé le 27/12/2026 par [`../systeme-contenus.md`](../systeme-contenus.md).** En cas de désaccord, c'est le nouveau document qui gagne.
+
 # Grille vidéo : 9/10 ou on ne sort pas
 
 Même barre que nos lettres et nos vannes : **9/10 de moyenne, deux relectures à l'aveugle indépendantes, aucun critère sous 8**. Demande de Thomas le 27/12 : « itérer jusqu'à au moins 9 sur 10, dans nos critères d'habitude ».

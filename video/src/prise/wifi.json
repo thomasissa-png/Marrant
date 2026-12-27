@@ -1,0 +1,303 @@
+{
+ "id": "wifi",
+ "blocs": [
+  {
+   "texte": "Ma voisine m'invite à dîner.",
+   "debut": 0
+  },
+  {
+   "texte": "Ça fait deux ans",
+   "debut": 1.84
+  },
+  {
+   "texte": "que je suis sur son wifi.",
+   "debut": 2.34
+  },
+  {
+   "texte": "Elle le sait pas.",
+   "debut": 3.89
+  },
+  {
+   "texte": "Elle est adorable,",
+   "debut": 4.85
+  },
+  {
+   "texte": "elle me ressert deux fois.",
+   "debut": 5.7
+  },
+  {
+   "texte": "Arrive le dessert.",
+   "debut": 7.05
+  },
+  {
+   "texte": "Elle me dit : « Faudrait regarder moins de séries. »",
+   "debut": 8.76
+  }
+ ],
+ "finChute": 11.28,
+ "technique": 12.98,
+ "explication": 14.93,
+ "fin": 15.48,
+ "phrases": [
+  [
+   {
+    "mot": "Ma",
+    "debut": 0.0,
+    "fin": 0.1
+   },
+   {
+    "mot": "voisine",
+    "debut": 0.1,
+    "fin": 0.44
+   },
+   {
+    "mot": "m'invite",
+    "debut": 0.44,
+    "fin": 0.82
+   },
+   {
+    "mot": "à",
+    "debut": 0.82,
+    "fin": 1.18
+   },
+   {
+    "mot": "dîner.",
+    "debut": 1.18,
+    "fin": 1.48
+   }
+  ],
+  [
+   {
+    "mot": "Ça",
+    "debut": 1.84,
+    "fin": 1.9
+   },
+   {
+    "mot": "fait",
+    "debut": 1.92,
+    "fin": 2.04
+   },
+   {
+    "mot": "deux",
+    "debut": 2.04,
+    "fin": 2.2
+   },
+   {
+    "mot": "ans",
+    "debut": 2.2,
+    "fin": 2.34
+   }
+  ],
+  [
+   {
+    "mot": "que",
+    "debut": 2.34,
+    "fin": 2.48
+   },
+   {
+    "mot": "je",
+    "debut": 2.48,
+    "fin": 2.56
+   },
+   {
+    "mot": "suis",
+    "debut": 2.56,
+    "fin": 2.66
+   },
+   {
+    "mot": "sur",
+    "debut": 2.66,
+    "fin": 2.84
+   },
+   {
+    "mot": "son",
+    "debut": 2.84,
+    "fin": 2.98
+   },
+   {
+    "mot": "wifi.",
+    "debut": 2.98,
+    "fin": 3.3
+   }
+  ],
+  [
+   {
+    "mot": "Elle",
+    "debut": 3.89,
+    "fin": 3.96
+   },
+   {
+    "mot": "le",
+    "debut": 4.02,
+    "fin": 4.1
+   },
+   {
+    "mot": "sait",
+    "debut": 4.1,
+    "fin": 4.2
+   },
+   {
+    "mot": "pas.",
+    "debut": 4.2,
+    "fin": 4.36
+   }
+  ],
+  [
+   {
+    "mot": "Elle",
+    "debut": 4.85,
+    "fin": 4.92
+   },
+   {
+    "mot": "est",
+    "debut": 4.93,
+    "fin": 5.02
+   },
+   {
+    "mot": "adorable,",
+    "debut": 5.02,
+    "fin": 5.34
+   }
+  ],
+  [
+   {
+    "mot": "elle",
+    "debut": 5.7,
+    "fin": 5.78
+   },
+   {
+    "mot": "me",
+    "debut": 5.78,
+    "fin": 5.88
+   },
+   {
+    "mot": "ressert",
+    "debut": 5.88,
+    "fin": 6.2
+   },
+   {
+    "mot": "deux",
+    "debut": 6.2,
+    "fin": 6.3
+   },
+   {
+    "mot": "fois.",
+    "debut": 6.3,
+    "fin": 6.52
+   }
+  ],
+  [
+   {
+    "mot": "Arrive",
+    "debut": 7.05,
+    "fin": 7.3
+   },
+   {
+    "mot": "le",
+    "debut": 7.3,
+    "fin": 7.42
+   },
+   {
+    "mot": "dessert.",
+    "debut": 7.42,
+    "fin": 7.72
+   }
+  ],
+  [
+   {
+    "mot": "Elle",
+    "debut": 8.76,
+    "fin": 8.84
+   },
+   {
+    "mot": "me",
+    "debut": 8.84,
+    "fin": 8.98
+   },
+   {
+    "mot": "dit :",
+    "debut": 8.98,
+    "fin": 9.18
+   },
+   {
+    "mot": "« Faudrait",
+    "debut": 9.48,
+    "fin": 10.16
+   },
+   {
+    "mot": "regarder",
+    "debut": 10.16,
+    "fin": 10.6
+   },
+   {
+    "mot": "moins",
+    "debut": 10.6,
+    "fin": 10.86
+   },
+   {
+    "mot": "de",
+    "debut": 10.86,
+    "fin": 10.98
+   },
+   {
+    "mot": "séries. »",
+    "debut": 10.98,
+    "fin": 11.24
+   }
+  ],
+  [
+   {
+    "mot": "Ça,",
+    "debut": 12.98,
+    "fin": 13.1
+   },
+   {
+    "mot": "c'est",
+    "debut": 13.2,
+    "fin": 13.28
+   },
+   {
+    "mot": "ce",
+    "debut": 13.28,
+    "fin": 13.3
+   },
+   {
+    "mot": "qu'on",
+    "debut": 13.36,
+    "fin": 13.4
+   },
+   {
+    "mot": "appelle",
+    "debut": 13.44,
+    "fin": 13.62
+   },
+   {
+    "mot": "le",
+    "debut": 13.62,
+    "fin": 13.78
+   },
+   {
+    "mot": "sous-entendu.",
+    "debut": 13.78,
+    "fin": 14.5
+   }
+  ],
+  [
+   {
+    "mot": "Depuis,",
+    "debut": 14.93,
+    "fin": 15.16
+   },
+   {
+    "mot": "je",
+    "debut": 15.24,
+    "fin": 15.28
+   },
+   {
+    "mot": "lis.",
+    "debut": 15.32,
+    "fin": 15.42
+   }
+  ]
+ ]
+}

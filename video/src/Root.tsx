@@ -15,6 +15,10 @@ import priseVisio from './prise/visio.json';
 import priseAppart from './prise/appart.json';
 import priseDiscretion from './prise/discretion.json';
 import priseRobert from './prise/robert.json';
+import priseNote from './prise/note.json';
+import priseVaisselle from './prise/vaisselle.json';
+import priseCourse from './prise/course.json';
+import priseWifi from './prise/wifi.json';
 import {DUREE_SCENE, Scene} from './scene/Scene';
 
 // Lot S02 (1er au 7 janvier) : [nom, prise, bruit de la situation]. Le zoom lent couvre le silence d'avant la chute.
@@ -24,6 +28,10 @@ const LOT: [string, unknown, string][] = [
   ['Appart', priseAppart, 'stylo'],
   ['Discretion', priseDiscretion, 'fontaine'],
   ['Robert', priseRobert, 'tampon'],
+  ['Note', priseNote, 'rature'],
+  ['Vaisselle', priseVaisselle, 'assiette'],
+  ['Course', priseCourse, 'plots'],
+  ['Wifi', priseWifi, 'couvert'],
 ];
 const pousse = (p: PriseTroupe): [number, number] => {
   const n = p.phrases.length;

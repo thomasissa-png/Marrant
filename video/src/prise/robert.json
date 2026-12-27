@@ -28,8 +28,8 @@
  ],
  "finChute": 10.18,
  "technique": 11.88,
- "explication": 14.7,
- "fin": 15.98,
+ "explication": 14.03,
+ "fin": 16.35,
  "phrases": [
   [
    {
@@ -158,18 +158,18 @@
    {
     "mot": "Robert.",
     "debut": 6.84,
-    "fin": 7.14
+    "fin": 7.12
    }
   ],
   [
    {
     "mot": "Robert",
     "debut": 8.22,
-    "fin": 8.74
+    "fin": 8.82
    },
    {
     "mot": "commence",
-    "debut": 8.74,
+    "debut": 8.82,
     "fin": 9.26
    },
    {
@@ -180,71 +180,96 @@
    {
     "mot": "septembre.",
     "debut": 9.56,
-    "fin": 10.2
+    "fin": 10.22
    }
   ],
   [
    {
     "mot": "Ça,",
     "debut": 11.88,
-    "fin": 12.0
+    "fin": 12.02
    },
    {
     "mot": "c'est",
-    "debut": 12.1,
-    "fin": 12.2
+    "debut": 12.14,
+    "fin": 12.22
    },
    {
     "mot": "ce",
-    "debut": 12.2,
-    "fin": 12.32
+    "debut": 12.22,
+    "fin": 12.3
    },
    {
     "mot": "qu'on",
-    "debut": 12.32,
-    "fin": 12.48
+    "debut": 12.3,
+    "fin": 12.42
    },
    {
     "mot": "appelle",
-    "debut": 12.48,
+    "debut": 12.42,
     "fin": 12.68
    },
    {
     "mot": "l'ironie",
     "debut": 12.68,
-    "fin": 13.12
+    "fin": 13.08
    },
    {
     "mot": "de",
-    "debut": 13.12,
-    "fin": 13.26
+    "debut": 13.08,
+    "fin": 13.16
    },
    {
     "mot": "situation.",
-    "debut": 13.26,
-    "fin": 14.06
+    "debut": 13.16,
+    "fin": 13.56
    }
   ],
   [
    {
+    "mot": "Robert",
+    "debut": 14.03,
+    "fin": 14.28
+   },
+   {
+    "mot": "a",
+    "debut": 14.28,
+    "fin": 14.4
+   },
+   {
+    "mot": "le",
+    "debut": 14.4,
+    "fin": 14.5
+   },
+   {
+    "mot": "poste.",
+    "debut": 14.5,
+    "fin": 14.9
+   },
+   {
     "mot": "Moi,",
-    "debut": 14.7,
-    "fin": 14.84
+    "debut": 15.0,
+    "fin": 15.22
    },
    {
-    "mot": "je",
-    "debut": 14.96,
-    "fin": 15.3
-   },
-   {
-    "mot": "cherche",
+    "mot": "j'ai",
     "debut": 15.3,
-    "fin": 15.58
+    "fin": 15.48
    },
    {
-    "mot": "encore.",
-    "debut": 15.58,
-    "fin": 15.88
+    "mot": "rendu",
+    "debut": 15.48,
+    "fin": 15.8
+   },
+   {
+    "mot": "le",
+    "debut": 15.8,
+    "fin": 15.9
+   },
+   {
+    "mot": "costume.",
+    "debut": 15.9,
+    "fin": 16.22
    }
   ]
  ]

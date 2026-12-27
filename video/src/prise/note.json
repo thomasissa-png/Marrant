@@ -1,0 +1,289 @@
+{
+ "id": "note",
+ "blocs": [
+  {
+   "texte": "Au boulot,",
+   "debut": 0
+  },
+  {
+   "texte": "on peut noter notre manager.",
+   "debut": 0.53
+  },
+  {
+   "texte": "C'est anonyme.",
+   "debut": 2.29
+  },
+  {
+   "texte": "Du coup, je me lâche :",
+   "debut": 3.34
+  },
+  {
+   "texte": "trois paragraphes.",
+   "debut": 4.68
+  },
+  {
+   "texte": "Le lendemain,",
+   "debut": 5.65
+  },
+  {
+   "texte": "elle pose mon texte",
+   "debut": 6.23
+  },
+  {
+   "texte": "sur mon bureau.",
+   "debut": 7.05
+  },
+  {
+   "texte": "Elle a corrigé les fautes.",
+   "debut": 8.85
+  }
+ ],
+ "finChute": 9.89,
+ "technique": 11.59,
+ "explication": 13.61,
+ "fin": 15.57,
+ "phrases": [
+  [
+   {
+    "mot": "Au",
+    "debut": 0.0,
+    "fin": 0.12
+   },
+   {
+    "mot": "boulot,",
+    "debut": 0.12,
+    "fin": 0.42
+   }
+  ],
+  [
+   {
+    "mot": "on",
+    "debut": 0.53,
+    "fin": 0.58
+   },
+   {
+    "mot": "peut",
+    "debut": 0.61,
+    "fin": 0.7
+   },
+   {
+    "mot": "noter",
+    "debut": 0.7,
+    "fin": 0.98
+   },
+   {
+    "mot": "notre",
+    "debut": 0.98,
+    "fin": 1.2
+   },
+   {
+    "mot": "manager.",
+    "debut": 1.2,
+    "fin": 1.64
+   }
+  ],
+  [
+   {
+    "mot": "C'est",
+    "debut": 2.29,
+    "fin": 2.42
+   },
+   {
+    "mot": "anonyme.",
+    "debut": 2.42,
+    "fin": 2.9
+   }
+  ],
+  [
+   {
+    "mot": "Du",
+    "debut": 3.34,
+    "fin": 3.38
+   },
+   {
+    "mot": "coup,",
+    "debut": 3.42,
+    "fin": 3.48
+   },
+   {
+    "mot": "je",
+    "debut": 3.52,
+    "fin": 3.58
+   },
+   {
+    "mot": "me",
+    "debut": 3.6,
+    "fin": 3.74
+   },
+   {
+    "mot": "lâche :",
+    "debut": 3.74,
+    "fin": 4.08
+   }
+  ],
+  [
+   {
+    "mot": "trois",
+    "debut": 4.68,
+    "fin": 4.76
+   },
+   {
+    "mot": "paragraphes.",
+    "debut": 4.76,
+    "fin": 5.36
+   }
+  ],
+  [
+   {
+    "mot": "Le",
+    "debut": 5.65,
+    "fin": 5.74
+   },
+   {
+    "mot": "lendemain,",
+    "debut": 5.74,
+    "fin": 6.16
+   }
+  ],
+  [
+   {
+    "mot": "elle",
+    "debut": 6.23,
+    "fin": 6.3
+   },
+   {
+    "mot": "pose",
+    "debut": 6.31,
+    "fin": 6.56
+   },
+   {
+    "mot": "mon",
+    "debut": 6.56,
+    "fin": 6.7
+   },
+   {
+    "mot": "texte",
+    "debut": 6.7,
+    "fin": 7.04
+   }
+  ],
+  [
+   {
+    "mot": "sur",
+    "debut": 7.05,
+    "fin": 7.2
+   },
+   {
+    "mot": "mon",
+    "debut": 7.2,
+    "fin": 7.36
+   },
+   {
+    "mot": "bureau.",
+    "debut": 7.36,
+    "fin": 7.7
+   }
+  ],
+  [
+   {
+    "mot": "Elle",
+    "debut": 8.85,
+    "fin": 8.98
+   },
+   {
+    "mot": "a",
+    "debut": 8.98,
+    "fin": 9.08
+   },
+   {
+    "mot": "corrigé",
+    "debut": 9.08,
+    "fin": 9.44
+   },
+   {
+    "mot": "les",
+    "debut": 9.44,
+    "fin": 9.56
+   },
+   {
+    "mot": "fautes.",
+    "debut": 9.56,
+    "fin": 9.86
+   }
+  ],
+  [
+   {
+    "mot": "Ça,",
+    "debut": 11.59,
+    "fin": 11.72
+   },
+   {
+    "mot": "c'est",
+    "debut": 11.8,
+    "fin": 11.84
+   },
+   {
+    "mot": "ce",
+    "debut": 11.88,
+    "fin": 11.9
+   },
+   {
+    "mot": "qu'on",
+    "debut": 11.96,
+    "fin": 12.0
+   },
+   {
+    "mot": "appelle",
+    "debut": 12.04,
+    "fin": 12.24
+   },
+   {
+    "mot": "l'arroseur",
+    "debut": 12.24,
+    "fin": 12.74
+   },
+   {
+    "mot": "arrosé.",
+    "debut": 12.74,
+    "fin": 13.1
+   }
+  ],
+  [
+   {
+    "mot": "Je",
+    "debut": 13.61,
+    "fin": 13.7
+   },
+   {
+    "mot": "devais",
+    "debut": 13.7,
+    "fin": 13.88
+   },
+   {
+    "mot": "la",
+    "debut": 13.88,
+    "fin": 13.98
+   },
+   {
+    "mot": "noter.",
+    "debut": 13.98,
+    "fin": 14.3
+   },
+   {
+    "mot": "J'ai",
+    "debut": 14.58,
+    "fin": 15.02
+   },
+   {
+    "mot": "eu",
+    "debut": 15.02,
+    "fin": 15.12
+   },
+   {
+    "mot": "douze.",
+    "debut": 15.12,
+    "fin": 15.46
+   }
+  ]
+ ]
+}

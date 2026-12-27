@@ -1,0 +1,173 @@
+{
+ "id": "course",
+ "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/marathon-net.mp4",
+ "origine": "United News, 1946 (marathon de Boston, gouvernement américain) et Heritage of Splendor, 1963",
+ "duree": 18.71,
+ "plans": [
+  {
+   "a": 0,
+   "de": 5.3,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1,
+   "vitesse": 1,
+   "role": "le départ",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/marathon-net.mp4"
+  },
+  {
+   "a": 1.03,
+   "de": 11.9,
+   "x": 0.747,
+   "y": 0.5,
+   "zoom": 1,
+   "vitesse": 1,
+   "role": "le peloton de dos",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/marathon-net.mp4"
+  },
+  {
+   "a": 2.95,
+   "de": 19.4,
+   "x": 0.168,
+   "y": 0.4,
+   "zoom": 1.3,
+   "vitesse": 1,
+   "role": "lui, seul",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/marathon-net.mp4"
+  },
+  {
+   "a": 3.53,
+   "de": 23.5,
+   "x": 0.691,
+   "y": 0.4,
+   "zoom": 1.25,
+   "vitesse": 1,
+   "role": "la foule",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/marathon-net.mp4"
+  },
+  {
+   "a": 4.47,
+   "de": 20.9,
+   "x": 0.5,
+   "y": 0.35,
+   "zoom": 1.4,
+   "vitesse": 0.9,
+   "role": "lui, il tient",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/marathon-net.mp4"
+  },
+  {
+   "a": 6.11,
+   "de": 31.4,
+   "x": 0.326,
+   "y": 0.6,
+   "zoom": 1.4,
+   "vitesse": 1,
+   "role": "ça dure",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/marathon-net.mp4"
+  },
+  {
+   "a": 7.69,
+   "de": 38.1,
+   "x": 0.5,
+   "y": 0.4,
+   "zoom": 1,
+   "vitesse": 1,
+   "role": "l'arrivée",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/marathon-net.mp4"
+  },
+  {
+   "a": 8.95,
+   "de": 14.8,
+   "x": 0.391,
+   "y": 0.4,
+   "zoom": 1.1,
+   "vitesse": 1,
+   "role": "il se retourne",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/marathon-net.mp4"
+  },
+  {
+   "a": 10.1,
+   "de": 22.0,
+   "x": 0.284,
+   "y": 0.3,
+   "zoom": 1.7,
+   "vitesse": 0.4,
+   "role": "lui",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/marathon-net.mp4"
+  },
+  {
+   "a": 10.95,
+   "de": 19.5,
+   "x": 0.596,
+   "y": 0.2,
+   "zoom": 1.25,
+   "vitesse": 0.8,
+   "role": "la chute : il ramasse",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/nettoyage-net.mp4",
+   "clarte": 1.1
+  },
+  {
+   "a": 11.88,
+   "de": 23.2,
+   "x": 0.718,
+   "y": 0.1,
+   "zoom": 1.1,
+   "vitesse": 0.6,
+   "role": "son visage, fatigué",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/nettoyage-net.mp4",
+   "clarte": 1.1
+  },
+  {
+   "a": 13.54,
+   "de": 6.2,
+   "x": 0.592,
+   "y": 0.5,
+   "zoom": 1.3,
+   "vitesse": 1,
+   "role": "la course",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/marathon-net.mp4"
+  },
+  {
+   "a": 14.35,
+   "de": 22.0,
+   "x": 0.811,
+   "y": 0.1,
+   "zoom": 1.15,
+   "vitesse": 0.5,
+   "role": "la foule",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/nettoyage-net.mp4",
+   "clarte": 1.1
+  },
+  {
+   "a": 15.1,
+   "de": 20.5,
+   "x": 0.251,
+   "y": 0.35,
+   "zoom": 1.5,
+   "vitesse": 0.9,
+   "role": "lui",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/marathon-net.mp4"
+  },
+  {
+   "a": 15.83,
+   "de": 26.2,
+   "x": 0.391,
+   "y": 0.6,
+   "zoom": 1.1,
+   "vitesse": 1,
+   "role": "le camion attend",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/nettoyage-net.mp4",
+   "clarte": 1.1
+  },
+  {
+   "a": 16.74,
+   "de": 24.6,
+   "x": 0.5,
+   "y": 0.1,
+   "zoom": 1.15,
+   "vitesse": 0.5,
+   "role": "il ramasse encore",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/nettoyage-net.mp4",
+   "clarte": 1.1
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "id": "vaisselle",
+ "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym2-net.mp4",
+ "origine": "Young Man's Fancy, Jam Handy, 1952, archive.org/details/YoungMan1952 et YoungMan1952_2",
+ "duree": 20.33,
+ "plans": [
+  {
+   "a": 0,
+   "de": 15.9,
+   "x": 1,
+   "y": 0.4,
+   "zoom": 1.15,
+   "vitesse": 1,
+   "role": "le bavard et lui, sur le canapé",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym2-net.mp4",
+   "clarte": 1.2
+  },
+  {
+   "a": 1.19,
+   "de": 10.4,
+   "x": 1,
+   "y": 0.3,
+   "zoom": 1.7,
+   "vitesse": 1,
+   "role": "le bavard",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym2-net.mp4",
+   "clarte": 1.2
+  },
+  {
+   "a": 2.03,
+   "de": 16.5,
+   "x": 1,
+   "y": 0.3,
+   "zoom": 1.5,
+   "vitesse": 1,
+   "role": "le bavard explique avec les mains",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym2-net.mp4",
+   "clarte": 1.2
+  },
+  {
+   "a": 2.95,
+   "de": 14.0,
+   "x": 0.082,
+   "y": 0.25,
+   "zoom": 1.8,
+   "vitesse": 0.8,
+   "role": "lui, le nez dans son papier",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym2-net.mp4",
+   "clarte": 1.2
+  },
+  {
+   "a": 4.65,
+   "de": 8.5,
+   "x": 0.082,
+   "y": 0.25,
+   "zoom": 1.8,
+   "vitesse": 1,
+   "role": "il lève la tête",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym2-net.mp4",
+   "clarte": 1.2
+  },
+  {
+   "a": 5.99,
+   "de": 139.1,
+   "x": 0.384,
+   "y": 0.2,
+   "zoom": 1.05,
+   "vitesse": 0.9,
+   "role": "il annonce la vaisselle",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym1-net.mp4",
+   "clarte": 1.15
+  },
+  {
+   "a": 7.77,
+   "de": 4.02,
+   "x": 0.08,
+   "y": 0.5,
+   "zoom": 1,
+   "vitesse": 0.5,
+   "role": "la porte de la cuisine",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym1-net.mp4",
+   "clarte": 1.15
+  },
+  {
+   "a": 9.46,
+   "de": 128.1,
+   "x": 1,
+   "y": 0.15,
+   "zoom": 1.4,
+   "vitesse": 0.8,
+   "role": "il souffle",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym1-net.mp4",
+   "clarte": 1.15
+  },
+  {
+   "a": 10.35,
+   "de": 152.6,
+   "x": 0.822,
+   "y": 0.03,
+   "zoom": 1.35,
+   "vitesse": 0.9,
+   "role": "il se retourne",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym1-net.mp4",
+   "clarte": 1.15
+  },
+  {
+   "a": 11.3,
+   "de": 138.25,
+   "x": 0.375,
+   "y": 0.15,
+   "zoom": 1.35,
+   "vitesse": 0.4,
+   "role": "il voit",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym1-net.mp4",
+   "clarte": 1.15
+  },
+  {
+   "a": 12.09,
+   "de": 32.2,
+   "x": 0.5,
+   "y": 0.15,
+   "zoom": 1.1,
+   "vitesse": 0.6,
+   "role": "la chute : le bavard est là",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym1-net.mp4",
+   "clarte": 1.15
+  },
+  {
+   "a": 12.9,
+   "de": 107.0,
+   "x": 0.707,
+   "y": 0.4,
+   "zoom": 1.15,
+   "vitesse": 0.6,
+   "role": "le bavard range la vaisselle",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym1-net.mp4",
+   "clarte": 1.15
+  },
+  {
+   "a": 14.56,
+   "de": 113.6,
+   "x": 0.797,
+   "y": 0.35,
+   "zoom": 1,
+   "vitesse": 1,
+   "role": "eux deux, à la vaisselle",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym1-net.mp4",
+   "clarte": 1.15
+  },
+  {
+   "a": 15.47,
+   "de": 57.4,
+   "x": 0.334,
+   "y": 0.3,
+   "zoom": 1.15,
+   "vitesse": 0.8,
+   "role": "côte à côte",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym2-net.mp4",
+   "clarte": 1.2
+  },
+  {
+   "a": 16.61,
+   "de": 30.9,
+   "x": 0.5,
+   "y": 0.15,
+   "zoom": 1.05,
+   "vitesse": 1,
+   "role": "il explique",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym1-net.mp4",
+   "clarte": 1.15
+  },
+  {
+   "a": 17.61,
+   "de": 117.3,
+   "x": 0.531,
+   "y": 0.2,
+   "zoom": 1.7,
+   "vitesse": 1,
+   "role": "il essuie",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym1-net.mp4",
+   "clarte": 1.15
+  },
+  {
+   "a": 18.4,
+   "de": 129.2,
+   "x": 1,
+   "y": 0.1,
+   "zoom": 1.6,
+   "vitesse": 0.5,
+   "role": "lui, résigné",
+   "source": "/tmp/claude-0/s/014903813742/scratchpad/arch3/ym1-net.mp4",
+   "clarte": 1.15
+  }
+ ]
+}

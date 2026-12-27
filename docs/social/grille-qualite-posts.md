@@ -1,3 +1,5 @@
+> **Remplacé le 27/12/2026 par [`systeme-contenus.md`](systeme-contenus.md).** En cas de désaccord, c'est le nouveau document qui gagne.
+
 # Grille de qualité des posts, version 1.2 (26/11/2026)
 
 **Principe (décisions de Thomas du 26/11/2026).** « non surtout pas d'auto promo. Je veux qu'on parte de l'existant et qu'on améliore progressivement. On est juste là pour partager [du fun : le message d'origine dit « des fans », faute de frappe corrigée] et quelques explications. Encore une fois, ne réinvente pas la roue. » Le juge final d'un post est son résultat réel (statistiques natives rapportées par Grok, comparées à la médiane de l'état initial), pas un test humain : « pas de vrais tests ou autres, juste on regarde si ça fonctionne et on fait ça intelligemment. »

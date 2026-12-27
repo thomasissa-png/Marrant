@@ -1,3 +1,5 @@
+> **Remplacé le 27/12/2026 par [`systeme-contenus.md`](systeme-contenus.md) pour la création et la validation (§ 3 à 5 et la partie Claude du § 6).** En cas de désaccord, c'est le nouveau document qui gagne.
+
 # Stratégie et playbook Deviens Marrant, pour Grok
 
 **Version 3.0 | 26/12/2026 (revue S52) | Ensemble 2 sur 3 de la mémoire commune Claude et Grok** (méthode `methode-revue-hebdo-claude-grok-v2.md` § 3)

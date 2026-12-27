@@ -1,0 +1,309 @@
+{
+ "id": "course",
+ "blocs": [
+  {
+   "texte": "Dimanche, je cours",
+   "debut": 0
+  },
+  {
+   "texte": "mon premier dix kilomètres.",
+   "debut": 0.9
+  },
+  {
+   "texte": "Derrière moi,",
+   "debut": 2.79
+  },
+  {
+   "texte": "un type m'encourage.",
+   "debut": 3.39
+  },
+  {
+   "texte": "« Allez, c'est bien, lâche rien ! »",
+   "debut": 4.33
+  },
+  {
+   "texte": "Pendant toute la course.",
+   "debut": 5.98
+  },
+  {
+   "texte": "À l'arrivée, je me retourne",
+   "debut": 7.56
+  },
+  {
+   "texte": "pour le remercier.",
+   "debut": 9.17
+  },
+  {
+   "texte": "Il ramassait les plots.",
+   "debut": 10.82
+  }
+ ],
+ "finChute": 11.71,
+ "technique": 13.41,
+ "explication": 14.97,
+ "fin": 16.51,
+ "phrases": [
+  [
+   {
+    "mot": "Dimanche,",
+    "debut": 0.0,
+    "fin": 0.48
+   },
+   {
+    "mot": "je",
+    "debut": 0.64,
+    "fin": 0.72
+   },
+   {
+    "mot": "cours",
+    "debut": 0.72,
+    "fin": 0.9
+   }
+  ],
+  [
+   {
+    "mot": "mon",
+    "debut": 0.9,
+    "fin": 1.08
+   },
+   {
+    "mot": "premier",
+    "debut": 1.08,
+    "fin": 1.42
+   },
+   {
+    "mot": "dix",
+    "debut": 1.42,
+    "fin": 1.56
+   },
+   {
+    "mot": "kilomètres.",
+    "debut": 1.56,
+    "fin": 2.16
+   }
+  ],
+  [
+   {
+    "mot": "Derrière",
+    "debut": 2.82,
+    "fin": 3.14
+   },
+   {
+    "mot": "moi,",
+    "debut": 3.14,
+    "fin": 3.34
+   }
+  ],
+  [
+   {
+    "mot": "un",
+    "debut": 3.4,
+    "fin": 3.5
+   },
+   {
+    "mot": "type",
+    "debut": 3.5,
+    "fin": 3.64
+   },
+   {
+    "mot": "m'encourage.",
+    "debut": 3.64,
+    "fin": 4.18
+   }
+  ],
+  [
+   {
+    "mot": "« Allez,",
+    "debut": 4.34,
+    "fin": 4.5
+   },
+   {
+    "mot": "c'est",
+    "debut": 4.64,
+    "fin": 4.78
+   },
+   {
+    "mot": "bien,",
+    "debut": 4.78,
+    "fin": 4.9
+   },
+   {
+    "mot": "lâche",
+    "debut": 4.98,
+    "fin": 5.24
+   },
+   {
+    "mot": "rien ! »",
+    "debut": 5.24,
+    "fin": 5.46
+   }
+  ],
+  [
+   {
+    "mot": "Pendant",
+    "debut": 5.98,
+    "fin": 6.2
+   },
+   {
+    "mot": "toute",
+    "debut": 6.2,
+    "fin": 6.42
+   },
+   {
+    "mot": "la",
+    "debut": 6.42,
+    "fin": 6.56
+   },
+   {
+    "mot": "course.",
+    "debut": 6.56,
+    "fin": 6.9
+   }
+  ],
+  [
+   {
+    "mot": "À",
+    "debut": 7.56,
+    "fin": 7.62
+   },
+   {
+    "mot": "l'arrivée,",
+    "debut": 7.64,
+    "fin": 8.02
+   },
+   {
+    "mot": "je",
+    "debut": 8.3,
+    "fin": 8.7
+   },
+   {
+    "mot": "me",
+    "debut": 8.7,
+    "fin": 8.82
+   },
+   {
+    "mot": "retourne",
+    "debut": 8.82,
+    "fin": 9.16
+   }
+  ],
+  [
+   {
+    "mot": "pour",
+    "debut": 9.17,
+    "fin": 9.28
+   },
+   {
+    "mot": "le",
+    "debut": 9.28,
+    "fin": 9.38
+   },
+   {
+    "mot": "remercier.",
+    "debut": 9.38,
+    "fin": 9.78
+   }
+  ],
+  [
+   {
+    "mot": "Il",
+    "debut": 10.82,
+    "fin": 11.0
+   },
+   {
+    "mot": "ramassait",
+    "debut": 11.0,
+    "fin": 11.32
+   },
+   {
+    "mot": "les",
+    "debut": 11.32,
+    "fin": 11.46
+   },
+   {
+    "mot": "plots.",
+    "debut": 11.46,
+    "fin": 11.62
+   }
+  ],
+  [
+   {
+    "mot": "Ça,",
+    "debut": 13.41,
+    "fin": 13.54
+   },
+   {
+    "mot": "c'est",
+    "debut": 13.62,
+    "fin": 13.66
+   },
+   {
+    "mot": "ce",
+    "debut": 13.7,
+    "fin": 13.72
+   },
+   {
+    "mot": "qu'on",
+    "debut": 13.78,
+    "fin": 13.82
+   },
+   {
+    "mot": "appelle",
+    "debut": 13.86,
+    "fin": 14.04
+   },
+   {
+    "mot": "le",
+    "debut": 14.04,
+    "fin": 14.22
+   },
+   {
+    "mot": "quiproquo.",
+    "debut": 14.22,
+    "fin": 14.82
+   }
+  ],
+  [
+   {
+    "mot": "Moi,",
+    "debut": 14.97,
+    "fin": 15.04
+   },
+   {
+    "mot": "j'avais",
+    "debut": 15.12,
+    "fin": 15.24
+   },
+   {
+    "mot": "un",
+    "debut": 15.24,
+    "fin": 15.42
+   },
+   {
+    "mot": "fan.",
+    "debut": 15.42,
+    "fin": 15.58
+   },
+   {
+    "mot": "Lui,",
+    "debut": 15.7,
+    "fin": 15.84
+   },
+   {
+    "mot": "il",
+    "debut": 15.84,
+    "fin": 15.94
+   },
+   {
+    "mot": "voulait",
+    "debut": 15.94,
+    "fin": 16.1
+   },
+   {
+    "mot": "rentrer.",
+    "debut": 16.1,
+    "fin": 16.42
+   }
+  ]
+ ]
+}
