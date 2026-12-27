@@ -1,9 +1,12 @@
 """Monte une vanne racontée : l'installation, un temps, la chute, un temps (le bruitage s'y pose), l'explication.
 
 Usage : preparer_prise.py <fiche.json>
-La fiche : id, installation {wav, mots, texte}, chute {wav, texte}, explication {wav}, pause, respiration (secondes).
+La fiche : id, installation {wav, mots, texte}, chute, explication {wav}, pause, respiration (secondes).
 - texte de l'installation : « | » sépare les sous-titres ; mots : [[mot, début, fin, ...], ...] (transcription horodatée).
 - pause : silence avant la chute. Il doit dépasser les autres silences, sinon la chute ne s'entend pas (Thomas, 26/12).
+- chute {prises, textes, silence} : deux petites phrases (« Ils ont cherché un moment. » / « Puis rien. », ou
+  « Là, tu sais ce qu'elle fait ? » / « Elle me lit… »), séparées par `silence` secondes, le plus long blanc de la vidéo
+  (Thomas, 27/12). Une seule phrase reste possible : une prise, un texte.
 - chute : une prise où la voix DESCEND et se pose. Si elle remonte, on attend une phrase de plus (Thomas, 27/12) ;
   à contrôler avec scripts/ton.py.
 - explication : « Ça, c'est ce qu'on appelle <la technique>. <L'explication>. » ; la coupe se fait sur son plus grand silence.
@@ -76,6 +79,20 @@ def parole(p):
     return y * 0.1 / np.sqrt(np.mean(y[np.abs(y) > 0.05 * np.abs(y).max()] ** 2)), a / 100
 
 
+def grand_blanc(x):
+    """Le plus long silence à l'intérieur d'une prise : (durée, instant où la voix reprend), en centièmes."""
+    e = niveaux(x)
+    muet, mieux, k = e < 0.05 * e.max(), (0, 0), 0
+    while k < len(e):
+        f = k
+        while f < len(e) and muet[f]:
+            f += 1
+        if 20 < k and f < len(e) - 10 and f - k > mieux[0]:
+            mieux = (f - k, f)
+        k = max(f, k + 1)
+    return mieux
+
+
 def sous_titres(x, retrait, mots, texte):
     W = [w for w in regrouper(json.load(open(mots))) if any(c.isalnum() for c in w[0])]
     groupes = [g.split() for g in texte.split('|')]
@@ -104,24 +121,21 @@ def sous_titres(x, retrait, mots, texte):
 if __name__ == '__main__':
     F = json.load(open(sys.argv[1]))
     inst, retrait = parole(F['installation']['wav'])
-    chute, _ = parole(F['chute']['wav'])
+    # une ou deux petites phrases ; entre les deux, le plus long blanc de la vidéo
+    phrases = [parole(p)[0] for p in F['chute']['prises']]
+    chute, reprise = phrases[0], 0
+    if len(phrases) == 2:
+        reprise = len(chute) / SR + F['chute']['silence']
+        chute = np.r_[chute, np.zeros(int(F['chute']['silence'] * SR)), phrases[1]]
     expl, _ = parole(F['explication']['wav'])
     blocs = sous_titres(inst, retrait, F['installation']['mots'], F['installation']['texte'])
     blanc = lambda s: np.zeros(int(s * SR))
     t_chute = len(inst) / SR + F['pause']
     fin_chute = t_chute + len(chute) / SR
     t_expl = fin_chute + F['respiration']
-    blocs.append({'texte': F['chute']['texte'], 'debut': round(t_chute + 0.03, 2)})
-    # la coupe entre le nom de la technique et sa phrase : le plus long silence de l'explication
-    e = niveaux(expl)
-    muet, mieux, k = e < 0.05 * e.max(), (0, 0), 0
-    while k < len(e):
-        f = k
-        while f < len(e) and muet[f]:
-            f += 1
-        if 20 < k and f < len(e) - 10 and f - k > mieux[0]:
-            mieux = (f - k, f)
-        k = max(f, k + 1)
+    for t, d in zip(F['chute']['textes'], (0.03, reprise + 0.03)):
+        blocs.append({'texte': t, 'debut': round(t_chute + d, 2)})
+    mieux = grand_blanc(expl)  # la coupe entre le nom de la technique et sa phrase
     # dans l'explication, le blanc reste court : le seul grand silence de la vidéo est celui d'avant la chute
     if mieux[0] > 50:
         trop, f = mieux[0] - 50, mieux[1]

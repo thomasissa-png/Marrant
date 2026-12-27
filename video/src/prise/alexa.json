@@ -14,12 +14,16 @@
    "debut": 3.17
   },
   {
+   "texte": "Là, tu sais ce qu'elle fait ?",
+   "debut": 4.88
+  },
+  {
    "texte": "Elle me lit mon historique de recherches.",
-   "debut": 5.33
+   "debut": 6.72
   }
  ],
- "finChute": 7.1,
- "technique": 8.8,
- "explication": 10.81,
- "fin": 12.27
+ "finChute": 8.49,
+ "technique": 10.19,
+ "explication": 12.2,
+ "fin": 13.66
 }

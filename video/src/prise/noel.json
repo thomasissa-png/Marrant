@@ -19,11 +19,15 @@
   },
   {
    "texte": "Ils ont cherché un moment.",
-   "debut": 7.04
+   "debut": 6.79
+  },
+  {
+   "texte": "Puis rien.",
+   "debut": 9.24
   }
  ],
- "finChute": 8.51,
- "technique": 10.21,
- "explication": 12.01,
- "fin": 13.57
+ "finChute": 9.97,
+ "technique": 11.67,
+ "explication": 13.47,
+ "fin": 15.03
 }
