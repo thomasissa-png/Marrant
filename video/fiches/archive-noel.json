@@ -1,60 +1,119 @@
 {
   "id": "noel",
-  "source": "/tmp/claude-0/s/014903813742/scratchpad/arch/date480.mp4",
+  "source": "/tmp/claude-0/s/014903813742/scratchpad/arch/date-net.mp4",
   "origine": "A Date With Your Family, 1950, archive.org/details/DateWith1950 (Prelinger, déclaré domaine public)",
   "duree": 17.2,
   "plans": [
     {
       "a": 0,
-      "de": 518.6,
-      "x": 0.5,
-      "role": "le père rit",
-      "zoom": 1.1,
-      "y": 0.95
+      "de": 440.98,
+      "x": 0.42,
+      "y": 0.3,
+      "zoom": 1.15,
+      "vitesse": 0.27,
+      "role": "le fils, la main sur le visage"
     },
     {
       "a": 0.72,
-      "de": 385.6,
-      "x": 0.2,
-      "y": 0.5,
-      "zoom": 1.35,
-      "role": "le repas, sur « le fromage et la bûche » (enfant hors cadre)"
+      "de": 315.6,
+      "x": 0.66,
+      "y": 0.35,
+      "zoom": 1.0,
+      "role": "le père sert, sur « entre le fromage »"
+    },
+    {
+      "a": 1.5,
+      "de": 318.6,
+      "x": 0.72,
+      "y": 0.8,
+      "zoom": 1.5,
+      "role": "les plats, serré, sur « et la bûche »"
     },
     {
       "a": 2.27,
-      "de": 392.5,
-      "x": 0.5,
-      "role": "le père, fier",
-      "zoom": 1.1,
-      "y": 0.95
+      "de": 267.9,
+      "x": 0.66,
+      "y": 0.08,
+      "zoom": 1.2,
+      "role": "les deux parents, « mes parents me disent »",
+      "vitesse": 0.75
+    },
+    {
+      "a": 3.12,
+      "de": 393.15,
+      "x": 0.45,
+      "y": 0.5,
+      "zoom": 1.2,
+      "role": "le père, « fiers de moi »"
     },
     {
       "a": 4.57,
       "de": 443.2,
       "x": 0.35,
-      "role": "le fils : genre quoi ?"
+      "role": "le fils"
     },
     {
-      "a": 6.97,
-      "de": 426.6,
+      "a": 5.5,
+      "de": 444.13,
+      "x": 0.35,
+      "y": 0.2,
+      "zoom": 1.3,
+      "role": "« genre quoi ? », serré"
+    },
+    {
+      "a": 6.79,
+      "de": 69.3,
+      "x": 0.47,
+      "y": 0.12,
+      "zoom": 1.9,
+      "role": "la mère cherche, sur « ils ont cherché »"
+    },
+    {
+      "a": 7.62,
+      "de": 427.25,
       "x": 0.5,
-      "role": "le père cherche, lève les yeux dans le silence",
+      "y": 0.95,
       "zoom": 1.1,
-      "y": 0.95
+      "role": "le père cherche, lève les yeux dans le silence"
     },
     {
       "a": 9.33,
-      "de": 446.15,
+      "de": 466.0,
+      "x": 0.42,
+      "y": 0.3,
+      "zoom": 1.25,
+      "role": "« puis rien » : bouche fermée, il regarde son assiette"
+    },
+    {
+      "a": 10.75,
+      "de": 422.3,
+      "x": 0.4,
+      "y": 0.3,
+      "zoom": 1.3,
+      "role": "le fils encaisse"
+    },
+    {
+      "a": 11.67,
+      "de": 427.7,
       "x": 0.5,
-      "role": "chute : il se remet à manger",
+      "y": 0.95,
       "zoom": 1.1,
-      "y": 0.95
+      "role": "« le timing » : on revoit la pause au moment où on la nomme"
     },
     {
       "a": 13.47,
-      "de": 421.45,
+      "de": 421.75,
       "x": 0.4,
-      "role": "le fils a compris"
+      "role": "le fils a compris",
+      "vitesse": 0.85
+    },
+    {
+      "a": 15.3,
+      "de": 425.45,
+      "x": 0.45,
+      "y": 0.6,
+      "zoom": 1.2,
+      "role": "dernier plan : le père cherche encore"
     }
   ]
 }

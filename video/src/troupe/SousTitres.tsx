@@ -18,15 +18,17 @@ type Bloc = {mots: Mot[]; phrase: number; lignes: Mot[][]; taille: number};
 // 2 à 4 mots par écran, deux lignes au plus, jamais à cheval sur deux phrases ni sur une ponctuation, jamais un mot orphelin si on peut l'éviter.
 export const decouperBlocs = (phrases: Mot[][], etiquette: number, tailles: number[] = []): Bloc[] => {
   const blocs: Bloc[] = [];
+  // la chute et la dernière phrase (et celle qui précède le silence) restent longtemps à l'écran : leur dernier écran doit se comprendre seul, sans le son
+  const entiere = (p: number) => (p >= etiquette - 2 && p < etiquette) || p === phrases.length - 1;
   phrases.forEach((ph, phrase) => {
     let segment: Mot[] = [];
     // « Ça, c'est ce qu'on appelle | le timing. » : le nom de la technique a son écran à lui
     const nom = phrase === etiquette ? ph.findIndex((m) => m.mot === 'appelle') : -1;
     ph.forEach((m, i) => {
       segment.push(m);
-      if ((/[,.:!?…»]$/.test(m.mot) && segment.length >= 2) || i === ph.length - 1 || i === nom) {
+      if ((/[,.:!?…»]$/.test(m.mot) && segment.length >= 2 && !(tailles[3] && entiere(phrase))) || i === ph.length - 1 || i === nom) {
         if (nom >= 0 && i > nom) blocs.push({mots: segment, phrase, lignes: [segment], taille: Math.min(150, Math.floor(tailles[3] ? (LARGEUR - 40) / (largeurTexte(afficher(segment.map((x) => x.mot).join(' '))) + 0.4) : (LARGEUR - 90) / cote(segment.map((x) => x.mot).join(' '), 0.9)))});
-        else couper(segment).forEach((mots) => blocs.push({mots, phrase, ...mettreEnLignes(mots, ...tailles)}));
+        else (tailles[3] && entiere(phrase) ? parLaFin(segment, 31) : couper(segment)).forEach((mots) => blocs.push({mots, phrase, ...mettreEnLignes(mots, ...tailles)}));
         segment = [];
       }
     });
@@ -34,21 +36,31 @@ export const decouperBlocs = (phrases: Mot[][], etiquette: number, tailles: numb
   return blocs;
 };
 
-const couper = (mots: Mot[]): Mot[][] => {
+// ces mots annoncent le suivant : un écran ne finit jamais dessus
+const LIAISON = /^(mon|ma|mes|ton|ta|tes|son|sa|ses|le|la|les|un|une|des|du|de|à|au|aux|et|ou|en|ce|cette|que|qui|je|tu|il|elle|on|me|te|se|ne|pour|dans|sur|avec|parce|entre)$/i;
+
+// `long` : la chute accepte un écran plus long, pour se lire d'un seul coup
+const couper = (mots: Mot[], max = 21, vise = 18, nb = 4): Mot[][] => {
   const n = mots.length;
   const cout: number[] = [0, ...Array(n).fill(Infinity)];
   const dep: number[] = Array(n + 1).fill(0);
   for (let j = 1; j <= n; j++)
-    for (let i = Math.max(0, j - 4); i < j; i++) {
+    for (let i = Math.max(0, j - nb); i < j; i++) {
       const long = mots.slice(i, j).map((x) => x.mot).join(' ').length;
-      if (long > 21 && j - i > 1) continue;
+      if (long > max && j - i > 1) continue;
       // un bloc court passe trop vite, un petit mot de liaison ne finit pas un écran
-      const c = cout[i] + (18 - long) ** 2 + (j - i === 1 ? 60 : 0) + (j < n && mots[j - 1].mot.length <= 2 ? 40 : 0) + 20;
+      const c = cout[i] + (vise - long) ** 2 + (j - i === 1 ? 60 : 0) + (j < n && LIAISON.test(mots[j - 1].mot) ? 150 : 0) + 20;
       if (c < cout[j]) [cout[j], dep[j]] = [c, i];
     }
   const sortie: Mot[][] = [];
   for (let j = n; j > 0; j = dep[j]) sortie.unshift(mots.slice(dep[j], j));
   return sortie;
+};
+
+const parLaFin = (mots: Mot[], max: number): Mot[][] => {
+  let i = mots.length - 1;
+  while (i > 0 && mots.slice(i - 1).map((x) => x.mot).join(' ').length <= max) i--;
+  return [...(i ? couper(mots.slice(0, i)) : []), mots.slice(i)];
 };
 
 const mettreEnLignes = (mots: Mot[], max1 = 168, max2 = 168, seuil = 128, exact = 0) => {
@@ -57,6 +69,7 @@ const mettreEnLignes = (mots: Mot[], max1 = 168, max2 = 168, seuil = 128, exact 
   for (let c = 0; c < mots.length; c++) {
     const lignes = c === 0 ? [mots] : [mots.slice(0, c), mots.slice(c)];
     const max = Math.max(...lignes.map((l) => large(l.map((x) => x.mot).join(' '))));
+    if (exact && c > 0 && mots[c - 1].mot === 'parce') continue; // « parce que » ne se coupe pas
     const taille = Math.min(c === 0 ? max1 : max2, Math.floor((LARGEUR - 20) / (max + 0.4)));
     if (c === 0 && taille >= seuil) return {taille, lignes}; // une seule ligne dès qu'elle reste géante : elle dégage les visages
     if (taille > mieux.taille || (taille === mieux.taille && max < mieux.max)) mieux = {taille, lignes, max}; // à taille égale, les lignes les mieux équilibrées
@@ -67,14 +80,14 @@ const mettreEnLignes = (mots: Mot[], max1 = 168, max2 = 168, seuil = 128, exact 
 export const SousTitres: React.FC<{phrases: Mot[][]; fps: number; decalage: number; haut?: number; etiquette: number; bas?: number}> = ({phrases, fps, decalage, haut = SUR.haut + 20, etiquette, bas}) => {
   const f = useCurrentFrame();
   const im = (s: number) => decalage + Math.round(s * fps);
-  const blocs = decouperBlocs(phrases, etiquette, bas ? [150, 134, 112, 1] : []); // calé par le bas : tout tient au-dessus de l'image
+  const blocs = decouperBlocs(phrases, etiquette, bas ? [140, 134, 128, 1] : []); // calé par le bas : tout tient au-dessus de l'image
   let i = 0;
   blocs.forEach((b, k) => {
     if (f >= im(b.mots[0].debut) - 1) i = k;
   });
   const b = blocs[i];
   const t0 = i === 0 ? -20 : im(b.mots[0].debut) - 1;
-  const pop = interpolate(f, [t0, t0 + 3, t0 + 7], [0.86, 1.04, 1], cl);
+  const pop = interpolate(f, [t0, t0 + 3, t0 + 7], [0.94, 1.02, 1], cl);
   const dernier = b.phrase === etiquette && i === blocs.map((x) => x.phrase).lastIndexOf(etiquette);
   return (
     <div style={{position: 'absolute', left: SUR.gauche, ...(bas ? {bottom: 1920 - bas} : {top: haut}), width: LARGEUR, textAlign: 'center', fontFamily: POLICE, fontWeight: 800, fontSize: b.taille, lineHeight: 1.02, letterSpacing: '-0.025em', transform: `scale(${pop})`, transformOrigin: bas ? '50% 100%' : '50% 40%'}}>

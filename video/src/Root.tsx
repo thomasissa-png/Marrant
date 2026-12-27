@@ -36,6 +36,6 @@ export const Root: React.FC = () => (
     <Composition id="Noel" component={Noel} durationInFrames={dureeHistoire(priseNoel as PriseTroupe)} defaultProps={{prise: priseNoel as PriseTroupe}} {...format} />
     <Composition id="Alexa" component={Alexa} durationInFrames={dureeHistoire(priseAlexa as PriseTroupe)} defaultProps={{prise: priseAlexa as PriseTroupe}} {...format} />
     <Composition id="ArchiveNoel" component={Archive} durationInFrames={dureeHistoire(priseNoel as PriseTroupe)} defaultProps={{prise: priseNoel as PriseTroupe, bruitage: 'horloge', pousse: [8.2, 9.16] as [number, number]}} {...format} />
-    <Composition id="ArchiveAlexa" component={Archive} durationInFrames={dureeHistoire(priseAlexa as PriseTroupe)} defaultProps={{prise: priseAlexa as PriseTroupe, bruitage: 'enceinte', pousse: [5.62, 8.6] as [number, number]}} {...format} />
+    <Composition id="ArchiveAlexa" component={Archive} durationInFrames={dureeHistoire(priseAlexa as PriseTroupe)} defaultProps={{prise: priseAlexa as PriseTroupe, bruitage: 'enceinte', pousse: [5.62, 6.7] as [number, number]}} {...format} />
   </>
 );

@@ -25,7 +25,7 @@
  "finChute": 8.49,
  "technique": 10.19,
  "explication": 12.2,
- "fin": 13.66,
+ "fin": 13.85,
  "phrases": [
   [
    {
@@ -226,29 +226,24 @@
   ],
   [
    {
-    "mot": "Une",
+    "mot": "La",
     "debut": 12.2,
-    "fin": 12.3
+    "fin": 12.36
    },
    {
-    "mot": "machine",
-    "debut": 12.3,
-    "fin": 12.68
+    "mot": "blague,",
+    "debut": 12.36,
+    "fin": 12.9
    },
    {
-    "mot": "rend",
-    "debut": 12.68,
-    "fin": 12.92
+    "mot": "c'est",
+    "debut": 13.04,
+    "fin": 13.58
    },
    {
-    "mot": "son",
-    "debut": 12.92,
-    "fin": 13.12
-   },
-   {
-    "mot": "verdict.",
-    "debut": 13.12,
-    "fin": 13.48
+    "mot": "moi.",
+    "debut": 13.58,
+    "fin": 13.78
    }
   ]
  ]

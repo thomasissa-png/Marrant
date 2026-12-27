@@ -9,9 +9,9 @@ const HAUT_FILM = 640;
 export const Archive: React.FC<{prise: PriseTroupe; bruitage: string; film?: string; pousse?: [number, number]}> = ({prise, bruitage, film = prise.id, pousse}) => {
   const f = useCurrentFrame();
   // poussée très lente pendant le silence : l'image reste vivante sans rien annoncer
-  const z = pousse && f < im(pousse[1]) ? interpolate(f, [im(pousse[0]), im(pousse[1])], [1, 1.08], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : 1;
+  const z = pousse && f < im(pousse[1]) ? interpolate(f, [im(pousse[0]), im(pousse[1])], [1, 1.1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : 1;
   return (
-    <Histoire prise={prise} bruitage={bruitage} hautSignature={196} basTexte={HAUT_FILM - 26}>
+    <Histoire prise={prise} bruitage={bruitage} hautSignature={204} basTexte={HAUT_FILM - 26} musique={`musique/${prise.id}`}>
       <AbsoluteFill style={{top: HAUT_FILM, height: 1920 - HAUT_FILM, overflow: 'hidden'}}>
         <OffthreadVideo src={staticFile(`film/${film}.mp4`)} muted style={{position: 'absolute', left: 0, top: 0, width: 1080, height: 1360, transform: `scale(${z})`, transformOrigin: '50% 35%'}} />
         <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 38%, rgba(13,13,13,0) 55%, rgba(13,13,13,0.35) 100%)'}} />

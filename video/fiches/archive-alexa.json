@@ -1,54 +1,103 @@
 {
   "id": "alexa",
-  "source": "/tmp/claude-0/s/014903813742/scratchpad/arch/robot.mp4",
+  "source": "/tmp/claude-0/s/014903813742/scratchpad/arch/robot-net.mp4",
   "origine": "Leave It to Roll-Oh, 1940, archive.org/details/LeaveItt1940 (Prelinger, déclaré domaine public)",
   "duree": 15.9,
   "plans": [
     {
       "a": 0,
-      "de": 174.1,
+      "de": 131.4,
       "x": 0.5,
-      "y": 0.1,
-      "zoom": 1.15,
-      "role": "la machine"
+      "y": 0.34,
+      "zoom": 1.7,
+      "role": "la machine, serrée dès la première image",
+      "clarte": 1.35
     },
     {
-      "a": 3.28,
-      "de": 31.55,
+      "a": 1.48,
+      "de": 31.5,
       "x": 0.72,
-      "role": "lui",
-      "clarte": 1.25
+      "clarte": 1.25,
+      "role": "lui, il demande la blague"
+    },
+    {
+      "a": 3.2,
+      "de": 29.35,
+      "x": 0.35,
+      "vitesse": 0.8,
+      "role": "elle, témoin, sur « parce que voilà »"
+    },
+    {
+      "a": 3.95,
+      "de": 32.22,
+      "x": 0.68,
+      "y": 0.04,
+      "zoom": 1.3,
+      "clarte": 1.25,
+      "role": "« c'est où j'en suis », serré"
     },
     {
       "a": 5.0,
-      "de": 129.5,
+      "de": 129.75,
       "x": 0.5,
-      "y": 0.1,
-      "zoom": 1.15,
-      "role": "la machine nous fixe dans le silence, puis la chute",
-      "clarte": 1.3
+      "y": 0.27,
+      "zoom": 1.35,
+      "clarte": 1.3,
+      "role": "la machine nous fixe dans le silence"
     },
     {
-      "a": 8.77,
-      "de": 29.35,
-      "x": 0.35,
-      "vitesse": 0.6,
-      "role": "elle entend"
+      "a": 6.7,
+      "de": 131.45,
+      "x": 0.5,
+      "y": 0.34,
+      "zoom": 1.85,
+      "clarte": 1.3,
+      "role": "la chute, gros plan"
+    },
+    {
+      "a": 8.6,
+      "de": 41.68,
+      "x": 0.7,
+      "y": 0.1,
+      "zoom": 1.15,
+      "vitesse": 0.33,
+      "clarte": 1.25,
+      "role": "lui, bouche fermée"
+    },
+    {
+      "a": 9.6,
+      "de": 40.0,
+      "x": 0.36,
+      "vitesse": 0.7,
+      "role": "elle a entendu"
     },
     {
       "a": 10.25,
-      "de": 42.2,
-      "x": 0.72,
-      "role": "lui : l'autodérision",
-      "clarte": 1.25
+      "de": 129.8,
+      "x": 0.5,
+      "y": 0.3,
+      "zoom": 1.5,
+      "role": "la machine, sur « l'autodérision »",
+      "clarte": 1.3
     },
     {
-      "a": 12.3,
-      "de": 174.2,
-      "x": 0.5,
-      "y": 0.06,
-      "zoom": 1.7,
-      "role": "la machine, gros plan"
+      "a": 12.2,
+      "de": 41.68,
+      "x": 0.7,
+      "y": 0.08,
+      "zoom": 1.35,
+      "vitesse": 0.17,
+      "clarte": 1.25,
+      "role": "la blague, c'est lui : visage neutre jusqu'après « moi »"
+    },
+    {
+      "a": 14.35,
+      "de": 40.6,
+      "x": 0.36,
+      "y": 0.2,
+      "zoom": 1.15,
+      "vitesse": 0.6,
+      "role": "elle le regarde"
     }
   ]
 }

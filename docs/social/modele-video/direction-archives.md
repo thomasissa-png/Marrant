@@ -1,4 +1,4 @@
-# Direction visuelle « Archives détournées » (27/12/2026 : piste validée par Thomas, « on peut partir là-dessus » ; version dosée à valider)
+# Direction visuelle « Archives détournées » (27/12/2026 : direction validée par Thomas, « OK pour la direction »)
 
 Demande : « ça fait trop fake. Peux-tu chercher une inspiration qui fonctionnerait bien dans notre cas ? »
 
@@ -16,12 +16,14 @@ Un vrai film des années 1940-1960 **joue** la vanne, notre voix la raconte. Le 
 ## Règles
 1. **L'acteur doit jouer la chute** : on cherche d'abord le regard, le silence, la gêne. Pas de plan « joli » sans rapport.
 2. **La chute se dit sur un visage**, plan tenu, sans coupe jusqu'à l'explication.
-3. Couleurs : noir et blanc, le violet **dans les ombres seulement**, visages presque neutres (rampe de `monter_archive.py`, la même pour tous les films). Le violet franc est réservé au mot dit, au nom de la technique, au filet et au « d ». Retour de Thomas : « un chouïa trop violet ».
-4. Repères fixes : bande noire en haut (640 px), signature, texte noir sur bandeau blanc calé par le bas juste au-dessus du filet violet. **Le texte ne mord jamais sur l'image et ne rapetisse pas** : 112 à 150 px, deux lignes à 134 px.
-   - Première image : un visage ou un objet étrange, jamais un plan large. Le décor vient ensuite, sur le mot qui le nomme.
+3. Couleurs : **vrai noir et blanc**, une pointe de violet dans les ombres, visages et blancs neutres (rampe de `monter_archive.py`, la même pour tous les films). Le violet franc est réservé au mot dit, au nom de la technique, au filet et au « d ». Retour de Thomas : « un chouïa trop violet ».
+4. Repères fixes : bande noire en haut (640 px), signature, texte noir sur bandeau blanc calé par le bas juste au-dessus du filet violet. **Le texte ne mord jamais sur l'image et ne rapetisse pas** : 140 px sur une ligne, 134 sur deux, 112 au moins. L'écran qui reste pendant un silence porte la phrase entière : il doit se comprendre seul.
+   - Première image : un visage qui réagit fort ou un objet étrange, serré, jamais un sourire neutre ni un plan large (Noël : le fils la main sur le visage). Le décor vient ensuite, sur le mot qui le nomme.
    - Dernière image : un visage, pas un plan large.
-   - Silence : un seul plan, poussée très lente, personne ne parle à l'image. La chute se joue par un geste (le père reprend une bouchée).
-5. Voix, bruitage et musique inchangés (`modele-au-micro.md`, `direction-visuelle.md`). Son d'origine coupé.
+   - Silence : un seul plan, poussée très lente, personne ne parle à l'image. La chute tombe sur une bouche fermée : un acteur qui parle à l'écran contredit la phrase.
+   - Montrer tous ceux dont on parle (« mes parents » = les deux). Après la chute, une coupe sur celui qui encaisse, puis un témoin.
+   - Pas plus de 3 s sur le même cadrage, sauf le silence. Chaque coupe tombe sur un mot ou une idée.
+5. Voix et bruitage inchangés (`modele-au-micro.md`). Son d'origine coupé. **Une musique différente à chaque vidéo** (demande de Thomas, 27/12) : `python3 video/scripts/musique_video.py <id> [style]`, 8 styles composés par nous donc sans droits, mélodie, tonalité et tempo propres à la vidéo, même niveau partout, style interdit s'il a servi dans les 5 dernières.
 6. Ne jamais faire dire à une personne réelle connue ce qu'elle n'a pas dit : acteurs anonymes de films éducatifs ou publicitaires, aucune célébrité, aucun visage retouché. Aucune moquerie visant un enfant.
 
 ## Droits
@@ -29,7 +31,7 @@ Un vrai film des années 1940-1960 **joue** la vanne, notre voix la raconte. Le 
 - Avis : `docs/legal/droits-films-archive-2026-12-27.md`. Aucun renouvellement américain trouvé pour les deux films ; **la question française reste ouverte**. Pas de visage d'enfant reconnaissable, pas de logo.
 
 ## Fabrication
-`python3 video/scripts/monter_archive.py video/fiches/archive-<id>.json`, puis `npx remotion render src/index.ts ArchiveNoel out/noel.mp4`. Environ 2 minutes par vidéo une fois les plans choisis.
+Film d'origine `.mpeg` converti une fois (commande en tête de `monter_archive.py`), jamais la copie `.mp4` d'archive.org. `python3 video/scripts/monter_archive.py video/fiches/archive-<id>.json`, `verifier_coupes.py <id>` (plan parasite), puis `npx remotion render src/index.ts ArchiveNoel out/noel.mp4`. `controler.sh <id> <rendu> <dossier>` donne la version d'envoi, les mesures et les planches de relecture. Barre : `grille-9.md`.
 
 ## Jury du 27/12 (profils simulés sur images fixes, pas de vrais spectateurs ; son non jugé)
 - Premier tour, trois dosages de violet : sur 5 classements complets, le plus fort est dernier 3 fois et jamais premier (le discret gagne 3 fois, le moyen 2 fois) ; le bon dosage est entre le discret et le moyen.
