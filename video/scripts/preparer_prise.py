@@ -1,9 +1,10 @@
 """Prépare une prise entière, racontée d'un trait : traitement léger, sous-titres calés sur la voix, vrais rires.
 
-Usage : preparer_prise.py <id> <prise.wav> <mots.json> "<texte dit>"
-Dans le texte dit, « | » sépare les sous-titres. La prise n'est jamais coupée ni étirée : son rythme est le bon.
+Usage : preparer_prise.py <id> <prise.wav> <mots.json> "<texte dit>" [pause]
+Dans le texte dit, « | » sépare les sous-titres ; le dernier bloc est la chute.
+pause : silence voulu avant la chute, en secondes. Il doit dépasser les autres silences de la prise, sinon la chute
+ne s'entend pas comme une chute (Thomas, 26/12). On n'ajoute que du silence dans le silence : la voix n'est pas touchée.
 mots.json : [[mot, début, fin, ...], ...]. La prise peut (et devrait) être une voix humaine.
-Rires : USC / Sunset Editorial, domaine public (CC0), archive.org/details/SSE_Library_CROWDS.
 Écrit public/son/prise/<id>.wav et src/prise/<id>.json.
 """
 import json
@@ -58,6 +59,7 @@ def regrouper(liste):
 
 if __name__ == '__main__':
     ident, prise, mots, texte = sys.argv[1:5]
+    pause = float(sys.argv[5]) if len(sys.argv) > 5 else 0
     W = regrouper(json.load(open(mots)))
     groupes = [g.split() for g in texte.split('|')]
     # la ponctuation isolée (« ? ») se rattache au mot précédent
@@ -70,16 +72,6 @@ if __name__ == '__main__':
     e = np.array([np.sqrt(np.mean(x[i:i + pas] ** 2)) for i in range(0, len(x) - pas, pas)])
     vif = np.flatnonzero(e > 0.04 * e.max())
     deb, fin = max(0, vif[0] - 4) / 100, (vif[-1] + 1) / 100
-    y = sono(x[int(deb * SR): int((fin + 0.12) * SR)])
-    y *= min(10 ** (-16 / 20) / np.sqrt(np.mean(y[np.abs(y) > 0.01] ** 2)), 0.8 / np.abs(y).max())
-    y[:480] *= np.linspace(0, 1, 480)
-    dossier = RACINE / 'public' / 'son' / 'prise'
-    dossier.mkdir(parents=True, exist_ok=True)
-    with wave.open(str(dossier / f'{ident}.wav'), 'wb') as w:
-        w.setnchannels(1)
-        w.setsampwidth(2)
-        w.setframerate(SR)
-        w.writeframes((y * 32767).astype('<i2').tobytes())
     blocs, i = [], 0
     for g, n in zip(groupes, compte):
         # la transcription date souvent un mot dès le silence qui le précède : on attend que la voix reparte,
@@ -96,6 +88,28 @@ if __name__ == '__main__':
             j = max(f, j + 1)
         blocs.append({'texte': ' '.join(g), 'debut': round(max(0, k / 100 - deb), 2)})
         i += n
+    k = int(round((blocs[-1]['debut'] + deb) * 100))
+    j = k - 3
+    while e[j] < 0.03 * e.max():
+        j -= 1
+    naturelle, ajout = (k - j) / 100, 0.0
+    if pause > naturelle:
+        ajout = round(pause - naturelle, 2)
+        milieu = (j + k) // 2 * pas
+        x = np.r_[x[:milieu], np.zeros(int(ajout * SR)), x[milieu:]]
+        blocs[-1]['debut'] = round(blocs[-1]['debut'] + ajout, 2)
+        fin += ajout
+    print(f'pause avant la chute : {naturelle:.2f} s dans la prise, {naturelle + ajout:.2f} s au final')
+    y = sono(x[int(deb * SR): int((fin + 0.12) * SR)])
+    y *= min(10 ** (-16 / 20) / np.sqrt(np.mean(y[np.abs(y) > 0.01] ** 2)), 0.8 / np.abs(y).max())
+    y[:480] *= np.linspace(0, 1, 480)
+    dossier = RACINE / 'public' / 'son' / 'prise'
+    dossier.mkdir(parents=True, exist_ok=True)
+    with wave.open(str(dossier / f'{ident}.wav'), 'wb') as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(SR)
+        w.writeframes((y * 32767).astype('<i2').tobytes())
     s = {'id': ident, 'blocs': blocs, 'fin': round(fin - deb, 2)}
     (RACINE / 'src' / 'prise').mkdir(exist_ok=True)
     (RACINE / 'src' / 'prise' / f'{ident}.json').write_text(json.dumps(s, indent=1, ensure_ascii=False) + '\n')

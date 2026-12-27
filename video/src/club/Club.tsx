@@ -7,9 +7,9 @@ import {ajuster, typo} from '../scene/Texte';
 import {GRAIN} from '../scene/textures';
 
 // « Au micro » : une vanne racontée d'un trait, plan unique, comme filmée depuis la salle.
-// Rien n'annonce la chute : même lumière, mêmes sous-titres, même rythme. Le rire arrive après, et c'est lui qui la signale.
+// Rien n'annonce la chute : même lumière, mêmes sous-titres, même rythme. Un temps avant, un bruit de la situation après : jamais de rires (Thomas, 26/12).
 export type Prise = {id: string; blocs: {texte: string; debut: number}[]; fin: number};
-export type PropsClub = {prise: Prise; technique: string; explication: string};
+export type PropsClub = {bruitage: string; prise: Prise; technique: string; explication: string};
 
 const FPS = 30;
 const DEBUT = 5;
@@ -17,11 +17,11 @@ const cl = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const im = (s: number) => DEBUT + Math.round(s * FPS);
 export const dureeClub = (p: PropsClub) => im(p.prise.fin) + 108;
 
-export const Club: React.FC<PropsClub> = ({prise, technique, explication}) => {
+export const Club: React.FC<PropsClub> = ({prise, technique, explication, bruitage}) => {
   const f = useCurrentFrame();
   const fin = im(prise.fin);
   const duree = fin + 108;
-  const rire = fin - 4;
+  const bruit = fin + 9;
   const carte = fin + 34;
 
   // Caméra tenue à la main : dérive lente, jamais calée sur le texte.
@@ -60,15 +60,16 @@ export const Club: React.FC<PropsClub> = ({prise, technique, explication}) => {
 
       <AbsoluteFill style={{backgroundImage: `url(${GRAIN})`, backgroundPosition: `${(f * 97) % 256}px ${(f * 61) % 256}px`, opacity: 0.07}} />
 
-      <Audio src={staticFile('son/scene-salle.wav')} loop volume={0.9} />
+      {/* à peine audible : plus forte, elle bouche le silence d'avant la chute */}
+      <Audio src={staticFile('son/scene-salle.wav')} loop volume={0.06} />
       <Sequence from={DEBUT} layout="none">
         <Audio src={staticFile(`son/prise/${prise.id}.wav`)} />
       </Sequence>
-      <Sequence from={rire} layout="none">
-        <Audio src={staticFile('son/rires.wav')} volume={0.85} />
+      <Sequence from={bruit} layout="none">
+        <Audio src={staticFile(`son/bruitages/${bruitage}.wav`)} volume={0.6} />
       </Sequence>
-      <Sequence from={fin + 40} layout="none">
-        <Audio src={staticFile('son/musique-reprise.wav')} volume={(i) => 0.45 * interpolate(i, [44, 66], [1, 0], cl)} />
+      <Sequence from={fin + 58} layout="none">
+        <Audio src={staticFile('son/musique-reprise.wav')} volume={(i) => 0.35 * interpolate(i, [30, 50], [1, 0], cl)} />
       </Sequence>
     </AbsoluteFill>
   );

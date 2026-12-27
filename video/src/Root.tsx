@@ -24,7 +24,7 @@ export const Root: React.FC = () => (
       component={Club}
       durationInFrames={300}
       calculateMetadata={({props}) => ({durationInFrames: dureeClub(props)})}
-      defaultProps={{prise: {id: 'essai', blocs: [{texte: ALEXA.installation, debut: 0}], fin: 6}, technique: ALEXA.technique, explication: ALEXA.explication} as PropsClub}
+      defaultProps={{bruitage: 'horloge', prise: {id: 'essai', blocs: [{texte: ALEXA.installation, debut: 0}], fin: 6}, technique: ALEXA.technique, explication: ALEXA.explication} as PropsClub}
       {...format}
     />
   </>

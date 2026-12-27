@@ -1,19 +1,21 @@
 # Modèle « Au micro » : la vanne racontée comme du stand-up
 
-Remplace « Les trois coups », écarté par Thomas le 26/12 : « les voix ne sont pas bonnes », « c'est beaucoup trop téléphoné dans la manière dont c'est monté », « il faudrait se raconter comme du stand-up : le ton, la tonalité ». Statut : essai, en attente de son avis.
+Remplace « Les trois coups », écarté par Thomas le 26/12 : « les voix ne sont pas bonnes », « c'est beaucoup trop téléphoné dans la manière dont c'est monté », « il faudrait se raconter comme du stand-up : le ton, la tonalité ». Statut : essai. Premier retour de Thomas : « Mieux ».
 
 ## Le principe
 1. **La vanne est racontée, pas lue.** Texte parlé, situé (un jour, un lieu), avec une attitude. Partitions : `partitions-orales.md`. La mécanique et le dernier mot de la chute ne changent pas.
-2. **Rien n'annonce la chute.** Plan unique, même lumière, mêmes sous-titres, aucun effet, aucun coup, aucune musique avant. Le rire arrive après.
-3. **La prise mène.** Jamais coupée ni étirée. Le sous-titre s'affiche quand la voix repart, jamais avant.
-4. **La technique** passe en petit, en bas, pendant le rire. La musique ne vient qu'à la sortie.
+2. **Rien n'annonce la chute.** Plan unique, même lumière, mêmes sous-titres, aucun effet, aucun coup, aucune musique avant.
+3. **Mais on marque un temps avant la chute** (Thomas, 26/12 : « on marque pas assez la pause, du coup ça fait pas chute, attention à pas trop la marquer non plus »). Ce silence doit être nettement plus long que les autres silences de la phrase : environ 1 s quand les autres font 0,4 à 0,7 s. Réglage : dernier argument de `preparer_prise.py`. L'ambiance de salle doit rester à peine audible (au moins 30 dB sous la voix) : au premier essai elle n'était qu'à 4 dB et bouchait la pause.
+4. **Après la chute, un seul bruit, tiré de la situation** (une horloge pendant que les parents cherchent, le signal d'une enceinte). **Jamais de rires** (Thomas, 26/12 : « vraiment naze »).
+5. **La prise mène.** La voix n'est jamais coupée ni étirée. Le sous-titre s'affiche quand la voix repart, jamais avant.
+6. **La technique** passe en petit, en bas, après le bruit. La musique ne vient qu'à la sortie.
 
 ## Comment c'est fait
 - Prise : `video/scripts/preparer_prise.py` (accepte une voix humaine enregistrée au téléphone), puis composition `Club`.
 - Voix d'essai : synthèse VoxCPM2 (Apache 2.0) d'après deux voix données pour cet usage (CC0, dépôt `kyutai/tts-voices` : `voice-donations/SSA150803` et `unmute-prod-website/developpeuse-3`).
-- Rires : enregistrement réel, USC / Sunset Editorial, CC0 (`archive.org/details/SSE_Library_CROWDS`, « Polite crowd laughter »).
+- Bruitages : `video/scripts/bruitages.py`. Horloge : freesound 339069, CC0. Signal d'enceinte : fabriqué, aucun son de marque.
 
 ## À trancher par Thomas
 - Les mots ajoutés à l'oral (« Mardi soir », « c'est où j'en suis », « À Noël, entre le fromage et la bûche ») : la vanne écrite du catalogue reste inchangée, la version dite est nouvelle.
-- Des rires enregistrés sous une voix, oui ou non.
+- Longueur de la pause : 0,95 s ou 1,25 s (deux versions de Noël).
 - Voix de synthèse (étiquette IA obligatoire sur TikTok, contraire à « jamais de mention IA ») ou voix humaine.
