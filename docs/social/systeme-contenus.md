@@ -22,6 +22,8 @@ Ce document remplace, pour tout ce qui touche à la fabrication et au contrôle 
 | 5 | **Thomas lit les dix textes**, explication comprise | Thomas | dimanche | son accord. Rien n'est produit avant |
 | 6 | **Fabriquer, contrôler une fois, montrer le lot, déposer** | Claude, puis Thomas | lundi à mercredi 20 h | la liste de contrôle est verte et Thomas dit oui |
 
+Dépôt : Claude dépose lui-même tout le lot sur le Drive, dans un dossier neuf. Chaque vidéo fait moins de 7,2 Mo (limite du connecteur, son inchangé) et les images partent avec la conversion Google désactivée.
+
 Diffusion par Grok à partir du vendredi.
 
 ## Étape 2 : les cinq questions (oui ou non, un seul non élimine)
