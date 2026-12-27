@@ -6,9 +6,10 @@ Remplace « Les trois coups », écarté par Thomas le 26/12 : « les voix ne so
 1. **La vanne est racontée, pas lue.** Texte parlé, situé (un jour, un lieu), avec une attitude. Partitions : `partitions-orales.md`. La mécanique et le dernier mot de la chute ne changent pas.
 2. **Rien n'annonce la chute.** Plan unique, même lumière, mêmes sous-titres, aucun effet, aucun coup, aucune musique avant.
 3. **Mais on marque un temps avant la chute** (Thomas, 26/12 : « on marque pas assez la pause, du coup ça fait pas chute, attention à pas trop la marquer non plus »). Ce silence doit être nettement plus long que les autres silences de la phrase : environ 1 s quand les autres font 0,4 à 0,7 s. Réglage : dernier argument de `preparer_prise.py`. L'ambiance de salle doit rester à peine audible (au moins 30 dB sous la voix) : au premier essai elle n'était qu'à 4 dB et bouchait la pause.
-4. **Après la chute, un seul bruit, tiré de la situation** (une horloge pendant que les parents cherchent, le signal d'une enceinte). **Jamais de rires** (Thomas, 26/12 : « vraiment naze »).
-5. **La prise mène.** La voix n'est jamais coupée ni étirée. Le sous-titre s'affiche quand la voix repart, jamais avant.
-6. **La technique** passe en petit, en bas, après le bruit. La musique ne vient qu'à la sortie.
+4. **La chute sonne comme une fin** (Thomas, 27/12 : « la façon dont le temps est fait, on s'attend à une autre phrase en plus »). La voix descend de 5 demi-tons ou plus et se pose sur le dernier mot, phrase dite en 1,3 à 1,7 s. Contrôle : `video/scripts/ton.py`. La première version remontait et durait 0,8 s : à rejeter.
+5. **Après la chute, un seul bruit, tiré de la situation** (une horloge pendant que les parents cherchent, le signal d'une enceinte). **Jamais de rires** (Thomas, 26/12 : « vraiment naze »).
+6. **Un temps, puis la voix dit l'explication** (Thomas, 27/12) : « Ça, c'est ce qu'on appelle le timing. Une pause répond à la question. » Le nom de la technique et sa phrase s'affichent en bas quand ils sont dits. La musique ne vient qu'à la sortie.
+7. **La voix n'est jamais étirée** : on n'assemble que dans les silences, et le plus long est celui d'avant la chute.
 
 ## Comment c'est fait
 - Prise : `video/scripts/preparer_prise.py` (accepte une voix humaine enregistrée au téléphone), puis composition `Club`.
@@ -17,5 +18,5 @@ Remplace « Les trois coups », écarté par Thomas le 26/12 : « les voix ne so
 
 ## À trancher par Thomas
 - Les mots ajoutés à l'oral (« Mardi soir », « c'est où j'en suis », « À Noël, entre le fromage et la bûche ») : la vanne écrite du catalogue reste inchangée, la version dite est nouvelle.
-- Longueur de la pause : 0,95 s ou 1,25 s (deux versions de Noël).
+- Durée : 13 à 15 s avec l'explication dite, contre 11 s sans.
 - Voix de synthèse (étiquette IA obligatoire sur TikTok, contraire à « jamais de mention IA ») ou voix humaine.

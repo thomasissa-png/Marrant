@@ -8,21 +8,23 @@ import {GRAIN} from '../scene/textures';
 
 // « Au micro » : une vanne racontée d'un trait, plan unique, comme filmée depuis la salle.
 // Rien n'annonce la chute : même lumière, mêmes sous-titres, même rythme. Un temps avant, un bruit de la situation après : jamais de rires (Thomas, 26/12).
-export type Prise = {id: string; blocs: {texte: string; debut: number}[]; fin: number};
+export type Prise = {id: string; blocs: {texte: string; debut: number}[]; finChute: number; technique: number; explication: number; fin: number};
 export type PropsClub = {bruitage: string; prise: Prise; technique: string; explication: string};
 
 const FPS = 30;
 const DEBUT = 5;
 const cl = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const im = (s: number) => DEBUT + Math.round(s * FPS);
-export const dureeClub = (p: PropsClub) => im(p.prise.fin) + 108;
+const SORTIE = 54;
+export const dureeClub = (p: PropsClub) => im(p.prise.fin) + SORTIE;
 
 export const Club: React.FC<PropsClub> = ({prise, technique, explication, bruitage}) => {
   const f = useCurrentFrame();
   const fin = im(prise.fin);
-  const duree = fin + 108;
-  const bruit = fin + 9;
-  const carte = fin + 34;
+  const duree = fin + SORTIE;
+  const bruit = im(prise.finChute) + 7;
+  const carte = im(prise.technique);
+  const suite = im(prise.explication);
 
   // Caméra tenue à la main : dérive lente, jamais calée sur le texte.
   const s = (a: number, b: number) => Math.sin(f / a + b);
@@ -37,7 +39,8 @@ export const Club: React.FC<PropsClub> = ({prise, technique, explication, bruita
     if (f >= im(b.debut) - 2) courant = i;
   });
   const bloc = ajuster(typo(prise.blocs[courant].texte), 880, 330, 66, 86, 1.12, 3);
-  const c = interpolate(f, [carte, carte + 12], [0, 1], cl);
+  const c = interpolate(f, [carte - 2, carte + 6], [0, 1], cl);
+  const d = interpolate(f, [suite - 2, suite + 6], [0, 1], cl);
 
   return (
     <AbsoluteFill style={{backgroundColor: '#0D0D0D', overflow: 'hidden', fontFamily: POLICE}}>
@@ -53,9 +56,9 @@ export const Club: React.FC<PropsClub> = ({prise, technique, explication, bruita
         ))}
       </div>
 
-      <div style={{position: 'absolute', left: 100, top: 1490, width: 800, opacity: c, textShadow: '0 2px 14px rgba(0,0,0,0.9)'}}>
-        <div style={{fontSize: 54, fontWeight: 800, color: '#B79CFF', letterSpacing: '-0.01em'}}>{typo(technique)}</div>
-        <div style={{fontSize: 42, fontWeight: 600, color: '#FFF9F0', marginTop: 8}}>{typo(explication)}</div>
+      <div style={{position: 'absolute', left: 100, top: 1450, width: 840, opacity: c, textShadow: '0 2px 14px rgba(0,0,0,0.9)'}}>
+        <div style={{fontSize: 64, fontWeight: 800, color: '#B79CFF', letterSpacing: '-0.01em'}}>{typo(technique)}</div>
+        <div style={{fontSize: 50, lineHeight: 1.18, opacity: d, fontWeight: 600, color: '#FFF9F0', marginTop: 8}}>{typo(explication)}</div>
       </div>
 
       <AbsoluteFill style={{backgroundImage: `url(${GRAIN})`, backgroundPosition: `${(f * 97) % 256}px ${(f * 61) % 256}px`, opacity: 0.07}} />
@@ -68,8 +71,8 @@ export const Club: React.FC<PropsClub> = ({prise, technique, explication, bruita
       <Sequence from={bruit} layout="none">
         <Audio src={staticFile(`son/bruitages/${bruitage}.wav`)} volume={0.6} />
       </Sequence>
-      <Sequence from={fin + 58} layout="none">
-        <Audio src={staticFile('son/musique-reprise.wav')} volume={(i) => 0.35 * interpolate(i, [30, 50], [1, 0], cl)} />
+      <Sequence from={fin + 2} layout="none">
+        <Audio src={staticFile('son/musique-reprise.wav')} volume={(i) => 0.35 * interpolate(i, [SORTIE - 24, SORTIE - 4], [1, 0], cl)} />
       </Sequence>
     </AbsoluteFill>
   );

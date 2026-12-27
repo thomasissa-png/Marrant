@@ -1,5 +1,5 @@
 {
- "id": "alexa-a",
+ "id": "alexa",
  "blocs": [
   {
    "texte": "Mardi soir, je dis à Alexa",
@@ -15,8 +15,11 @@
   },
   {
    "texte": "Elle me lit mon historique de recherches.",
-   "debut": 5.24
+   "debut": 5.33
   }
  ],
- "fin": 6.96
+ "finChute": 7.1,
+ "technique": 8.8,
+ "explication": 10.81,
+ "fin": 12.27
 }

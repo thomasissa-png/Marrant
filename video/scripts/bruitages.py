@@ -1,6 +1,6 @@
 """Bruitages d'après la chute : un seul bruit, tiré de la situation. Jamais de rires.
 
-- horloge.wav  : trois battements d'horloge murale (« Wall clock [loop] », freesound 339069, CC0, via FSD50K) ;
+- horloge.wav  : deux battements d'horloge murale (« Wall clock [loop] », freesound 339069, CC0, via FSD50K) ;
 - enceinte.wav : le signal d'une enceinte qui a fini de lire, deux notes à nous (aucun son de marque).
 Usage : bruitages.py <horloge.wav mono 16 bits>
 """
@@ -12,7 +12,7 @@ from son_scene import DOSSIER, SR, ecrire, filtre, reverb
 
 (DOSSIER / 'bruitages').mkdir(exist_ok=True)
 x = lire(sys.argv[1])
-x = x[int(0.04 * SR): int(3.0 * SR)]
+x = x[int(0.04 * SR): int(1.6 * SR)]
 ecrire('bruitages/horloge.wav', reverb(filtre(x, bas=120), 0.8, 0.45), -9)
 
 t = np.arange(int(0.9 * SR)) / SR
