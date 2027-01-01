@@ -91,7 +91,13 @@ it("menu de compte ouvert (compte connecté)", async () => {
 });
 
 it("pied de page", () => {
-  expect(stable(renderToStaticMarkup(<Footer />))).toMatchSnapshot();
+  // Le pied de page affiche l'année en cours : date figée à celle du cliché, sinon échec à chaque 1er janvier.
+  jest.useFakeTimers({ now: new Date("2026-12-15T12:00:00+01:00") });
+  try {
+    expect(stable(renderToStaticMarkup(<Footer />))).toMatchSnapshot();
+  } finally {
+    jest.useRealTimers();
+  }
 });
 
 describe.each(Object.entries(ETATS))("pages /profil et /favoris, %s", (_etat, session) => {

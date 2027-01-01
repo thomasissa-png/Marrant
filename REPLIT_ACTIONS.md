@@ -7,6 +7,7 @@
 - **Espace abonné** : version en ligne `8989c9c2` (build `3aed4f0c`) à 100 %, janvier (30 fiches) dans `FICHES_CARNET_RELUES`.
 - **Lettres (base, lecture seule)** : mensuelle n°3 validée pour le 07/01 à 8 h ; hebdos W02, W03, W04 validées et approuvées (14, 21, 28/01) ; W52 et W53 parties à l'heure. Aucune ne recopie une fiche du carnet.
 - **Nuit de la bascule** (31/12 22 h au 01/01 10 h 20) : 4 784 exécutions réussies, 9 coupées par le visiteur, 0 exception (métriques Cloudflare du Worker). Le détail par code HTTP n'est pas lisible avec le jeton de la session.
+- **CI** : rouge sur `9895f67c`, 1 test sur 7 629 (`inertie-espace.test.tsx`, « pied de page ») : le cliché contenait « © 2026 », le site affiche bien « © 2027 ». Date figée dans ce seul test, cliché et code du site inchangés, rien à déployer.
 - **À venir** : 01/02, même contrôle pour février. Stock : 47 jours de vannes, 27 de conseils.
 
 ## DÉPLOYÉ (`8989c9c2`, 23/12) : extrait du numéro 3 de la lettre dans le bloc lettre des articles (visible à partir du 07/01/2027 07:00 UTC)
