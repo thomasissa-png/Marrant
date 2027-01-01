@@ -1,5 +1,14 @@
 # Actions Replit — Deviens-marrant.fr
 
+## CONTRÔLE (01/01/2027, 10 h 13, Paris) : carnet de janvier 2027 visible, bascule automatique réussie (aucun déploiement)
+- **Site (GET seulement)** : `/carnet` en 200 sur janvier (`time[dateTime]` `2027-01`), `/carnet/2027-01` et `/carnet/2026-12` en 200, `/carnet/2027-02` en 404 (février toujours masqué). Fiche offerte `2027-01-06` sur `/carnet`, `/carnet/2027-01` et `/abonnement`. Articles : 54 sur 54 montrent la fiche de janvier (7 servaient encore celle de décembre à la première lecture, cache d'une heure rafraîchi par la visite).
+- **Fiches `/carnet/2027-01/1`, `/6`, `/30`** : 307 vers `/carnet` pour un visiteur, comportement voulu (réservé aux Premium, `[mois]/[n]/layout.tsx`), identique à décembre. Le 200 abonné n'a pas été vu (aucun compte utilisé).
+- **Santé** : `/api/health` `ok`, `checks.content.carnet` `ok`. Sitemap en 200, 442 URL ; les pages du carnet n'y figurent pas (rien dans `sitemap.ts`, comme avant).
+- **Espace abonné** : version en ligne `8989c9c2` (build `3aed4f0c`) à 100 %, janvier (30 fiches) dans `FICHES_CARNET_RELUES`.
+- **Lettres (base, lecture seule)** : mensuelle n°3 validée pour le 07/01 à 8 h ; hebdos W02, W03, W04 validées et approuvées (14, 21, 28/01) ; W52 et W53 parties à l'heure. Aucune ne recopie une fiche du carnet.
+- **Nuit de la bascule** (31/12 22 h au 01/01 10 h 20) : 4 784 exécutions réussies, 9 coupées par le visiteur, 0 exception (métriques Cloudflare du Worker). Le détail par code HTTP n'est pas lisible avec le jeton de la session.
+- **À venir** : 01/02, même contrôle pour février. Stock : 47 jours de vannes, 27 de conseils.
+
 ## DÉPLOYÉ (`8989c9c2`, 23/12) : extrait du numéro 3 de la lettre dans le bloc lettre des articles (visible à partir du 07/01/2027 07:00 UTC)
 - **Mise en ligne** : avec le lien d'entraînement, même version `8989c9c2-edab-4539-aa43-6e3a97208d97` à 100 % le 23/12 à **10:48:15 UTC**, N-1 `bddaeeea-0e97-4f4c-9b64-14efb7a15cac` (voir l'entrée suivante : contrôles, vérifs, tail, retour arrière communs). Vérifs avant et après (GET) : le bloc lettre de `voeux-drole-nouvelle-annee` (CATALOGUE) montre toujours l'extrait du numéro 2 (« Tu as vu grand. Je vais grandir pour lui. ») et 0 occurrence de l'extrait du numéro 3, comme attendu avant le 07/01. **Le 07/01 après 07:00 UTC** : vérifier (GET) que ce bloc montre « Tu as prévu un créneau pour le jour où tu abandonnes ? ».
 - **Ce qui change** : `LETTRE_EXTRAITS` (`apps/web/src/config/textes/conversion-chantiers-1-2.ts`) reçoit le numéro 3 : introduction « Dans le dernier numéro, quelqu'un te déroule ses résolutions du Nouvel An : », réplique « Tu as prévu un créneau pour le jour où tu abandonnes ? » (« La joueuse » du numéro 3, présente mot pour mot dans `data/lettre/numeros.json`). **Rien de visible avant l'envoi du numéro 3** (07/01/2027 07:00 UTC) : jusque-là le bloc montre le numéro 2 ; ensuite le numéro 3 (sans ce dépôt, le bloc perdrait son extrait le 07/01).
