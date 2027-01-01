@@ -3944,3 +3944,14 @@ Différences observables si cette branche était un jour redéployée sur Replit
   et `wrangler` (dev, binaire workerd : installation plus longue).
 - 2 nouvelles routes protégées par `CRON_SECRET` : `/api/cron/scheduler-tick`,
   `/api/cron/startup-tasks` (non planifiées sur Replit).
+
+## 01/01/2027 10h13 (Paris) : contrôle de la bascule du carnet de janvier (lecture seule, session DM3)
+
+- /carnet : carnet courant = janvier (`time[dateTime]="2027-01"`), fiche offerte « Trois marches » affichée ; /carnet/2027-01 en 200 ; /carnet/2026-12 en 200 ; /carnet/2027-02 en 404 (attendu).
+- Fiches /carnet/2027-01/1, /6, /30 : 307 vers /carnet pour un visiteur, même comportement que décembre (/carnet/2026-12/N vers /carnet/2026-12) : fiches réservées, pas une panne.
+- /abonnement : fiche offerte de janvier présente. /api/health : `ok`, `checks.content.carnet` = ok.
+- Sitemap : aucune URL /carnet (ni décembre ni janvier), comportement inchangé, non lié à la bascule.
+- Espace abonné : `FICHES_CARNET_RELUES` contient `jours("2027-01", 30)` ; version en production (6c9d0821, 19/12) postérieure à l'ajout.
+- Logs de la nuit : non accessibles en lecture seule depuis la session, non vérifiés.
+- CI du dernier commit de la branche (92b8e305) : verte.
+Aucune action en ligne.
